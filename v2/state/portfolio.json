@@ -1,14 +1,14 @@
 {
- "as_of": "2026-11-18",
- "cash_eur": 21362.27,
- "nav_eur": 98270.67,
+ "as_of": "2026-11-25",
+ "cash_eur": 14821.35,
+ "nav_eur": 96279.52,
  "track_record_start": "2026-08-14",
  "positions": [
   {
    "id": "IBGS",
    "isin": "IE00B14X4Q57",
    "exchange": "Euronext Amsterdam",
-   "shares": 112
+   "shares": 190
   },
   {
    "id": "IQQQ",
@@ -23,16 +23,16 @@
    "shares": 701
   },
   {
-   "id": "SXR8",
-   "isin": "IE00B5BMR087",
-   "exchange": "Xetra",
-   "shares": 10
-  },
-  {
    "id": "VWCE",
    "isin": "IE00BK5BQT80",
    "exchange": "Xetra",
-   "shares": 232
+   "shares": 182
+  },
+  {
+   "id": "XEON",
+   "isin": "LU0290358497",
+   "exchange": "Xetra",
+   "shares": 69
   }
  ]
 }

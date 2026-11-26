@@ -12,3 +12,7 @@ date,type,id,isin,shares,price_eur,amount_eur,reason
 2026-11-18,sell,L0CK,IE00BG0J4C88,233,11.218,2613.79,resize: weight 10.7% vs target 8.0% (band 2%)
 2026-11-18,buy,IBGS,IE00B14X4Q57,112,139.77,15654.24,inflation_regime: core bonds from EUNA to IBGS
 2026-11-18,buy,VWCE,IE00BK5BQT80,81,165.32,13390.92,resize: weight 25.4% vs target 39.9% (band 2%)
+2026-11-25,sell,SXR8,IE00B5BMR087,10,690.04,6900.4,not_in_target: not part of the target portfolio (core is VWCE + EUNA)
+2026-11-25,sell,VWCE,IE00BK5BQT80,50,158.72,7936.0,resize: weight 38.2% vs target 30.0% (band 2%)
+2026-11-25,buy,XEON,LU0290358497,69,150.884,10411.0,core_or_defensive: core/defensive allocation
+2026-11-25,buy,IBGS,IE00B14X4Q57,78,140.13,10930.14,resize: weight 16.3% vs target 30.0% (band 2%)
