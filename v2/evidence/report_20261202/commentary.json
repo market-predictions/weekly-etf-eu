@@ -1,0 +1,88 @@
+{
+ "source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "en": {
+  "headline": "DFEN is the main reason the portfolio trails its benchmark",
+  "what_happened": "The model portfolio rose 3.19% this week, against 4.76% for the benchmark (70% VWCE / 30% EUNA). Since 14 August 2026 it returned -1.49% against 0.42%, a shortfall of 1.91 percentage points.",
+  "why": "The largest effect came from DFEN: -2.05 percentage points (weight 12.1%, own return -11.00%). The strongest contribution came from IQQQ: +0.62 percentage points.",
+  "what_we_do": "The rules lead to 4 trades this week; 2 new positions follow in the coming weeks because of the limit of 2 fund changes per week.",
+  "trades": [
+   {
+    "id": "IBGS",
+    "text": "Weight 26.8% against a target of 17.1%; resized because the gap exceeds 2 percentage points."
+   },
+   {
+    "id": "XEON",
+    "text": "Not part of the target portfolio: the core is VWCE plus EUNA."
+   },
+   {
+    "id": "2B70",
+    "text": "New: rank 1 of 32 in the scan, score 97, in an uptrend."
+   },
+   {
+    "id": "VWCE",
+    "text": "Weight 31.2% against a target of 39.9%; resized because the gap exceeds 2 percentage points."
+   },
+   {
+    "id": "CBUF",
+    "text": "New: rank 2 of 32 in the scan, score 92, in an uptrend. Planned for a later week: at most 2 fund changes per week."
+   },
+   {
+    "id": "IQQ0",
+    "text": "New: rank 4 of 32 in the scan, score 76, in an uptrend. Planned for a later week: at most 2 fund changes per week."
+   }
+  ],
+  "markets": "Strongest asset class this week: Emerging-market equity (11.08%); weakest: Euro government bonds (0.19%).",
+  "watch": [
+   "Planned: buy CBUF (iShares MSCI World Health Care Sector Advanced).",
+   "Planned: buy IQQ0 (iShares Edge MSCI World Minimum Volatility)."
+  ]
+ },
+ "nl": {
+  "headline": "DFEN is de belangrijkste reden voor de achterstand op de benchmark",
+  "what_happened": "De modelportefeuille steeg deze week 3,19%, tegen 4,76% voor de benchmark (70% VWCE / 30% EUNA). Sinds 14 augustus 2026 is het rendement -1,49% tegen 0,42%: een achterstand van 1,91 procentpunt.",
+  "why": "Het grootste effect kwam van DFEN: -2,05 procentpunt (gewicht 12,1%, eigen rendement -11,00%). De sterkste bijdrage kwam van IQQQ: +0,62 procentpunt.",
+  "what_we_do": "De regels leiden deze week tot 4 transacties; 2 nieuwe posities volgen in de komende weken vanwege het maximum van 2 fondswissels per week.",
+  "trades": [
+   {
+    "id": "IBGS",
+    "text": "Gewicht 26,8% tegen doel 17,1%; bijgesteld omdat het verschil groter is dan 2 procentpunt."
+   },
+   {
+    "id": "XEON",
+    "text": "Geen onderdeel van de doelportefeuille: de kern bestaat uit VWCE en EUNA."
+   },
+   {
+    "id": "2B70",
+    "text": "Nieuw: plaats 1 van 32 in de scan, score 97, opwaartse trend."
+   },
+   {
+    "id": "VWCE",
+    "text": "Gewicht 31,2% tegen doel 39,9%; bijgesteld omdat het verschil groter is dan 2 procentpunt."
+   },
+   {
+    "id": "CBUF",
+    "text": "Nieuw: plaats 2 van 32 in de scan, score 92, opwaartse trend. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   },
+   {
+    "id": "IQQ0",
+    "text": "Nieuw: plaats 4 van 32 in de scan, score 76, opwaartse trend. Gepland voor een volgende week: maximaal 2 fondswissels per week."
+   }
+  ],
+  "markets": "Sterkste categorie deze week: Aandelen opkomende markten (11,08%); zwakste: Euro-staatsobligaties (0,19%).",
+  "watch": [
+   "Gepland: koop CBUF (iShares MSCI World Health Care Sector Advanced).",
+   "Gepland: koop IQQ0 (iShares Edge MSCI World Minimum Volatility)."
+  ]
+ }
+}
