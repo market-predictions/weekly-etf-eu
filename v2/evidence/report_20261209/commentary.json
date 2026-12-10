@@ -1,0 +1,70 @@
+{
+ "source": {
+  "en": "fallback",
+  "nl": "fallback"
+ },
+ "problems": {
+  "en": [
+   "no OPENAI_API_KEY"
+  ],
+  "nl": [
+   "no OPENAI_API_KEY"
+  ]
+ },
+ "en": {
+  "headline": "DFEN is the main reason the portfolio trails its benchmark",
+  "what_happened": "The model portfolio fell 0.06% this week, against -0.95% for the benchmark (70% VWCE / 30% EUNA). Since 14 August 2026 it returned -1.59% against -0.53%, a shortfall of 1.06 percentage points.",
+  "why": "The largest effect came from DFEN: -2.05 percentage points (weight 12.1%, own return -6.89%). The strongest contribution came from L0CK: +1.35 percentage points.",
+  "what_we_do": "The rules lead to 4 trades this week; 0 new positions follow in the coming weeks because of the limit of 2 fund changes per week.",
+  "trades": [
+   {
+    "id": "CBUF",
+    "text": "New: rank 3 of 32 in the scan, score 91, in an uptrend."
+   },
+   {
+    "id": "IQQ0",
+    "text": "New: rank 4 of 32 in the scan, score 82, in an uptrend."
+   },
+   {
+    "id": "2B70",
+    "text": "Cash 18.4% is above the 5% ceiling; topped up toward the 8.0% target."
+   },
+   {
+    "id": "VWCE",
+    "text": "Cash 18.4% is above the 5% ceiling; topped up toward the 39.9% target."
+   }
+  ],
+  "markets": "Strongest asset class this week: Gold (3.61%); weakest: US equity (S&P 500) (-2.20%).",
+  "watch": [
+   "No planned changes."
+  ]
+ },
+ "nl": {
+  "headline": "DFEN is de belangrijkste reden voor de achterstand op de benchmark",
+  "what_happened": "De modelportefeuille daalde deze week 0,06%, tegen -0,95% voor de benchmark (70% VWCE / 30% EUNA). Sinds 14 augustus 2026 is het rendement -1,59% tegen -0,53%: een achterstand van 1,06 procentpunt.",
+  "why": "Het grootste effect kwam van DFEN: -2,05 procentpunt (gewicht 12,1%, eigen rendement -6,89%). De sterkste bijdrage kwam van L0CK: +1,35 procentpunt.",
+  "what_we_do": "De regels leiden deze week tot 4 transacties; 0 nieuwe posities volgen in de komende weken vanwege het maximum van 2 fondswissels per week.",
+  "trades": [
+   {
+    "id": "CBUF",
+    "text": "Nieuw: plaats 3 van 32 in de scan, score 91, opwaartse trend."
+   },
+   {
+    "id": "IQQ0",
+    "text": "Nieuw: plaats 4 van 32 in de scan, score 82, opwaartse trend."
+   },
+   {
+    "id": "2B70",
+    "text": "Kas 18,4% ligt boven het plafond van 5%; aangevuld richting doel 8,0%."
+   },
+   {
+    "id": "VWCE",
+    "text": "Kas 18,4% ligt boven het plafond van 5%; aangevuld richting doel 39,9%."
+   }
+  ],
+  "markets": "Sterkste categorie deze week: Goud (3,61%); zwakste: Amerikaanse aandelen (S&P 500) (-2,20%).",
+  "watch": [
+   "Geen geplande wijzigingen."
+  ]
+ }
+}

@@ -20,3 +20,7 @@ date,type,id,isin,shares,price_eur,amount_eur,reason
 2026-12-02,sell,XEON,LU0290358497,69,150.967,10416.72,not_in_target: not part of the target portfolio (core is VWCE + EUNA)
 2026-12-02,buy,2B70,IE00BYXG2H39,769,10.316,7933.0,"selected: rank 1 of 32, score 97, uptrend"
 2026-12-02,buy,VWCE,IE00BK5BQT80,51,170.04,8672.04,resize: weight 31.2% vs target 39.9% (band 2%)
+2026-12-09,buy,CBUF,IE00BJ5JNZ06,402,8.268,3323.74,"selected: rank 3 of 32, score 91, uptrend"
+2026-12-09,buy,IQQ0,IE00B8FHGS14,45,73.89,3325.05,"selected: rank 4 of 32, score 82, uptrend"
+2026-12-09,buy,2B70,IE00BYXG2H39,1,10.266,10.27,deploy_cash: cash 18.4% above 5% ceiling; topping up toward target 8.0%
+2026-12-09,buy,VWCE,IE00BK5BQT80,1,167.18,167.18,deploy_cash: cash 18.4% above 5% ceiling; topping up toward target 39.9%

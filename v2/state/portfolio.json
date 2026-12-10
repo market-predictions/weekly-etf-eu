@@ -1,20 +1,32 @@
 {
- "as_of": "2026-12-02",
- "cash_eur": 18269.45,
- "nav_eur": 99311.55,
+ "as_of": "2026-12-09",
+ "cash_eur": 11436.38,
+ "nav_eur": 99243.18,
  "track_record_start": "2026-08-14",
  "positions": [
   {
    "id": "2B70",
    "isin": "IE00BYXG2H39",
    "exchange": "Xetra",
-   "shares": 769
+   "shares": 770
+  },
+  {
+   "id": "CBUF",
+   "isin": "IE00BJ5JNZ06",
+   "exchange": "Xetra",
+   "shares": 402
   },
   {
    "id": "IBGS",
    "isin": "IE00B14X4Q57",
    "exchange": "Euronext Amsterdam",
    "shares": 121
+  },
+  {
+   "id": "IQQ0",
+   "isin": "IE00B8FHGS14",
+   "exchange": "Xetra",
+   "shares": 45
   },
   {
    "id": "IQQQ",
@@ -32,7 +44,7 @@
    "id": "VWCE",
    "isin": "IE00BK5BQT80",
    "exchange": "Xetra",
-   "shares": 233
+   "shares": 234
   }
  ]
 }
