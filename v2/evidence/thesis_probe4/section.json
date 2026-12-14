@@ -1,0 +1,645 @@
+{
+ "available": true,
+ "source": "ai:claude-opus",
+ "min_probability_pct": 52,
+ "problems": [],
+ "regime": {
+  "key": "growth_up_inflation_up",
+  "label_en": "Reflation",
+  "label_nl": "Reflatie"
+ },
+ "open": [
+  {
+   "id": "T001",
+   "fund": "DFEN",
+   "title_en": "The threat of American troop withdrawal speeds up European defence spending.",
+   "title_nl": "De dreiging van Amerikaanse troepenterugtrekking versnelt de Europese defensie-uitgaven.",
+   "probability_pct": 60,
+   "horizon": "6m",
+   "stage": "active",
+   "created": "2026-12-09",
+   "base_rate_pct": 72,
+   "review": "2027-06-09"
+  },
+  {
+   "id": "T002",
+   "fund": "EXH1",
+   "title_en": "European oil majors gain from the Iran supply squeeze and a weak euro.",
+   "title_nl": "Europese oliemaatschappijen profiteren van het Iraanse aanbodtekort en een zwakke euro.",
+   "probability_pct": 52,
+   "horizon": "3m",
+   "stage": "active",
+   "created": "2026-12-09",
+   "base_rate_pct": 56,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T003",
+   "fund": "4GLD",
+   "title_en": "Political pressure on the Fed revives gold after its sharp decline.",
+   "title_nl": "Politieke druk op de Fed geeft goud na de forse daling nieuw leven.",
+   "probability_pct": 50,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 57,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T004",
+   "fund": "EXH5",
+   "title_en": "European insurers beat world equity as the ECB keeps raising rates.",
+   "title_nl": "Europese verzekeraars presteren beter dan wereldaandelen doordat de ECB de rente blijft verhogen.",
+   "probability_pct": 49,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 47,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T005",
+   "fund": "XDWI",
+   "title_en": "Power and cooling bottlenecks from artificial intelligence lift broad industrial stocks.",
+   "title_nl": "Knelpunten in stroom en koeling door kunstmatige intelligentie stuwen industriële aandelen.",
+   "probability_pct": 46,
+   "horizon": "6m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 43,
+   "review": "2027-06-09"
+  }
+ ],
+ "new_this_week": 2,
+ "rejected_this_week": 4,
+ "rejected_scored": {
+  "closed": 0,
+  "hits": 0
+ },
+ "score": {
+  "closed": 0,
+  "hits": 0,
+  "brier": null,
+  "brier_naive": null,
+  "evaluation_start": "2026-12-16",
+  "review_after_weeks": 26,
+  "min_closed": 30
+ },
+ "shadow": {
+  "since": "2026-12-09",
+  "shadow_pct": 0.0,
+  "radar_pct": 0.0,
+  "vwce_pct": 0.0,
+  "n_active": 2,
+  "weights": "DFEN:0.8333 EXH1:0.1667"
+ },
+ "cards": [
+  {
+   "id": "T001",
+   "status": "active",
+   "fund": "DFEN",
+   "horizon": "6m",
+   "probability": 0.6,
+   "probability_proposed": 0.565,
+   "agreement": 2,
+   "base_rate": 0.72,
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "title_en": "The threat of American troop withdrawal speeds up European defence spending.",
+   "title_nl": "De dreiging van Amerikaanse troepenterugtrekking versnelt de Europese defensie-uitgaven.",
+   "trigger": "A Pentagon memo prepares to pull troops from Europe and halt Ukraine aid in a US government shutdown (N47, N48). NATO's chief has had to respond publicly (N21, N45), against a backdrop of rising NATO defence budgets (N19).",
+   "chain": [
+    {
+     "step": "The US uses its European presence and Ukraine aid as budget and political leverage",
+     "mechanism": "Even if a shutdown is avoided, the memo shows US commitment is conditional, and European governments price in that risk",
+     "precedent": "After the 2025 Munich and NATO summit shocks, European governments accelerated defence plans"
+    },
+    {
+     "step": "Europe fills the gap with its own procurement and Ukraine support",
+     "mechanism": "Extra budgets and joint EU purchases go to ammunition, air defence and land systems, with a preference for European suppliers, in line with the EU's more assertive trade stance (N59)",
+     "precedent": "The 2022 invasion triggered order books and rerating at European defence companies"
+    },
+    {
+     "step": "Higher order books lift earnings expectations for the defence names in DFEN",
+     "mechanism": "Visible multi-year contracts support earnings estimates in a fund that has lagged the market over twelve months",
+     "precedent": "European defence stocks re-rated sharply in both 2022 and 2025"
+    }
+   ],
+   "priced_in": "Little priced in. DFEN ranks only 14 (score 57), returned 5.0 over twelve months against 15.3 for VWCE (D01), and sits just 1.3 above its 200-day average. The 3m return of 7.3 shows the move is starting, but the shutdown and troop risk is not yet reflected.",
+   "falsified_if": [
+    "The US budget is passed without a shutdown and the troop memo is formally withdrawn, while European governments announce no new defence measures",
+    "Peace talks over Ukraine reduce the urgency of procurement",
+    "DFEN falls below its 200-day average and stays there for a month"
+   ],
+   "counter": "The troop memo only applies in a shutdown (N47, N48), and NATO's chief still expresses trust in Trump (N45), so the shock may pass. DFEN holds large US contractors whose payments a shutdown could delay. It returned only 5.0 over twelve months against 15.3 for VWCE, so recent momentum argues against the high 0.72 base rate. ECB hikes (N10) tighten fiscal room. The longer base-rate record still supports a probability above even.",
+   "sources": [
+    {
+     "title": "Ranked: NATO Countries by Defense Spending (2014 vs. 2026) - Visual Capitalist",
+     "source": "Visual Capitalist",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanhIQWFoODJnSkhPdjBXQVFGU2tPZ0pDU250MGFyaFdqdDJDTHpEZUdjVFJ0UHBWSlBmd0RiZEZKdUhRbE80OXgxX09hV0JlNy1sMG5YT3JpczlYdDdfa3B4dnhCbFlyT1VNMVhYUjdxM1hXUFRBR3hWNW5uT1VWdGY5REZ2MjFDbzF4eTdfN0NEUQ?oc=5",
+     "feed": "News - defence",
+     "nid": "N19"
+    },
+    {
+     "title": "NATO chief responds to Trump’s threat to pull troops from Europe and end Ukraine aid - The Independent",
+     "source": "The Independent",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFh0TVJJSUJPZ1FUZ2t1NGJjZzFfMmtXWnNhekZRQ0JBaEFrc3l0bXNrNmNXV05VNnF4dXdIQ2E3eXlaVzNfTXJHYXgzYmRZRFJsZ2lXN2I2RnZ1V0FmSFBlRGJqeHJLTUpZbFVDMHphTGlVZXg3YTN6S3JUelE0SENKd0ZCNlBwbm1XTFVNZlpKcDJHZVVlWnBxT3F0bXJFc24wSWtGLVJ1aXZEUFloaTRBMDhIZG5jWEphOQ?oc=5",
+     "feed": "News - defence",
+     "nid": "N21"
+    },
+    {
+     "title": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2Zjl",
+     "feed": "News - defence",
+     "nid": "N45"
+    },
+    {
+     "title": "The German far right is no US ally. It says so itself. - Atlantic Council",
+     "source": "Atlantic Council",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZDZuLW9iV2dtUzYwWUczME5ZWlVWODBDVHlwdi1zSDU0YUdmNHdhYXMzbHF0Wm5BcEw4VVdMYVhRZHpXOXZQVHhyeVdmVW9pQ2NHa01EWkxXZjlNQnhXZXdWUk1ZeTNqdkYwQ2tHaU9CY3BnVzhabm5tRGNjYXNCdzlsck8tZ0dEQi1qSTBlOGVmaGdQLWgtVF9GN3ZFT1RKSmZfSXllYXhxV2dodFpEYUZpQ3FsdlFrWlFzV3d4M0o",
+     "feed": "News - defence",
+     "nid": "N46"
+    },
+    {
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down - BBC",
+     "source": "BBC",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNkNFR0tCOHE4SV9tS0xRaTFaZTJFbkszdUQtVG9OSzBPNWkxVmR3c04yNm5zTjFVZG10ZzRxOGduQ3JpVF92ZXNMbndtWGVYM1dRd1FLUjJaMk0?oc=5",
+     "feed": "News - defence",
+     "nid": "N47"
+    },
+    {
+     "title": "Pete Hegseth Memo Pulls Troops From Europe, Ends Ukraine Aid In Shutdown - Newsweek",
+     "source": "Newsweek",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbDBZNnNsd01SUGtvNTBRVTFjMHQycG9Fd2FZSDJub3ZEZlQwN3F5M0ltY2pJNm5vRmlXVTU5V2FfOVZxNTBnZXNVRWFzdkM1SjBsdGF3TlB5VUJFd29nbTZOckpXdW1QYUhSbHdWQlJGeXRLVUwyLURkV1lnLTM2Wl9HOURxcHF0eGdKSWE4UQ?oc=5",
+     "feed": "News - defence",
+     "nid": "N48"
+    },
+    {
+     "title": "New EU ‘Kill Switch’ Aims to Even Trade Odds With US and China - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUNOVzBOYlBSMHFIUmhIT1Boa1ZVWnhYdVRLeVJlMURfdThMa2stdTdyOUlwZldobzJtWVA5djBMaEhxQmt4TlgyT1IxM0FmNDZmdG5XRGhzMWNkbHBGT3FMWnRpYXAyV05wQnN6UGZycjVETldyRkMwNmhXbUNzMkJ1TzlKWVdlMk9tQU1WenBicldwTGttcWIzUFhEcTBITk1IUm1SX0VpZHBCTkI1ag?oc=5",
+     "feed": "News - trade",
+     "nid": "N59"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "T002",
+   "status": "active",
+   "fund": "EXH1",
+   "horizon": "3m",
+   "probability": 0.52,
+   "probability_proposed": 0.57,
+   "agreement": 1,
+   "base_rate": 0.56,
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "title_en": "European oil majors gain from the Iran supply squeeze and a weak euro.",
+   "title_nl": "Europese oliemaatschappijen profiteren van het Iraanse aanbodtekort en een zwakke euro.",
+   "trigger": "The US is tightening the squeeze on Iran's oil revenues (N13) as the US-Iran war shows no path to a treaty (N43, N17). Gulf exports face shipping attacks (N14), and Libya's output is exposed to spillover risk (N44). Meanwhile EUR/USD has fallen from 1.1592 to 1.088 in three months (D12).",
+   "chain": [
+    {
+     "step": "Sanctions enforcement and shipping risk keep sanctioned and Gulf barrels constrained",
+     "mechanism": "Enforcement against shadow-fleet networks (N15) removes discounted supply, and attacks raise freight and insurance costs, so a risk premium holds in Brent",
+     "precedent": "In 2019 and again in 2022, sanction and attack episodes kept crude volatile and supported the cash flows of integrated majors"
+    },
+    {
+     "step": "European majors earn in dollars but are listed in euros",
+     "mechanism": "A weaker euro (D12) lifts euro-reported earnings and buyback capacity on top of any oil-price support",
+     "precedent": "In 2022, EUR weakness combined with high energy prices made European energy the top sector in euro terms"
+    },
+    {
+     "step": "A reflationary regime with eurozone inflation at 3.7 (D13) and the ECB hiking (N10) favours cash-generative value sectors over long-duration equity",
+     "mechanism": "Rising discount rates weigh on growth stocks, while high-dividend energy names hold up relatively well, which matters against a tech-heavy VWCE",
+     "precedent": "In 2022, during ECB and Fed hikes, energy beat world equity by a wide margin"
+    }
+   ],
+   "priced_in": "Partly priced in. EXH1 is up 37.0 over twelve months but flat (-0.0) over three months and only 3.7 above its 200-day average. The global energy fund XDW0 is further extended (vs200d 9.4, 3m 4.1). The European variant has not yet priced a renewed escalation and still benefits from the currency effect. As a radar-only fund it has no momentum rank.",
+   "falsified_if": [
+    "A credible US-Iran ceasefire or treaty framework emerges",
+    "EUR/USD recovers above 1.1193, its level of a month ago (D12)",
+    "EXH1 lags VWCE while Brent rises, which would point to windfall-tax or political risk instead of oil"
+   ],
+   "counter": "Despite war headlines, EXH1 was flat (-0.0) over three months, which suggests the premium is fading. Goldman says Gulf exports are adapting to attacks (N14), and US demand for Venezuelan crude is weak (N16). Global hikes (N08, N10) and slower growth (N12) could cool oil demand. If the euro rebounds, the currency tailwind reverses. A modest edge over the 0.56 base rate does not survive these risks.",
+   "sources": [
+    {
+     "title": "U.S. Tightens the Noose on Iran's Oil Revenues - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnVNelE1OEhrQmV1ZGJfTFVsNGxhcWdJQUNJbHNNcExqNWhsWDhIN2x2azdqZDQ3TUttU1F2dHZ5eW5wXzJfQ3RoZDJScGIzLXpmaVBzZHJ1ZnFOMEpsc1l0bURHWWFGOTMzMUZ4QWhzcm9YajJTU1NmWXpBYUNRdFhEaE14dWF5UEhKbUlLYmJGVERzeElweNIBngFBVV95cUxNbGpZRkprQktsN2Z1NXFCQzZIYjdtWWtoaWV1MFh",
+     "feed": "News - geopolitics and oil",
+     "nid": "N13"
+    },
+    {
+     "title": "Gulf oil exports adapt to shipping attacks, Goldman Sachs says - Oil & Gas 360",
+     "source": "Oil & Gas 360",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkFzU1N1Y09hVDh0NDJFTmdqSkNQbHpEc2FPVWo2eEhSbDJKdFRfSjkwTTE2Z0RFUnJMekhVcUlzZ0otQVhWVWVQUHRSTHRRQW5Rc3U5RUpVSG1lSnlWcjc5TE1jWElwTENqVGh1d1NJcHhoVVNhaGsybm4tQndXT2FOWnRZT2FxamhaaW5MZlNkLXBYdXc?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N14"
+    },
+    {
+     "title": "COMMENTARY: Why the Experts Cannot Agree on Where the US-Iran War & Oil Is Headed - Jim Warren - EnergyNow",
+     "source": "EnergyNow",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWkwzYUF6RXRNN1NZTjRnR2w4UVZJRi1pR3Itb1JJTExUZTFfWjdmdGdPWlNnVXp2WTk0TmZMSGs2a0NfS0tSQTB3QjZ3S2JjM2VPSFhDY0FGekhlRktJNHBCaVNlUkRKY05MR3BvNW9mOHRrUEQ5dUVzYzlXSlEwbTVQRV83ZUJHemd0d25jNWFDVjJ3MERnMVh1SEJBZDZkQTNqRFRNUG9xbktfc1EyM1FHRVVoUnh5RnV2S0ZiN09",
+     "feed": "News - geopolitics and oil",
+     "nid": "N17"
+    },
+    {
+     "title": "Iran Urges Households to Cut Heating as Gas Output Edges Higher - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2tpbWFBYXE3THhhbkg4c1kyVlZOcE8xWGxLbVdSMkJoU25hV3FKU2laSExqWUUzUlVsR3JGaWEyWjZwU0ZRNUhKN0pOdFZMbkFFQ29rZHRwampnTDZVbjFTX1dGelEwRThqcnVCVVJvTFRWbnpvUTdIRjU2a0lON0tQak9zUlVIQTF5UnN0RGlyRlp1MFBiX0VRYzJmUXJpQnB3ZjZzV1g2R2Vwa3cwcnZTY0RhVnFIMGlz0gHAAUF",
+     "feed": "News - geopolitics and oil",
+     "nid": "N18"
+    },
+    {
+     "title": "European Economic Outlook: Growth holds up despite the energy shock - EY",
+     "source": "EY",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcnUyQmRxVGVYSEpXMnVkNnc3UFBWNFB3XzQ2M2JUdGpPQlY0SVMtRC1QX1VNd1RQR0NUV1I1bTRfenRZdVI2ckV1Ni1nLUJsY0xYcVFIUHRYTHZnVjJGN3BXWG8wVktFOGd5UG9SMjZJRXczU1QwUFBJMjBXOG5DZENVSFU0UGhGU1ROZktIOXhzam9GNXlncTdqbWt3Vzdr?oc=5",
+     "feed": "News - inflation",
+     "nid": "N39"
+    },
+    {
+     "title": "Neither Peace nor War: Why the Iran War Won’t End Without a Treaty - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcm0tZGtqMlpoRHI2MnlSa29taVlUM194UFpUclZSVUdpNl9EM0Z6cDIzQzA2T3BBbTlaR05xcnQ2X1BDTHJpNHlMOWZ5X0tYa1hUN3NQSTYtdzRtT3c0SGV0STk2ZUoybmpaQnp6YlF4TUllNlVfY2hXZHN3cVNLS1J5aTFnQQ?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N43"
+    },
+    {
+     "title": "Libya's Oil Revival Threatened by Spillover From the Ukraine War - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmk3em02YkRPRklkOHYwUnJSVmJwa2RfdnZEcGktLVg5RGhTTGMtZ2dDeThWck0yQVFrSGVhd0ZjRzR4LXI0VWowaDByYXdaUGZQWU1CbmJkaXEwYU1PcmtFdjhOT2E1Z2lQdHFNQ1pjUk45LUplRm1rM05mblZ0RV9Bb0U0SWlaYnZXT2hGS0d3X3p2R3paYnAxSjlsMVllSmFhUk5MNW9fYTl60gGyAUFVX3lxTE1wOWkwaW04NFd",
+     "feed": "News - geopolitics and oil",
+     "nid": "N44"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-09",
+     "value": 1.088,
+     "value_1m_ago": 1.1193,
+     "value_3m_ago": 1.1592,
+     "value_1y_ago": 1.1637,
+     "did": "D12"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.52
+    ]
+   ]
+  },
+  {
+   "id": "T003",
+   "status": "rejected",
+   "fund": "4GLD",
+   "horizon": "3m",
+   "probability": 0.5,
+   "probability_proposed": 0.54,
+   "agreement": 1,
+   "base_rate": 0.57,
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "title_en": "Political pressure on the Fed revives gold after its sharp decline.",
+   "title_nl": "Politieke druk op de Fed geeft goud na de forse daling nieuw leven.",
+   "trigger": "The White House is openly pressuring Fed board members to cut rates (N04, N05) just as the Fed hiked (N06). Chairman Warsh's dovish remarks pushed gold to a three-week high (N09). 4GLD rose 3.61 in the week (D08).",
+   "chain": [
+    {
+     "step": "Open political pressure combined with a dovish chair raises doubts about the durability of Fed tightening",
+     "mechanism": "If markets suspect the Fed will cut before inflation is beaten, real-yield expectations fall and inflation risk premia rise. That is the classic setting in which gold gains.",
+     "precedent": "In the 1970s, political pressure on the Fed under Burns coincided with a major gold bull market."
+    },
+    {
+     "step": "The Iran conflict and oil supply risk add geopolitical hedging demand",
+     "mechanism": "The unresolved conflict described in N43 and N13 sustains central bank and investor demand for non-sovereign reserve assets.",
+     "precedent": "In 2022, reserve diversification after sanctions lifted central bank gold buying."
+    },
+    {
+     "step": "Gold rebounds from an oversold position relative to VWCE",
+     "mechanism": "Gold is down 7.6 over three months and 7.7 below its 200-day average while world equity is flat. Mean reversion plus a new catalyst favours a catch-up.",
+     "precedent": "In late 2018, gold rebounded after the Fed pivot narrative emerged."
+    }
+   ],
+   "priced_in": "Little. 4GLD ranks 28 with score 20 and a down trend. The weekly bounce of 3.61 is only the first sign of repricing.",
+   "falsified_if": [
+    "Fed communication turns clearly hawkish and US real yields rise",
+    "Gold falls back below its early December level within a month",
+    "A durable Iran settlement removes the geopolitical premium"
+   ],
+   "counter": "The Fed actually hiked and signals more increases (N06, N08), which is a headwind for gold. 4GLD remains in a downtrend, 7.7 below its 200-day average, with score 20. The weekly bounce of 3.61 rests on one dovish remark (N09) and may fade. Political pressure only helps gold if the Fed gives in, and so far it has not. The 0.57 base rate is offset by the hawkish policy action.",
+   "sources": [
+    {
+     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+     "source": "CNBC",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblF",
+     "feed": "News - central banks",
+     "nid": "N04"
+    },
+    {
+     "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+     "source": "PBS",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0RuSmVRTW9xUE9iSFhhRV84Wkh3ZEx3WFAwZmZJUlZmb3FaajhzLWVYVTJlaWRCbjNKVkNxQVR1VmRIZUpIUUVlRS16VGdwSlZCeWJad1JXbDdLQ2Jsa2p2SGF2a1dXLXNYdlMteGFYN3VFTjBJeUtic0x0b1NHTVhJWlUxVXJDeEFvWHRCRkpwR3NmRkIyMUpLTDQzbkl5bFBLQ0k3TUFvTThuc0E5bExjX0VFOWh2Mmc?oc=5",
+     "feed": "News - central banks",
+     "nid": "N05"
+    },
+    {
+     "title": "Federal Reserve raises interest rates by quarter point to combat inflation - The Hill",
+     "source": "The Hill",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjl",
+     "feed": "News - central banks",
+     "nid": "N06"
+    },
+    {
+     "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+     "source": "WSJ",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
+     "feed": "News - central banks",
+     "nid": "N08"
+    },
+    {
+     "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+     "feed": "News - central banks",
+     "nid": "N09"
+    },
+    {
+     "title": "U.S. Tightens the Noose on Iran's Oil Revenues - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnVNelE1OEhrQmV1ZGJfTFVsNGxhcWdJQUNJbHNNcExqNWhsWDhIN2x2azdqZDQ3TUttU1F2dHZ5eW5wXzJfQ3RoZDJScGIzLXpmaVBzZHJ1ZnFOMEpsc1l0bURHWWFGOTMzMUZ4QWhzcm9YajJTU1NmWXpBYUNRdFhEaE14dWF5UEhKbUlLYmJGVERzeElweNIBngFBVV95cUxNbGpZRkprQktsN2Z1NXFCQzZIYjdtWWtoaWV1MFh",
+     "feed": "News - geopolitics and oil",
+     "nid": "N13"
+    },
+    {
+     "title": "Neither Peace nor War: Why the Iran War Won’t End Without a Treaty - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcm0tZGtqMlpoRHI2MnlSa29taVlUM194UFpUclZSVUdpNl9EM0Z6cDIzQzA2T3BBbTlaR05xcnQ2X1BDTHJpNHlMOWZ5X0tYa1hUN3NQSTYtdzRtT3c0SGV0STk2ZUoybmpaQnp6YlF4TUllNlVfY2hXZHN3cVNLS1J5aTFnQQ?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N43"
+    },
+    {
+     "what": "Gold (4GLD)",
+     "week_pct": 3.61,
+     "return_3m_pct": -8.0,
+     "return_12m_pct": -3.8,
+     "did": "D08"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "T004",
+   "status": "rejected",
+   "fund": "EXH5",
+   "horizon": "3m",
+   "probability": 0.49,
+   "probability_proposed": 0.56,
+   "agreement": 1,
+   "base_rate": 0.47,
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "title_en": "European insurers beat world equity as the ECB keeps raising rates.",
+   "title_nl": "Europese verzekeraars presteren beter dan wereldaandelen doordat de ECB de rente blijft verhogen.",
+   "trigger": "Economists expect ECB hikes on December 17 and next quarter (N10, N37). The deposit rate has already risen to 2.5 from 2.0 a year ago (D09). The AAA 10-year yield fell to 3.2302 from 3.5227 three months ago (D11), flattening the curve.",
+   "chain": [
+    {
+     "step": "The ECB keeps raising short rates to fight inflation of 3.7 (D13)",
+     "mechanism": "Higher short and mid-curve rates lift reinvestment yields on insurers' large fixed-income portfolios. Insurers' liabilities are long-dated, so a flatter curve does not squeeze them the way it squeezes bank net interest margins.",
+     "precedent": "In 2022 and 2023 European insurers outperformed broad equities as rates normalised."
+    },
+    {
+     "step": "Investors rotate within financials away from banks",
+     "mechanism": "EXV1 fell 10.9 over three months despite hikes, which shows the market penalising bank credit and curve risk. Insurers offer rate sensitivity with lower credit beta and high payouts.",
+     "precedent": "In late-cycle tightening phases insurers have tended to show lower drawdowns than banks."
+    },
+    {
+     "step": "Defensive, high-dividend insurers outperform a world index that is under pressure from US tightening",
+     "mechanism": "VWCE is falling (week -1.68) as the Fed hikes and signals more (N08). Insurers' low beta and dividends help total return relative to VWCE.",
+     "precedent": "In 2022 insurance indices beat world equity during the Fed hiking cycle."
+    }
+   ],
+   "priced_in": "Substantially. EXH5 is up 9.2 over three months and 20.8 over twelve, and sits 11.1 above its 200-day average, so the rate story is already recognised. The remaining edge is that further hikes are expected but not yet delivered, and relative defensiveness persists.",
+   "falsified_if": [
+    "The ECB holds rates on December 17",
+    "A broad risk-on rally led by tech or semiconductors lifts VWCE sharply",
+    "Euro credit spreads widen markedly and hit insurers' bond portfolios"
+   ],
+   "counter": "EXH5 sits 11.1 above its 200-day average and is up 20.8 over twelve months, so the rate story looks largely priced. Inflation eased from 4.0 to 3.7 (D13). The AAA 10-year yield fell from 3.5227 to 3.2302 (D11), which cuts the reinvestment yields insurers earn on long bonds. Any sell-off in stretched defensive winners could hit this fund hardest. The edge over the 0.47 base rate is thin.",
+   "sources": [
+    {
+     "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N10"
+    },
+    {
+     "title": "Will the ECB Raise Interest Rates Again in 2027? - Morningstar",
+     "source": "Morningstar",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5",
+     "feed": "News - central banks",
+     "nid": "N37"
+    },
+    {
+     "title": "Incoming ECB President De Cos Backs Gradual Rate Hikes, Signals Policy Continuity at Parliamentary Hearing - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GSlhEVWl3cHFYaldTYTlYZXVZT0VrZW1jcWtmLTlOZXl0UHFHbmU1SW41MnhHcjhKeGNxcnJjNjctdUgyY2dhdW92bmFaQ3ZRMXNzejIwZzNWYWZSOTdYTEJJYVdBbW54d295dUlKTDVvN25fdXc?oc=5",
+     "feed": "News - inflation",
+     "nid": "N42"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -1.68,
+     "return_3m_pct": 0.6,
+     "return_12m_pct": 15.3,
+     "did": "D01"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-09",
+     "value": 2.5,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.25,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-09",
+     "value": 3.2302,
+     "value_1m_ago": 3.272,
+     "value_3m_ago": 3.5227,
+     "value_1y_ago": 2.9324,
+     "did": "D11"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.49
+    ]
+   ]
+  },
+  {
+   "id": "T005",
+   "status": "rejected",
+   "fund": "XDWI",
+   "horizon": "6m",
+   "probability": 0.46,
+   "probability_proposed": 0.56,
+   "agreement": 1,
+   "base_rate": 0.43,
+   "lens": "technology, industry and long structural trends (AI, electrification, demographics, defence)",
+   "lens_nl": "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)",
+   "title_en": "Power and cooling bottlenecks from artificial intelligence lift broad industrial stocks.",
+   "title_nl": "Knelpunten in stroom en koeling door kunstmatige intelligentie stuwen industriële aandelen.",
+   "trigger": "Several items point the same way. onsemi expects AI data centre revenue to double in 2027 with industrial demand improving (N23). Tesla's Megapack backlog stretches into 2027 as AI data centre battery demand is set to double (N51). Samsung pays a large sum for a US data centre cooling specialist (N25). Grid operators struggle to approve AI electricity demand (N26).",
+   "chain": [
+    {
+     "step": "AI capex rotates from chips toward power, storage, cooling and grid hardware",
+     "mechanism": "Compute is constrained by electricity and thermal limits, so incremental spend flows to electrical equipment, HVAC, switchgear and construction",
+     "precedent": "Through 2024-2025 electrical equipment and cooling suppliers outperformed semiconductors once power became the binding constraint"
+    },
+    {
+     "step": "Strategic M&A sets higher valuation marks for industrial suppliers",
+     "mechanism": "A large acquisition of a cooling specialist (N25) signals scarcity value and re-prices listed peers",
+     "precedent": "Industrial acquisitions in the data centre supply chain in 2024-2025 lifted peer multiples"
+    },
+    {
+     "step": "Broad industrials capture this without semiconductor drawdown risk",
+     "mechanism": "The industrials sector blends electrification beneficiaries with reflation-friendly capital goods, fitting the regime while semis are in a downtrend",
+     "precedent": "In reflationary phases with rising capex, industrials have tended to beat tech-heavy world indices"
+    }
+   ],
+   "priced_in": "Modestly. XDWI is radar-only with no rank or score. Its 3m return of 2.6% and 12m return of 15.6% roughly match VWCE (0.6% and 15.3%, D01), and it is only 2.2% above its 200-day average. The pivot from chips to power hardware is not reflected in the sector.",
+   "falsified_if": [
+    "Hyperscalers announce capex cuts or data centre project cancellations within the next quarter",
+    "XDWI underperforms VWCE by a clear margin over the next three months while semiconductors recover",
+    "Fed signals further hikes (N08) that push industrial order surveys into contraction"
+   ],
+   "counter": "Broad industrials are cyclical, and both the Fed (N08) and the ECB (N10) are tightening into a slowdown (N12). The AI power exposure is diluted by aerospace, transport and machinery names. Electrification winners may sit in utilities or specialised funds rather than this sector. XDWI only matched VWCE over twelve months, at 15.6 versus 15.3, and the base rate is 0.43.",
+   "sources": [
+    {
+     "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves - TradingView",
+     "source": "TradingView",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGg1VDV3N0RLaVV3RGMzdW9GSnRkek5kQnJSMmdKUmgxazUyZEJJNzdqSVlOcTZJMHVEd0V3UkFCa0hzVHZBelUxSkQteGpOVWx0ZlRNUEcySlUxcFlzc1BrNUVkZEUxN19yNFg0T0FMUmNET0Z0ZlFqOVMwWTdlOVE3dDBFZ0JTM0NBN2w5TUo3RG9paHBwNlRJd2hLbVdaSGw0NG9kdnVlanBJQU9KaGZwMURhZmJmNmoxcUhKcnZ",
+     "feed": "News - AI and power",
+     "nid": "N23"
+    },
+    {
+     "title": "2 Firms Unveil Modular Data Center: Rimac x ECOBLOX - shattered.io",
+     "source": "shattered.io",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb01BdjRTNWFDZUtwcnRTdzVlS09BWGR1VW5UYk1DODFhaVhJNzNxNDN3QnA0aTF6WGZ5cDJKQ0prQ0dWWFVyUDVMX0JneEpxZm5EZWc1c0dONHl6MF9WZVJJMXdQYjJlVWhUemRrYlJnNk9RNGdZLW5GbFlOb2ppcHZPYkdUbUNQNi1XREVSRFpKRnVvUWI3VA?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N24"
+    },
+    {
+     "title": "Samsung pays $14.5 billion for US data centre cooling specialist - France 24",
+     "source": "France 24",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWURVMzd6STZSWkxwZmI4VW1pZHduaG5LaUJldzh1M3B3TXNJWWlBb2ZqLURHckJBZ3VZaXZ4OVl1eC1oQlkxVkZBOXhZemZ4RDA1emVIS3FlS2NYV0dmU3NhMlE4VWl2OTlCUzd1NEVOc3dZUEZ1TjlhTGJ2SEpULUJIbjhMREN3Y1piOElCM0QyQWlEWVhKcWhlRTVudDlGcFZSR21ha0FGZUhXbGVv?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N25"
+    },
+    {
+     "title": "THE AI DATA CENTRE OPPORTUNITY: How Will Alberta Approve the Incredible Demand for Electricity From AI Data Centres? - Yogi Schulz - EnergyNow",
+     "source": "EnergyNow",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT29tU3VHNG05TlRYOWZLcmJGT0JmVmV4ODIwbFFUVkdvS3lFVEdTQThZNnZ5UkdMNEd1Q19lRGZiQ2ItemdQVzQ5X0Jqb2licy15ZlJLcEROU09vb2FTWm1TNWtmdm5ZM3FaWk5JRkYtbDlFT1JvN00tNEN3clFpeFlyNVBfMDBEUEQ3Z0JMSXE3Nk5CaGZ1YkpvOXZOUklTdlZra2dhTDQ4UU9KcXNsQ3BjazhzSmQxQkczTWxCRDF",
+     "feed": "News - AI and power",
+     "nid": "N26"
+    },
+    {
+     "title": "Yonghua Song: Two time-staggered curves, how AI and energy co-evolve | 2026 AIE Electronics Exhibition - 36Kr",
+     "source": "36Kr",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NMDJzc3hRYWJXRjJuMi1BaElHdjRYX1VFaWJqd2Qxbk5DNm0xLUpkbG1BMVlZbkI2cndDMXNwNnJramMzUDNPbWJsQVRaUjVBMWZj?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N49"
+    },
+    {
+     "title": "AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce - TrendForce",
+     "source": "TrendForce",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEbk5pdUswNEJfX0daWjE3TXNxLTFneUlvemhUQzQ3OVJ5RVhETUZEVVo4LXpKdHBSNmtZZjNlVEE3SV9ncTNfM2tyUUJjTE1uNzFPN3RfMmszUHNoYlJzR0RueDdzTnBBVllMNGhaNkE?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N50"
+    },
+    {
+     "title": "Tesla's Megapack Backlog Stretches Into 2027 as AI Data Center Battery Demand Set to Double - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USk0tSE1IMk1kN3dJRkxZR1BMckZldERyaGdEbWRHUmItUDMzYXVzZV9tLUVoUEtUUkw2VHZGUkM3MzByeE5Cbi1LaWRhTHllZngyTmlWVXB5XzFiaHYwOVBKbFNlM1pza1Q4VElSQ2RjUURzV2c?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N51"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.46
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "EXV1": {
+  "price_12m_pct": 14.64,
+  "total_12m_pct": 19.08
+ },
+ "IQQQ": {
+  "price_12m_pct": 10.84,
+  "total_12m_pct": 12.28
+ },
+ "EXH1": {
+  "price_12m_pct": 36.96,
+  "total_12m_pct": 41.21
+ },
+ "XDW0": {
+  "price_12m_pct": 47.22,
+  "total_12m_pct": 47.22
+ },
+ "VWCE": {
+  "price_12m_pct": 15.31,
+  "total_12m_pct": 15.31
+ },
+ "radar_pool": [
+  "XDW0",
+  "XDWM",
+  "XDWI",
+  "XDWC",
+  "XDWS",
+  "XDWF",
+  "XDWT",
+  "XWTS",
+  "XDWU",
+  "EXH1",
+  "EXV6",
+  "EXH4",
+  "EXV8",
+  "EXV5",
+  "EXV9",
+  "EXH3",
+  "EXH5",
+  "EXV3",
+  "EXV2",
+  "EXH9",
+  "EXV4",
+  "ZPRR",
+  "XDEW",
+  "SXRT",
+  "EXS1",
+  "IAEX",
+  "XSMI",
+  "XDUK",
+  "SXR1",
+  "DBX5",
+  "DBX8",
+  "IQQB"
+ ]
+}
