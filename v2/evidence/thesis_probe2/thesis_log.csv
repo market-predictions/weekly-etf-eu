@@ -1,0 +1,7 @@
+date,event,id,fund,horizon,probability,detail
+2026-12-09,new,T001,DFEN,3m,0.58,A threatened American troop pullback pushes Europe to accelerate its own defence spending
+2026-12-09,new,T002,EXV1,3m,0.52,"ECB hikes may revive European bank shares, but a flattening curve limits the upside"
+2026-12-09,rejected,T003,4GLD,3m,0.46,"red team: The dovish read rests on one headline (N09), while the Fed actually hiked and signals more increases are likely (N06, N08). That is exactly the first falsifier, and it is already partly visible. 4GLD "
+2026-12-09,rejected,T004,IQQI,6m,0.42,"red team: The outside view is poor: IQQI beat VWCE only 0.33 of the time over this horizon. The AI-power headlines (N52, N24, N25) are about batteries, chips and cooling, not about the regulated utilities and t"
+2026-12-09,active,T001,DFEN,3m,0.58,
+2026-12-09,active,T002,EXV1,3m,0.52,
