@@ -20,4 +20,4 @@ beleggingsregels of benchmark wijzigen (`v2/policy.yml`) · fondsen toevoegen aa
 - 2026-11-15 — Vaste kern (VWCE + EUNA) blijft; benchmark 70% VWCE / 30% EUNA; IWDA en SXR8 alleen referentie.
 - 2026-11-15 — Werkwijze: uitkomst-eerst (dit bestand + `AGENTS.md`); oude opzet gearchiveerd in branch `archive/v1-pre-outcome-model-2026-11-15`.
 - 2026-11-14 — Herbouw v2; startportefeuille 14 aug 2026; gratis data (Yahoo + Alpha Vantage); automatisch versturen; proefperiode alleen naar eigenaar.
-- 2026-12-14 — Kansenradar (alleen informatie): top 5 + 5 radarkandidaten + max. 6 eigen thema's (bevestigd door eigenaar 14-12), wekelijks vastgelegd voor een 13-wekencontrole. AI-tekst heeft een lengtebudget. Voorstel (akkoord eigenaar nodig): normale week ≤ 4 pagina's, drukste week ≤ 5.
+- 2026-12-14 — Kansenradar (alleen informatie): top 5 + 5 radarkandidaten + max. 6 eigen thema's (bevestigd door eigenaar 14-12), wekelijks vastgelegd voor een 13-wekencontrole. AI-tekst heeft een lengtebudget. Normale week ≤ 4 pagina's, drukste week ≤ 5 (besluit eigenaar).

@@ -55,7 +55,7 @@ def report_renders() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         res = R.render(wf, wc, Path(tmp))
     for lang, r in res.items():
-        # A normal week must stay at 4 pages (above); the busiest week may use a fifth (render allows 3–5). Owner decision pending, 2026-12-14.
+        # A normal week must stay at 4 pages (above); the busiest week may use a fifth (render allows 3–5). Owner decision 2026-12-14.
         check(r["pages"] <= 5 and not r["problems"], f"busiest plausible week, report {lang.upper()} ≤ 5 pages ({r['pages']} pages{'; ' + '; '.join(r['problems']) if r['problems'] else ''})")
 
 
