@@ -1,0 +1,1702 @@
+{
+ "input": {
+  "date": "2026-12-09",
+  "news": [
+   {
+    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+    "source": "ECB press",
+    "date": "2026-12-09",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+    "feed": "ECB press",
+    "nid": "N01"
+   },
+   {
+    "title": "Federal Reserve issues FOMC statement",
+    "source": "Federal Reserve monetary policy",
+    "date": "2026-12-09",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "feed": "Federal Reserve monetary policy",
+    "nid": "N02"
+   },
+   {
+    "title": "A resurgence for the soap that grows on trees",
+    "source": "BBC business",
+    "date": "2026-12-09",
+    "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+    "feed": "BBC business",
+    "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+    "nid": "N03"
+   },
+   {
+    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+    "source": "CNBC economy",
+    "date": "2026-12-09",
+    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+    "feed": "CNBC economy",
+    "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+    "nid": "N04"
+   },
+   {
+    "title": "Economy Watch: The Global Economy in 15 Years - The Conference Board",
+    "source": "The Conference Board",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRUlsazdmQnJTS2pxckcwQ3hucXNuMTQwZ1FEbFhNeFZReEp4NkYtckU5SERJLTNaNkFpLVlfXzE1V2U5c3NWYzBFSC0xY3dBRTA0V0FDOUx4Ul9fWHFaRVFuRDR1Qnk0UTFYT0h2aU9hSUUyM2N4Q25lWDduWENCZERmTmo?oc=5",
+    "feed": "News - world economy",
+    "summary": "Economy Watch: The Global Economy in 15 Years    The Conference Board",
+    "nid": "N05"
+   },
+   {
+    "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+    "source": "PBS",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0RuSmVRTW9xUE9iSFhhRV84Wkh3ZEx3WFAwZmZJUlZmb3FaajhzLWVYVTJlaWRCbjNKVkNxQVR1VmRIZUpIUUVlRS16VGdwSlZCeWJad1JXbDdLQ2Jsa2p2SGF2a1dXLXNYdlMteGFYN3VFTjBJeUtic0x0b1NHTVhJWlUxVXJDeEFvWHRCRkpwR3NmRkIyMUpLTDQzbkl5bFBLQ0k3TUFvTThuc0E5bExjX0VFOWh2Mmc?oc=5",
+    "feed": "News - central banks",
+    "nid": "N06"
+   },
+   {
+    "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+    "source": "Reuters",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+    "feed": "News - euro area",
+    "nid": "N07"
+   },
+   {
+    "title": "Why American consumers are still spending and powering the US economy – and why this could soon fizzle - Insight News",
+    "source": "Insight News",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSHp0WUY5UjFWcllJNDdFUzUxY2V5bm15V3l0SjVSdEE5VE5vZnAxOHl0RzYxbkU4Ml9ybmhzdzZCSEpkQWJhdU8xamY5X29vcEVVYWMwVkYtbmIzLWFVSzN2TzFBb1lCOGFWejFOQ0ZXQlZjdUxDZTZ0aEczVHdZbjJZRG1NVW43UU9lSUk0Z3h5ZGpCY0c2amg5NmVIZnN5Y0NWWWpwWVByYUlST2w5cTI0aVVQc1V0MlI2MXVvNFN",
+    "feed": "News - United States",
+    "nid": "N08"
+   },
+   {
+    "title": "Taiwan - Labour, Taxation, Economy - Britannica",
+    "source": "Britannica",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aUEFBRkhTU3NLNUphUThLd2tQRGtuLWRUU2lsUHBGejR1MHo2RXBReFdPRHl2d0NZSnNKWTV0WHhQaTNteV8ycUFfNVlXTVlkU2VrTGY5eVFqUUpxTURIelhPbmpwQkV6aS1j?oc=5",
+    "feed": "News - China and Asia",
+    "summary": "Taiwan - Labour, Taxation, Economy    Britannica",
+    "nid": "N09"
+   },
+   {
+    "title": "This Managed Futures ETF Owns No Stocks at All. It Has Averaged Nearly 7% a Year Since 2020 Following Trends in Commodities, Currencies and Bonds - 24/7 Wall St.",
+    "source": "24/7 Wall St.",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQU1wM3FOY1V3R0Y1bmJkTmVzZkZteThaaG93ZF9mVlpBbk9hZEthTlpfTjZfMUpSMVF5b3Uybi1SX05NNUctZWhEMzFBbUtPeWluNEZNWmFubjItWUFnZy1pcGpidElmQl9ubFdJY1k0cDFURHlYVF93eHQzeW1NT1ZOWG9uSTlfLXNXQjN0eVJVUEU5d1VSYXdXd2Q1VXoxS29DaHUzRG5mZi0teVR3QlZlQlluTmNfTlpHREZoY3V",
+    "feed": "News - emerging markets",
+    "nid": "N10"
+   },
+   {
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% - CNBC",
+    "source": "CNBC",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzR",
+    "feed": "News - company earnings",
+    "nid": "N11"
+   },
+   {
+    "title": "Citadel Securities Warns Credit ‘Regime Shift’ to Widen Spreads - Yahoo Finance UK",
+    "source": "Yahoo Finance UK",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMEtzbEVhdmwxUjBvOGNQeWhYbUNIaE5NajNMV0ZZV3ZlQmZrYUNJUGJEVklFTVYwUGhhcVJ0eE96R1JDb1lSTC1KQ1JIbVZoRmxrczU5VmhnVnlkOTFPSWQ2bThYTDFKUXRaX2lDQnZvYmVDOUE0VHc5UmFzVGR0Rm1EMkhTLVRuWkh0UmNJOEc?oc=5",
+    "feed": "News - bond markets",
+    "nid": "N12"
+   },
+   {
+    "title": "Commodities Outlook 2027: A fragile return to normality - ing think",
+    "source": "ing think",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVUItdm43SUNTYzhpemtkajlwLXlnSElhWndwMl92VEVhdUtGRGY1NEwyX3pLdjJDS1g1Z2U4bnZpREx5aF9HbDZsSEt1RkExMzZRenU1bHNucE5IeUo4UEpvZ285c01nTlZON1FYREY1TWxyZDNadFdROXFIVkYyTzlFLVZOSmU4LWUyQXV3?oc=5",
+    "feed": "News - energy and commodities",
+    "summary": "Commodities Outlook 2027: A fragile return to normality    ing think",
+    "nid": "N13"
+   },
+   {
+    "title": "Mexico-US Exports Rise 22.6% Despite Higher US Tariffs - Mexico Business News",
+    "source": "Mexico Business News",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUmM4dFI5ckhmYjAwZW9yOXA2YU9jZ0JFbGtoWDg5Y19mN1hYeVVKVk91NUR2N21JaFl0OGlHRXJLaWpnTHM4UW1ucEdWWEZva256ZVhyTGV0Skc1eEdmUDhSWVpQcDliQkctaWgzNHVpQzVQc0RoZkdFZU8zR1ZHeURZVDQwM3NKSEhiVDNuZ2NMNkN3TVRaWm15Wlhrb040SFdmN2lsbGRZZw?oc=5",
+    "feed": "News - trade",
+    "summary": "Mexico-US Exports Rise 22.6% Despite Higher US Tariffs    Mexico Business News",
+    "nid": "N14"
+   },
+   {
+    "title": "Main Sector Rotation ETF (SECT) ETF Price and Holdings - Business Insider",
+    "source": "Business Insider",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRlRSTEoxbUhOaHlGLXB2a3dXZEE0YXlkM05ZR0xrZkZ1Ym5KVXMyVkRvenNoRTM1VUlnRUd2c011bGdTOFBRUERFRmNwVnVLWDJ3elBRMTFyM05zV3Qtd2ZkenZZM3l0VTU3YUhtWXlXT3REd0JmMy1yNnFSUmdqUFVoR3o4eXNGVnc?oc=5",
+    "feed": "News - sectors",
+    "summary": "Main Sector Rotation ETF (SECT) ETF Price and Holdings    Business Insider",
+    "nid": "N15"
+   },
+   {
+    "title": "33 Undervalued Stocks to Buy for 2027 - Morningstar",
+    "source": "Morningstar",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sMzVuazBfQTk5eG1CZE5qcnBwMl9UR3ZtZ2Vrc0RacUE2LTBmd2hNT0hwTUI2VC1YZUxTZ2hGUWtQZGM2ZTN6bHRaUHo3ZTdobTZrcGFvZWZXUG03TlZOaGUxY25MbWNfQXdSTlRaV3NqbTA?oc=5",
+    "feed": "News - healthcare and consumer",
+    "summary": "33 Undervalued Stocks to Buy for 2027    Morningstar",
+    "nid": "N16"
+   },
+   {
+    "title": "Meet My Top 5 AI Stocks for 2027 - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZjBIYVZ1cDZsRkxsQk8zVWMtNkVITkZNYV9WbkUwQUl4dk9vdEcyUFhNMmhvRFl0WGdOY2hFanFQX0ltQmFRR3BGV19NanRHM2ZQemtkYVFtQ0Rmb3U5WUZvb2U0U2ZRc1owQ1FvZW93RUhyVm9fc2RKSU9CblZ6dVRKQVM4SUxrc1IxTVN3?oc=5",
+    "feed": "News - technology",
+    "summary": "Meet My Top 5 AI Stocks for 2027    Yahoo Finance",
+    "nid": "N17"
+   },
+   {
+    "title": "EU Defense Chief Warns Russia Could Attack Europe Soon, Says Bloc Lags Far Behind on Missiles, Drones - Kyiv Post",
+    "source": "Kyiv Post",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMaV9TU09QV0x3Rk5tQjdXVmxxUXgyMW5WRkZUNWt0M2JNbHhZa3pQbm52cnR3X0NfNjV3NFQ2SFVRMkF6VVZyTmo5Zw?oc=5",
+    "feed": "News - defence",
+    "nid": "N18"
+   },
+   {
+    "title": "Existing-Home Sales Decreased 6.2% Month-Over-Month in November, According to NAR Report - National Association of REALTORS®",
+    "source": "National Association of REALTORS®",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQWZLaEJVMVZTcGtsdGFiWkNST0RvRU0zZ2tUUk5CNGlGVGtPZHkwdm9aVWh6SFVLdHFsemw2ajFjeENzbnNobHBjR1ZGRVBOVUdySjN4MnJISVBuVUJUR2JEdDFXNVhBOEhxcGlkaWJMWmI1WUliVU9xMFMySDNPeU83aFlYdm1wNUljSktnQQ?oc=5",
+    "feed": "News - property",
+    "nid": "N19"
+   },
+   {
+    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+    "source": "Federal Reserve monetary policy",
+    "date": "2026-12-09",
+    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+    "feed": "Federal Reserve monetary policy",
+    "nid": "N20"
+   },
+   {
+    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "source": "CNBC economy",
+    "date": "2026-12-09",
+    "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "feed": "CNBC economy",
+    "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+    "nid": "N21"
+   },
+   {
+    "title": "The Heat: Global Economy | 2027 Outlook - Modern Ghana",
+    "source": "Modern Ghana",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVWXRLTklnWjRVYXVqdTlJX21NX0l1eTc1Vkp6Yl9qeEZRUVZuTUlZQ0tMUzEzek83V3AxREtfcmlfT3JVcDZCZ1U1LTZWRk9WMWFZUFRQWXYzZC1JTV9CWdIBXEFVX3lxTFBEa19EQU1JcTU5eXV2RmxwN195ZkJ4dkoxbWVlZVBTVnFvWUZvZFR3M3pYa0ZxOE5nNjlCa2pJTHJFSjFtRnpiMTNPck1LRXN5TmNTWlBWTGVGVGdD?oc",
+    "feed": "News - world economy",
+    "summary": "The Heat: Global Economy | 2027 Outlook    Modern Ghana",
+    "nid": "N22"
+   },
+   {
+    "title": "BOJ seen raising rates to 2% by September, ex-central bank executive says - Reuters",
+    "source": "Reuters",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmdHVmk5Ukk1RGo5NFM2RlQ1Sml4V1hnUzVUam84SnJfcXdqSXplcDdRYVV0VmF1TkdUTWVpTnRFZ3BuNFdFSXc2eEMtWmlDVUJOMG45ZXRUMmV6VGw2cDByLW9DcDBPZHZrLW5xXzNobklIdlFqdGQ5cl9La2FISkg2Z1Fxa1RaY0czM3NaWDFTcVNxbFBYd1BzYUNkUXJfQ0NxZXduX2FCbUtGV2JtdEh6Z0Vkem9WTU5WLXpn?oc",
+    "feed": "News - central banks",
+    "nid": "N23"
+   },
+   {
+    "title": "EY Poland outlook 2027: GDP, inflation and interest rates - CEO Magazyn",
+    "source": "CEO Magazyn",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdUQzZFh2ZzdKTDJJZl9XTEdhSUlrUlMteGdUTnBtaGp6UHEwYjU1TGgxZm9UUFpDSkxJRHM4S0dGdFoyeFhCM25ldjZCclJUU0JaY3d5NTVHLUVHNU51Qm8tTEk0OE5HS0xJVk9VaXNDV1JnN1ZnaGF5S3VZYzRpYg?oc=5",
+    "feed": "News - euro area",
+    "summary": "EY Poland outlook 2027: GDP, inflation and interest rates    CEO Magazyn",
+    "nid": "N24"
+   },
+   {
+    "title": "Here's how the Federal Reserve's latest rate hike could affect you - PBS",
+    "source": "PBS",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTjg3QXlQN2ZhenBrN0JtQXZyaEdMQTVtSmhIUENHR3cwTUFkQjMzVEdYUTZnaDB4VnRmT2dKOUdTMWJwbDlMdzJ1QnhIMkhadkthMlg2OFlkVWtpakNkWVpFREJKZExFYVMxWVV2WC1BWkFRN3V0SWs5ZU0xX2Y5MjI5dU1vOFJ3dUtscVhSMWxVS3RFbHpzNFdncnE4anBkZTY4?oc=5",
+    "feed": "News - United States",
+    "nid": "N25"
+   },
+   {
+    "title": "[Northeast Asian Deterrence] China’s Maritime Ambitions - economy.ac",
+    "source": "economy.ac",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnbjJIM0xGdWJBc2FGY2tKWHFtU1RxUFk0X254UzVydWF1bURKM0VGU0hoRnNTM3NHc2E0aGt1TnlGSHowdnlhZzZwbFpFVzIzODhQWGpFSHRQZw?oc=5",
+    "feed": "News - China and Asia",
+    "summary": "[Northeast Asian Deterrence] China’s Maritime Ambitions    economy.ac",
+    "nid": "N26"
+   },
+   {
+    "title": "Three portfolio plays for investors looking beyond the AI whiplash - The Globe and Mail",
+    "source": "The Globe and Mail",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON19RRWNuVFVoWGR3QlVUQllyRTJCSXdqN09IYnBUMjZIam9Jc3RlZ1pneFhPNGR3cURvT0hhQUJvR1ptRzBzdnFvQVdKeWZQNHFLMW50bTIxbEsyWUFSeEtxWTRjQU9sWFJMeGczUHl4clJVT2RHa1JxcDF3b1VmYzF3STk1ZHlkaUozdUZfU0tEQ3NvU1VUWWZWWXBldWR3Q05lWFhYb1FKMjRIU0FSRnU2bWFlMnZE?oc=5",
+    "feed": "News - emerging markets",
+    "nid": "N27"
+   },
+   {
+    "title": "Profit warning: Martela lowers its revenue and operating result guidance for 2026 - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOendSa1Awcnp5enpwRU9DcG9qQ1RxajNFbHRBcXFuNEpjZm04NkN3WnNnY2gwTkt1bDlyR3NZQ084bU9lRVRrRDdiQ21YUmk1dE1kelhjYjMyc01oTE1YVE5SYi1NcGFRT3BFdEhqbHVWa2tXN1BMalQ4d0M3QzFiOTFLNnF6aUlVSDFLNnBCZTRPZ0pqUWRZQ1JJRzloU1dITTlkcA?oc=5",
+    "feed": "News - company earnings",
+    "nid": "N28"
+   },
+   {
+    "title": "2027 credit outlook: Distinguishing between yield and value - Trustnet",
+    "source": "Trustnet",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX19vdWNPMnNsZ1BEWTJPNjlsWngtbFA5ZndDMHM2b29GT0NMSnJ1NnYybTN2eEwxVEc0cUVjUkhkd2dmbVowdVhMMVRNV0NNVGZlQ3lUM3pSTTZoQzVoZ3FXQTNWU0FWbjVVQzRDUUlkeF8zdXhpYzFrWE5aWEV1emRzSWc0ZWY2ZktGQzg4bFdRLUtrU1ZUNHNfQUx4Zw?oc=5",
+    "feed": "News - bond markets",
+    "nid": "N29"
+   },
+   {
+    "title": "NYMEX: Precious Metals Prices - 08-12-26 - Armenpress",
+    "source": "Armenpress",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DQy02bndkcFJvTmFOUkNRQWx3WmhSMmw2STY4RWZBb2RaeVpMZkR6N25YQmFvS242TXg2MHRpOEk3aFRscS1Jam02U0J6WEd0RFHSAVdBVV95cUxNQy1qT21kQk1mN0ZmYmwtYnQybEtOMERCT09oOHBGdjVoR1UxV3dYSDMzVGhxSU9URHItWnZ5Z0tIdDFrbHoydzZrX1pSMTlERkIxblpVUEU?oc=5",
+    "feed": "News - energy and commodities",
+    "summary": "NYMEX: Precious Metals Prices - 08-12-26    Armenpress",
+    "nid": "N30"
+   },
+   {
+    "title": "Pakistan seeks zero tariffs from China but its export problem goes beyond market access - ThePrint",
+    "source": "ThePrint",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWY2TUZ0UzBiTVMxOVVtU3d5d3ZYWmx1c2lDcFZJWXd0a0ZiRTlhT0pBdHBGNkVPMkJ3MEQydWd5OXJFc1F3RjJUUFZ0RjFaMFh4UmhSUElXcTZVV3dwbndpTnFNTlNwOUJWS1RXZmhOczdlakc2c3dzX3dXdkt3LXJuV21IcGZrcjlTamg1Sk0wSzJUaGI4UG9lUEhiMV9EQ3l1NWZSX0h3Z2NVbGtBYVFBZTloM19iZllaVHZwejB",
+    "feed": "News - trade",
+    "nid": "N31"
+   },
+   {
+    "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+    "source": "BigGo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+    "feed": "News - sectors",
+    "nid": "N32"
+   },
+   {
+    "title": "ARCALYST Sales, Raised Guidance Lift Kiniksa Pharmaceuticals Shares - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVk5VWF3T0RsUnE0UUJ0ZFRzbHVKWDk3WkpTTTZabmlEVnBfbzZPSmkyUzZMcnQ3QnFsTVl6dVcxZWh5M2RoeWlHRVo0bzFYaXZQVVVfZGlhQ0p5QmlyQ05FTndPV1I1dUxDclVwcDlaWmJvaEVvWlN3OTg1cXFmbG0wdnJPVDJGV2ZWZ3ZqellzMUpUWHZXV2xkcGo?oc=5",
+    "feed": "News - healthcare and consumer",
+    "nid": "N33"
+   },
+   {
+    "title": "3 Chip Stocks Facing New AI Export Rules Investors Should Watch - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVGFpRDFndC1aXzBoYUFQX2ktQjhSVUJNUGpQT1pUcFR6ZFNoSDB6b25Tbkktc1VqNG9GOFF4LXNNVGV0RHk3U0JkVjBkSm9kV08zeTAxU1B5UTNEQ0R2b3hISEdOU0JGbkRYQjcxczdyUzladnNMS3lfSFJWcGFtb3RCZGZKMG55MURBTXZoZm8?oc=5",
+    "feed": "News - technology",
+    "nid": "N34"
+   },
+   {
+    "title": "Israeli defense tech looks west as US and European defense budgets keep expanding - The Jerusalem Post",
+    "source": "The Jerusalem Post",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4S1c3RklGWTRRUUJVeEs2Zkc0NV9DZHRCNmhReG1fWnJqS256emZTNUluT3FHbEVsY1hiTXJGc2l4aHVVeW9tV3hIVEhyZmVUcnB2SHNrelNScnc4M1dQYzdubw?oc=5",
+    "feed": "News - defence",
+    "nid": "N35"
+   },
+   {
+    "title": "These Affordable East Coast Cities Emerge as Top Housing Markets for 2027 - Realtor.com",
+    "source": "Realtor.com",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSXplVVpzclhFTkZrT05ld2loTklNQ0xGeE9mM2JNaWRqNldzRnMzOXVwSEJpX2xqVzd6emVxQlNIZUcwa0xXWHFXZmh2ZEMteGdGWkF5eVVxQTBTWi16a1V0XzMzcjI4am1GcFd5dGQtNzR4eWxhZG1hbkNaRTJkSDVCQVFvUXh1Q1JfQVRrdGRJVzZw?oc=5",
+    "feed": "News - property",
+    "nid": "N36"
+   },
+   {
+    "title": "Here is what changed in the new Fed statement",
+    "source": "CNBC economy",
+    "date": "2026-12-09",
+    "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+    "feed": "CNBC economy",
+    "summary": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October.",
+    "nid": "N37"
+   },
+   {
+    "title": "Mastercard’s 2027 Outlook: AI Gains, Inflation and Small Business Risks - Small Business Trends",
+    "source": "Small Business Trends",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHpYdEV5d1A0MWgzMjE2ZElaWHFFYmhheW8wMjhOVHpQM1VwRGVrNlY2SGFPN1RwVEF2SmM3aWZsU1ZsR052bmtGYnl6N0lEWXFWWHFsaGN5Njl3Zm1VckVyazMwdFlzTnppMmlPQ1VNbEQ2MC1sRGJrOGtlNVdXanE5cHFJampoT0c2Tko5M1NBM2V4T3N6M1NmWWk?oc=5",
+    "feed": "News - world economy",
+    "nid": "N38"
+   },
+   {
+    "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+    "source": "WSJ",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
+    "feed": "News - central banks",
+    "nid": "N39"
+   },
+   {
+    "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
+    "source": "Investment Week",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+    "feed": "News - euro area",
+    "nid": "N40"
+   },
+   {
+    "title": "FOMC Recap: Inflation vs. labor – the Fed picks a side - RBC",
+    "source": "RBC",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcVB3bHFnN2lZZ1BsMnBSSGV0SjZHTTRjTEZqSmwtTmVhLTMyenhsak9pNTlfQm96MVNpZWkxYVBBNXctV3JxMm1lSzZYZmlGNDRZMDhwcW1vNlc2TXB6TGNKSVpnQ1ZPTHd5Zm1kY05nRXI2cFVNbGQwQVhqM0pMQ1FJRHpmQ1FMaHNnN25fYTJxX1NoOF82TUpJY1FSZDNSUmpvaGdHVWY1cTlKR2JVOFVxNG9BRHFw?oc=5",
+    "feed": "News - United States",
+    "summary": "FOMC Recap: Inflation vs. labor – the Fed picks a side    RBC",
+    "nid": "N41"
+   },
+   {
+    "title": "How to grasp China's economy by cutting through Western media noise - Global Times",
+    "source": "Global Times",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRNVhaWThxdkVFTUpkZjZMLWpEc1NHWWJyVTRkRVl4YnRIT25vdjNMYlFrS0VuWkhrVDdIdzB4b2tBcDJvSGthOFpBSThhQzc0SzdLcU03WGtrd0J3TzR0Uk9B?oc=5",
+    "feed": "News - China and Asia",
+    "nid": "N42"
+   },
+   {
+    "title": "Emerging markets: Bank of America's double-digit return bets for 2027 - marketscreener.com",
+    "source": "marketscreener.com",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMFQ3MEZrbEF5RkZiSlFQWHFUSFhyV2tYZFJuNEFYSUlzWS1QUy1qMWVjOUROLW1kbmc3TF9BSzlpWHlDU3plOFNsS2h1R2FmZ0pJa05hUUt0WWEzTkVQTVZPZ3dVSkY5eE5LczVJQ3VXNlVtZTJCN2xraFVGLXJnNWxQUGdHUXNLTkRUeFE2TlhEYzBtXzhxWk83d1JERU9rS0NEcWRIUVBhOHpnUUxsaVVXLTN3YmtVMEI4ak1R?oc",
+    "feed": "News - emerging markets",
+    "nid": "N43"
+   },
+   {
+    "title": "Broadcom perks up as semiconductor strength aids Q4 results, guidance (AVGO:NASDAQ) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQlJOeHJFUUxmeC1QcHlmX2VLb0J3a0JJaWpLRnlOdUNOeW9pMGlDWktfUVZCYkdyV2d1bnBzUHJ2ejNybl9lWlppaXliQnhfVy1Jbkk4Si0xeXBqTkhVeHFrbHlCTllBRllrcC12SzJlMFRiYk5RckJFYlA0NnQyOGd1WkZVWG1WUGhwVExHOTZ3bmVRQmVtaFB5UDNLREk5X3pGckZZMlBkUQ?oc=5",
+    "feed": "News - company earnings",
+    "nid": "N44"
+   },
+   {
+    "title": "Northern Bond Index Fund Q3 2026 Commentary (NOBOX) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMXYxazNoOTRla1Z5WUNmWHUxMjhaNks4NENhMXI4Q1Z5ZTB1U2t5LTlrQzJnRFdNT1hBTEpLT1VZMjhZREpuYlIycEx1cG8xbDBqeFNXZjBwQ1Z1dGx3c1pPTGkwZnladnY3RnVNUGtabV9Ic3Z4WHVPdjFDNmlRbm5nd215bURCY3c0Vw?oc=5",
+    "feed": "News - bond markets",
+    "summary": "Northern Bond Index Fund Q3 2026 Commentary (NOBOX)    Seeking Alpha",
+    "nid": "N45"
+   },
+   {
+    "title": "Average prices for OCTG pipes in the US rose by almost $200/t in November - GMK Center",
+    "source": "GMK Center",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZXJ6TnhhaEZpbV9taUt0ZC1MSXhJOTJpS1RqM0x6TjEwNm9CWGYyTkpFT3RBNWtuNFk4N05ZYU9sYXY3b3BjcVkzYU9vTHUwNFY4ZU5ISzYzOEd6Y0t3aEZwNWtaU1ZON09IcmQtbEVtM1laZ2RiZkIwVUZwcEFBWkdJRzZYQlhfRmRHQXRrWEJUQ2U0eDZELXdPSHYwU2l6ZmfSAacBQVVfeXFMT1U1d0Etc1JkQ2dGMTQxaVlCVzR",
+    "feed": "News - energy and commodities",
+    "nid": "N46"
+   },
+   {
+    "title": "Indonesia Targets 7% Export Growth as EU Tariff Cuts Loom - JournalArta",
+    "source": "JournalArta",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMGl1cWR0R3pwQ3BqVUZ6by1WN0dsdWg1MEhhMTMyRmNnRzBpbTlWLXdqOXpiMURXTDVfX3hiNEd3NHp1aGVwSkI0clhGdnZVTDN6Tl9pQTZ2dWRaNEtnMFpFVHEwZllwaTlMT3VkUzFDeDBXaEFYd18tVTd6V1pCSWp1RWhtZFc0a3h3WnNR?oc=5",
+    "feed": "News - trade",
+    "summary": "Indonesia Targets 7% Export Growth as EU Tariff Cuts Loom    JournalArta",
+    "nid": "N47"
+   },
+   {
+    "title": "Iberdrola: A Winner In The Rotation Out Of AI And Tech (OTCMKTS:IBDRY) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXlrZ0VLV19XUnJ1a2tNT0pqZGxFOWdlTGs3MkJDeHBaWjJjRE5Yc0RwUjRkUGhNR1VyMktHZEwwVExMN0pLLVg1cVIxYVVnMG81UXJPeXgxVFppU2dyN2RfeXFBY1hkUjc4YmY2am9TTm5FVTRFd20ySFBxS2RUMEZVWF94RDJSd0hJNzlIbzdZSWsyNjM4VDZ3?oc=5",
+    "feed": "News - sectors",
+    "nid": "N48"
+   },
+   {
+    "title": "Blackstone targets $450M from sale of Mphasis shares - report (BX:NYSE) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZG5zcjBZdUJhVkhWTXJmRGMzeG1ZZ1JSaTQxUGFQMzVWV3Y5UmRYaWUwVUstQmppQXliMjlpTm1qM1l5blNFakFZanpxeUdkSVV6WDE4UGpHR1VFWVlrZV92dHhtTHNieFQtREoyQlFfbnZ0RnpHdkJlVC0tZDIwWmZpSS1VLVFWUWNiTENyb3NsX2pSRkZZMm5zUTU?oc=5",
+    "feed": "News - healthcare and consumer",
+    "nid": "N49"
+   },
+   {
+    "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy? - Yahoo Finance",
+    "source": "Yahoo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjlLLWtiYWVNd0J5djlyUzhSWkxaTTZYVkJsS1R3ZU52dFVJc0h5V19nRXdDcnotYk1odFozTzFvQ1c5c2NhRV8wQlFsOTkzcGQtaXFaMC1yLVpUZzZuMUdTZ3RYTWNOakN3V3NtekIzOHNyR1JIekY1eXBBNUpGZjBfLXBlaFZWS1N6NndoeEI?oc=5",
+    "feed": "News - technology",
+    "nid": "N50"
+   },
+   {
+    "title": "Europe is a trade partner for Canada, not a trade saviour - Policy Options",
+    "source": "Policy Options",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84TXNYbTA4SEI0MjVUOVNFdjcxbnBQWVIxSEdpajhJR0VxQjJHejJWcXZzZER4TDZwZG9KOWZObVBOamNQTGIwSmxiZVljNWp6Z1hKNEdrajJHcDVQeXhxZEJ5US16UGtZWUVrR2h3YjVGbHlKUXUw?oc=5",
+    "feed": "News - defence",
+    "summary": "Europe is a trade partner for Canada, not a trade saviour    Policy Options",
+    "nid": "N51"
+   },
+   {
+    "title": "As Home Sales Drop, Agents Can Help Sellers Reset Expectations - National Association of REALTORS®",
+    "source": "National Association of REALTORS®",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3NPYjBMYW83dUFLX1ZDbGE5Q1dST0pITVJmY0VKaVdfeXQ3MFA4bTB6UmdsRWZhYlZ3TlJWaWtHd3d1MVZjc3pCOGs0VTFsR2tJa2dvU0ZSU05PV05KOTVEUFkwemVTd1F6dEZING1zbFJLWnNkeEdfQ2lKZWJzaExlaGRwZFpaQVpDU3hwUjM5ZDdCUF9Bc2hhblltNTJ3b0FIUzdJUncyTVFEcEc5ZVZqUTB5Zw?oc=5",
+    "feed": "News - property",
+    "nid": "N52"
+   },
+   {
+    "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+    "source": "CNBC economy",
+    "date": "2026-12-09",
+    "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+    "feed": "CNBC economy",
+    "summary": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+    "nid": "N53"
+   },
+   {
+    "title": "Singapore’s growth to moderate to 3.5% in 2027 as AI boom continues at slower pace: DBS - The Straits Times",
+    "source": "The Straits Times",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMVRueWNYcVYwcWd3SnZfYVBnSTNPdlY4M2tmNklDY3JwQUlXTy1yOU5PTy1fY2dhaS1xaktlMWp4cDlsTGNmUEszM0VBYk43Z3h1dVRFbENwRjdHRjRoRXpNVVB5d3MtZHVYMGFiMFdDYnhjUTJ3OERxcGxYbGVYU3NPMk51X3dBTmp5Ynp0OGwzT0hsNnVPdTNya21lQXFaaDdJZ0ZON3BISFllbVg4elNoNm9HUGFwYW1pZFVoaw?",
+    "feed": "News - world economy",
+    "nid": "N54"
+   },
+   {
+    "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
+    "source": "Reuters",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+    "feed": "News - central banks",
+    "nid": "N55"
+   },
+   {
+    "title": "Poland’s economy to slow to 2.9% in 2027 as EU recovery funding fades, mBank forecasts - CEO Magazyn",
+    "source": "CEO Magazyn",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSFJwZ0tfOGF2S0J2MGFwYVljbEY1dWd1VmVNUF9FdjJvZ2ItYUEwUFVjSzh6S1cwVXJMTERPQmp3MUItVkhKZzI3RGZ2NktheGtNMUhhU1pmV19yc0JXTTUzZmxMWWxjWGNRdTc4V3I2RXF6VnJtRXQzV1lwRmtHM2QyRTd2bnoyUDVjcnVKQjhKLVNCXy00?oc=5",
+    "feed": "News - euro area",
+    "nid": "N56"
+   },
+   {
+    "title": "Arizona economy gains momentum, but risks loom - AZ Big Media",
+    "source": "AZ Big Media",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNHlLbXMwaHVKWXRqZmxCVHlNWkpZOTQ0dXo3cHRhRDhoNml6R3h2dUR2SDZGMmNYNjFtQm9pdlBLMXNfMzk1QmsxMHVacnFuV2NPQ19yODdqRU5CMEpha2hsZ0NQSXdETm82X2Q0bmpyYWNlZ0lObW93RTVFWGR3OTNPSUVncGQ5MEZ5WDJpNA?oc=5",
+    "feed": "News - United States",
+    "summary": "Arizona economy gains momentum, but risks loom    AZ Big Media",
+    "nid": "N57"
+   },
+   {
+    "title": "EU Looks to Japan for Joint Procurement, Stockpiling to Cut China Reliance on Critical Materials - BigGo Finance",
+    "source": "BigGo Finance",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LbGNBMmt3NlVEaTZzNW5VMTlzVGZEcTRyWFc4WmxqWFRSTnh4OHMwNnVRQ1hyMEVablM0Y1NQNE1oVlhPV21pekZYSkhfNHV1TlY2R2pJZFJ1ZFZXa0hrUU5fS0NzNFMzSlY1SXBmQXNRNzYxc1E?oc=5",
+    "feed": "News - China and Asia",
+    "nid": "N58"
+   },
+   {
+    "title": "Intuitive Surgical Inc. (ISRG) Stock Price and Data - Business Insider",
+    "source": "Business Insider",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51XzNCVUVoNC1FbjBIQkNGNUNMY2x4U1N3M3RWRExod29wa2ZPNjFZc09nWmhYcHpwTDNMMjUzeThtZWdINjRBRy1oeDFwdmx3Z1ctamNRVTBTa0dYTmtPclVYRnFweGJD?oc=5",
+    "feed": "News - emerging markets",
+    "summary": "Intuitive Surgical Inc. (ISRG) Stock Price and Data    Business Insider",
+    "nid": "N59"
+   },
+   {
+    "title": "Martela Lowers Revenue, Operating Result Guidance For 2026 - TradingView",
+    "source": "TradingView",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNG02cC1Kb0xsVmZUSlMwekFlYktCeTEwcmZRSFZ4ZTNxS2dScW44VW5nNTF6OGd5S21NcTIxV0ZPSmRIcFlJczh2RUh4QkUyRFVucHNMcUg5SkNJMHM4cmZ6VXU3V3JWLVhaYkxqM3NrUzV2eEFfcDhYOWJvaWdNYXFDdzNkUjZrN2w2WlYzVjEtT21VSEVvNHl3LThRcnBhT0NwaFlwY1J1WmFaRTJoMUJMNzRqajdnR29DOG1PU1V",
+    "feed": "News - company earnings",
+    "summary": "Martela Lowers Revenue, Operating Result Guidance For 2026    TradingView",
+    "nid": "N60"
+   },
+   {
+    "title": "PGIM Absolute Return Bond Fund Q3 2026 Commentary - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWh6M1hvSHYtMDA5R3pyOHlvdWFoZmQycGR6TTBMVVY3dktNQUhSbVAtR3Y2YU4ydzZBem1BeW9vZm9Jb29FUi1Rcm96dHV3WDB3MVIxQmY0a296YzNWMVpYN2VxLWxjbTdQRGJnRVRubV85cEZ5dEg5RGp2bDg1cS1MeW8zZ29LaEk2N25UYVZwUnps?oc=5",
+    "feed": "News - bond markets",
+    "summary": "PGIM Absolute Return Bond Fund Q3 2026 Commentary    Seeking Alpha",
+    "nid": "N61"
+   },
+   {
+    "title": "Oil slips as US crude and fuel stocks build more than expected - PrimeXBT",
+    "source": "PrimeXBT",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOXzJQMkYxdWt1eUJhN3NFZjNtbGZGSEhxbDF2UGpzWndnREZvSldXeG9HSXQ1a0o4c0NWQWRzczk5TkRzQVRmN2ZqZHdoS2NUYVZtcXJ2YWJKX1IzRW43RHNtVGt4SkltQmQ1eERXTDdqM3J5b0xmNHNzY0pzSjlCeDJvSWUzdjQ2cGc1dUlFM3M0R2s?oc=5",
+    "feed": "News - energy and commodities",
+    "nid": "N62"
+   },
+   {
+    "title": "Rotation Alert: Booz Allen Hamilton (NYSE:BAH) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNlJIamZYckY5OXFrRWNSRXVHcjIyaldPMVBfc25SdmJxV0hPVFVzdmItS3FkWUt5UEVlaVlFTnlodi1VUjEyVk92VmdlV0hNZHJiZGYtMlpBU3lUdG82NElEWjE2Uk81UHFnNGRMNHdGbUJHdFp4UURpSjRjWWUtVERVOGpMUnpUOFJ1RUdmRnA5SVgxSzFZWnRUOFlVV3c?oc=5",
+    "feed": "News - sectors",
+    "summary": "Rotation Alert: Booz Allen Hamilton (NYSE:BAH)    Seeking Alpha",
+    "nid": "N63"
+   },
+   {
+    "title": "AI, chip stocks gain, Micron jumps on buyback freedom (MU:NASDAQ) - Seeking Alpha",
+    "source": "Seeking Alpha",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0YxeWlMRXVjRVN5dk5lemc5T1QtM05kWUtzdWZFUWEwMDJzdVVtZlFzNWpNYktuT19DNWV4RVQ3VWFSaU1pYTNSZy1QQ3BPQ21ZZWVDSU12WjlWbVJnS2ZLeE5rYi02ZzFPQmlGLU9Mb1Mxa2hRT3NtMHVtQWpiZTBxOVRnYWU0NHpBNXUtNDdscmc?oc=5",
+    "feed": "News - technology",
+    "nid": "N64"
+   },
+   {
+    "title": "Kubilius has called for EU defence spending not to be cut: Russia may launch war against EU ’quite soon’ - Цензор.НЕТ",
+    "source": "Цензор.НЕТ",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSlBSMTRaT01MRDh2Y3BiQ0w4am13NzhUcXg3OEtSVkRQTHdURW5qRnhkVXpLZkFueGpLWVlKVUkxc2hzNzhkUkFLOTViM1RxNS1rQUJLUS1VcWE4UzVGT2tIM1ItekpvbHh6LWg4OGhwMFJIVTdwVlJaVVQ3VnI1MWFZaFl1X0RfSk5hRGhybE5hTjV1WE9nQ3hXLWtuMlRCTlRqaEpJb21xb3I5aE0wY3I3aUtNem1WUmo3a043VWN",
+    "feed": "News - defence",
+    "nid": "N65"
+   },
+   {
+    "title": "November home sales plunge nearly 15%, even as prices finally fall - CNBC",
+    "source": "CNBC",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVZ2WFI5Wm1EUDRWQkh3cTJOZHdVOWpIMkhwQ1NrSlE3cXZPeHZMc3ZpbUNkSVd3Qkg1VFc5NGllb0kzRjVMUElCSGVpYlhxRWJmSENJczB0VFFPRUx6TjJoNlg2bzc5c2pkZHFkbWlrSlFDMzAzbGVpV25UWm0tVTNSclpQSEdFS3RPTjJTV1RGOXo1c1HSAZsBQVVfeXFMT0E2UWpScnZIMHZSUWFMZFBBSjE3S0pKay1jRDZiNHA",
+    "feed": "News - property",
+    "nid": "N66"
+   },
+   {
+    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+    "source": "CNBC economy",
+    "date": "2026-12-09",
+    "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+    "feed": "CNBC economy",
+    "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+    "nid": "N67"
+   },
+   {
+    "title": "Statec warns of deterioration in Luxembourg public finances - Luxembourg Times",
+    "source": "Luxembourg Times",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaDdxLUNIWnEyZUVOT1FYU2VFUEw2NlBlNTlPa0tvUGZleEY3c081UWtNTXJ5T3F6UzJwbWM2YTRpNlV0ZTlWdVV6UUpvWmVHazk4ak1OVFdXdXBWZDRySEkyNGg4RDQzdXl5ckwxVm1OQXY5dV9QaXIyN3d5LTRaMHh5WWFHRE5HTTY5Y1JzcUJydmlrS0JxWnluQmgxWGhGaVU1ekZPbnpOdnFEc3c?oc=5",
+    "feed": "News - world economy",
+    "nid": "N68"
+   },
+   {
+    "title": "Federal Reserve raises interest rates by quarter point to combat inflation - The Hill",
+    "source": "The Hill",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjl",
+    "feed": "News - central banks",
+    "nid": "N69"
+   },
+   {
+    "title": "ECB’s Vujcic Says Inflation Still Double Target as December Hike Is Priced In - JournalArta",
+    "source": "JournalArta",
+    "date": "2026-12-09",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5vLXlOM1lRby1LRXVjdldrLWUxUHVma25nd3kyemNWTGh6QTgtc0I5enZ5ZndHUkZSX1FqdEV4VVliVFBnRnhGN0VLcWdIMVk0aXVabVZsOURVOGp2Vl9LYktiQU1TZXFXQm9hcFlNakN6UFMtT2k3RTMwYW5TdFlxaW5oSW52elZSendPVjg5SFdTcnI2eWh2RnRPMVZ0a3FqVGh6eC1YRGUzek5Tb1hXd3ZIUQ?oc=5",
+    "feed": "News - euro area",
+    "nid": "N70"
+   },
+   {
+    "title": "Philip R. Lane: Interview with Le Monde",
+    "source": "ECB press",
+    "date": "2026-12-08",
+    "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+    "feed": "ECB press",
+    "nid": "N71"
+   },
+   {
+    "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+    "source": "CNBC",
+    "date": "2026-12-08",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUd",
+    "feed": "News - trade",
+    "nid": "N72"
+   },
+   {
+    "title": "The Largest Healthcare Companies by Market Cap in December 2026 - The Motley Fool",
+    "source": "The Motley Fool",
+    "date": "2026-12-08",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GRmdUdFBZQThSUHo5XzdpNEowb3ZNSHZIVkhld3YyR3RVaGt0MFRxYm1ielNvWHMzLVhxUzdSaGg1MS1ZWlYtWHNIOEhlSC1qOVljVjRhR2NscDExOFV4Z0JlOEt2S28wQmc0?oc=5",
+    "feed": "News - healthcare and consumer",
+    "nid": "N73"
+   },
+   {
+    "title": "Why people see totally different social media comments",
+    "source": "BBC business",
+    "date": "2026-12-04",
+    "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+    "feed": "BBC business",
+    "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+    "nid": "N74"
+   },
+   {
+    "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+    "source": "ECB press",
+    "date": "2026-12-04",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+    "feed": "ECB press",
+    "nid": "N75"
+   },
+   {
+    "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+    "source": "ECB press",
+    "date": "2026-12-04",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+    "feed": "ECB press",
+    "nid": "N76"
+   },
+   {
+    "title": "'It used to be against my morals': The young defence entrepreneurs",
+    "source": "BBC business",
+    "date": "2026-12-03",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+    "feed": "BBC business",
+    "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+    "nid": "N77"
+   },
+   {
+    "title": "Could hackers take control of your car?",
+    "source": "BBC business",
+    "date": "2026-12-02",
+    "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+    "feed": "BBC business",
+    "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+    "nid": "N78"
+   },
+   {
+    "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+    "source": "ECB press",
+    "date": "2026-12-02",
+    "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+    "feed": "ECB press",
+    "nid": "N79"
+   },
+   {
+    "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+    "source": "BBC business",
+    "date": "2026-11-30",
+    "link": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+    "feed": "BBC business",
+    "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+    "nid": "N80"
+   }
+  ],
+  "macro": [
+   {
+    "what": "ECB deposit rate",
+    "date": "2026-12-09",
+    "value": 2.5,
+    "value_1m_ago": 2.5,
+    "value_3m_ago": 2.25,
+    "value_1y_ago": 2.0,
+    "did": "D09"
+   },
+   {
+    "what": "US federal funds rate (effective)",
+    "date": "2026-12-09",
+    "value": 3.89,
+    "value_1m_ago": 3.88,
+    "value_3m_ago": 3.63,
+    "value_1y_ago": 3.89,
+    "did": "D10"
+   },
+   {
+    "what": "Euro area 10y government yield (AAA)",
+    "date": "2026-12-09",
+    "value": 3.2302,
+    "value_1m_ago": 3.272,
+    "value_3m_ago": 3.5227,
+    "value_1y_ago": 2.9324,
+    "did": "D11"
+   },
+   {
+    "what": "EUR/USD",
+    "date": "2026-12-09",
+    "value": 1.088,
+    "value_1m_ago": 1.1193,
+    "value_3m_ago": 1.1592,
+    "value_1y_ago": 1.1637,
+    "did": "D12"
+   },
+   {
+    "what": "Euro area inflation (HICP, y/y)",
+    "date": "2026-11-01",
+    "value": 3.7,
+    "value_1m_ago": 4.0,
+    "value_3m_ago": 3.2,
+    "value_1y_ago": 2.1,
+    "did": "D13"
+   }
+  ],
+  "funds": [
+   {
+    "fund": "L0CK",
+    "name": "iShares Digital Security UCITS ETF Acc",
+    "tag": "cybersecurity"
+   },
+   {
+    "fund": "2B70",
+    "name": "iShares Nasdaq US Biotechnology UCITS ETF",
+    "tag": "biotech"
+   },
+   {
+    "fund": "CBUF",
+    "name": "iShares MSCI World Health Care Sector Advanced UCITS ETF Dist",
+    "tag": "healthcare"
+   },
+   {
+    "fund": "IQQ0",
+    "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+    "tag": "min_vol"
+   },
+   {
+    "fund": "IQQI",
+    "name": "iShares Global Infrastructure UCITS ETF",
+    "tag": "infrastructure"
+   },
+   {
+    "fund": "QDV5",
+    "name": "iShares MSCI India UCITS ETF Acc",
+    "tag": "india"
+   },
+   {
+    "fund": "IS3Q",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+    "tag": "quality"
+   },
+   {
+    "fund": "IQQQ",
+    "name": "iShares Global Water UCITS ETF Dist",
+    "tag": "water"
+   },
+   {
+    "fund": "IUSN",
+    "name": "iShares MSCI World Small Cap UCITS ETF Acc",
+    "tag": "global_small_cap"
+   },
+   {
+    "fund": "EUNK",
+    "name": "iShares Core MSCI Europe UCITS ETF Acc",
+    "tag": "europe"
+   },
+   {
+    "fund": "XMLC",
+    "name": "L&G Clean Water UCITS ETF Acc",
+    "tag": "water"
+   },
+   {
+    "fund": "IJPA",
+    "name": "iShares Core MSCI Japan IMI UCITS ETF Acc",
+    "tag": "japan"
+   },
+   {
+    "fund": "IS3S",
+    "name": "iShares Edge MSCI World Value Factor UCITS ETF",
+    "tag": "value"
+   },
+   {
+    "fund": "DFEN",
+    "name": "VanEck Defense UCITS ETF",
+    "tag": "defense_resilience"
+   },
+   {
+    "fund": "IQQ6",
+    "name": "iShares Developed Markets Property Yield UCITS ETF",
+    "tag": "global_listed_property"
+   },
+   {
+    "fund": "XAIX",
+    "name": "Xtrackers Artificial Intelligence & Big Data UCITS ETF",
+    "tag": "ai_software_data"
+   },
+   {
+    "fund": "ISAE",
+    "name": "iShares Agribusiness UCITS ETF Acc",
+    "tag": "agriculture_food_security"
+   },
+   {
+    "fund": "2B76",
+    "name": "iShares Automation & Robotics UCITS ETF",
+    "tag": "robotics_automation"
+   },
+   {
+    "fund": "IBCI",
+    "name": "iShares EUR Inflation Linked Govt Bond UCITS ETF",
+    "tag": "euro_inflation_linked"
+   },
+   {
+    "fund": "EUN5",
+    "name": "iShares Core EUR Corp Bond UCITS ETF",
+    "tag": "euro_ig_credit"
+   },
+   {
+    "fund": "EUNH",
+    "name": "iShares Core Euro Government Bond UCITS ETF",
+    "tag": "euro_government"
+   },
+   {
+    "fund": "SXRV",
+    "name": "iShares Nasdaq 100 UCITS ETF Acc",
+    "tag": "us_growth"
+   },
+   {
+    "fund": "VVSM",
+    "name": "VanEck Semiconductor UCITS ETF",
+    "tag": "ai_compute_semiconductors"
+   },
+   {
+    "fund": "EXV1",
+    "name": "iShares STOXX Europe 600 Banks UCITS ETF (DE)",
+    "tag": "european_banks"
+   },
+   {
+    "fund": "EMIM",
+    "name": "iShares Core MSCI EM IMI UCITS ETF Acc",
+    "tag": "emerging"
+   },
+   {
+    "fund": "EUNW",
+    "name": "iShares EUR High Yield Corp Bond UCITS ETF",
+    "tag": "euro_high_yield"
+   },
+   {
+    "fund": "IS3R",
+    "name": "iShares Edge MSCI World Momentum Factor UCITS ETF",
+    "tag": "momentum"
+   },
+   {
+    "fund": "4GLD",
+    "name": "Xetra-Gold ETC",
+    "tag": "gold"
+   },
+   {
+    "fund": "ICGA",
+    "name": "iShares MSCI China UCITS ETF Acc",
+    "tag": "china"
+   },
+   {
+    "fund": "IQQH",
+    "name": "iShares Global Clean Energy UCITS ETF",
+    "tag": "clean_energy"
+   },
+   {
+    "fund": "NUKL",
+    "name": "VanEck Uranium and Nuclear Technologies UCITS ETF",
+    "tag": "uranium_nuclear"
+   },
+   {
+    "fund": "VVMX",
+    "name": "VanEck Rare Earth and Strategic Metals UCITS ETF",
+    "tag": "critical_minerals_materials"
+   }
+  ]
+ },
+ "answers": [
+  {
+   "scores": [
+    {
+     "fund": "L0CK",
+     "probability": 0.47
+    },
+    {
+     "fund": "2B70",
+     "probability": 0.45
+    },
+    {
+     "fund": "CBUF",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQ0",
+     "probability": 0.52
+    },
+    {
+     "fund": "IQQI",
+     "probability": 0.48
+    },
+    {
+     "fund": "QDV5",
+     "probability": 0.44
+    },
+    {
+     "fund": "IS3Q",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQQ",
+     "probability": 0.47
+    },
+    {
+     "fund": "IUSN",
+     "probability": 0.43
+    },
+    {
+     "fund": "EUNK",
+     "probability": 0.46
+    },
+    {
+     "fund": "XMLC",
+     "probability": 0.46
+    },
+    {
+     "fund": "IJPA",
+     "probability": 0.47
+    },
+    {
+     "fund": "IS3S",
+     "probability": 0.5
+    },
+    {
+     "fund": "DFEN",
+     "probability": 0.55
+    },
+    {
+     "fund": "IQQ6",
+     "probability": 0.4
+    },
+    {
+     "fund": "XAIX",
+     "probability": 0.5
+    },
+    {
+     "fund": "ISAE",
+     "probability": 0.47
+    },
+    {
+     "fund": "2B76",
+     "probability": 0.48
+    },
+    {
+     "fund": "IBCI",
+     "probability": 0.42
+    },
+    {
+     "fund": "EUN5",
+     "probability": 0.39
+    },
+    {
+     "fund": "EUNH",
+     "probability": 0.4
+    },
+    {
+     "fund": "SXRV",
+     "probability": 0.52
+    },
+    {
+     "fund": "VVSM",
+     "probability": 0.53
+    },
+    {
+     "fund": "EXV1",
+     "probability": 0.52
+    },
+    {
+     "fund": "EMIM",
+     "probability": 0.44
+    },
+    {
+     "fund": "EUNW",
+     "probability": 0.38
+    },
+    {
+     "fund": "IS3R",
+     "probability": 0.5
+    },
+    {
+     "fund": "4GLD",
+     "probability": 0.5
+    },
+    {
+     "fund": "ICGA",
+     "probability": 0.45
+    },
+    {
+     "fund": "IQQH",
+     "probability": 0.42
+    },
+    {
+     "fund": "NUKL",
+     "probability": 0.47
+    },
+    {
+     "fund": "VVMX",
+     "probability": 0.47
+    }
+   ]
+  },
+  {
+   "scores": [
+    {
+     "fund": "L0CK",
+     "probability": 0.47
+    },
+    {
+     "fund": "2B70",
+     "probability": 0.48
+    },
+    {
+     "fund": "CBUF",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQ0",
+     "probability": 0.51
+    },
+    {
+     "fund": "IQQI",
+     "probability": 0.49
+    },
+    {
+     "fund": "QDV5",
+     "probability": 0.46
+    },
+    {
+     "fund": "IS3Q",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQQ",
+     "probability": 0.48
+    },
+    {
+     "fund": "IUSN",
+     "probability": 0.44
+    },
+    {
+     "fund": "EUNK",
+     "probability": 0.45
+    },
+    {
+     "fund": "XMLC",
+     "probability": 0.46
+    },
+    {
+     "fund": "IJPA",
+     "probability": 0.47
+    },
+    {
+     "fund": "IS3S",
+     "probability": 0.5
+    },
+    {
+     "fund": "DFEN",
+     "probability": 0.55
+    },
+    {
+     "fund": "IQQ6",
+     "probability": 0.42
+    },
+    {
+     "fund": "XAIX",
+     "probability": 0.48
+    },
+    {
+     "fund": "ISAE",
+     "probability": 0.47
+    },
+    {
+     "fund": "2B76",
+     "probability": 0.47
+    },
+    {
+     "fund": "IBCI",
+     "probability": 0.41
+    },
+    {
+     "fund": "EUN5",
+     "probability": 0.39
+    },
+    {
+     "fund": "EUNH",
+     "probability": 0.4
+    },
+    {
+     "fund": "SXRV",
+     "probability": 0.5
+    },
+    {
+     "fund": "VVSM",
+     "probability": 0.49
+    },
+    {
+     "fund": "EXV1",
+     "probability": 0.52
+    },
+    {
+     "fund": "EMIM",
+     "probability": 0.45
+    },
+    {
+     "fund": "EUNW",
+     "probability": 0.37
+    },
+    {
+     "fund": "IS3R",
+     "probability": 0.49
+    },
+    {
+     "fund": "4GLD",
+     "probability": 0.52
+    },
+    {
+     "fund": "ICGA",
+     "probability": 0.47
+    },
+    {
+     "fund": "IQQH",
+     "probability": 0.43
+    },
+    {
+     "fund": "NUKL",
+     "probability": 0.48
+    },
+    {
+     "fund": "VVMX",
+     "probability": 0.5
+    }
+   ]
+  },
+  {
+   "scores": [
+    {
+     "fund": "L0CK",
+     "probability": 0.48
+    },
+    {
+     "fund": "2B70",
+     "probability": 0.45
+    },
+    {
+     "fund": "CBUF",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQ0",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQI",
+     "probability": 0.45
+    },
+    {
+     "fund": "QDV5",
+     "probability": 0.45
+    },
+    {
+     "fund": "IS3Q",
+     "probability": 0.5
+    },
+    {
+     "fund": "IQQQ",
+     "probability": 0.46
+    },
+    {
+     "fund": "IUSN",
+     "probability": 0.43
+    },
+    {
+     "fund": "EUNK",
+     "probability": 0.45
+    },
+    {
+     "fund": "XMLC",
+     "probability": 0.45
+    },
+    {
+     "fund": "IJPA",
+     "probability": 0.48
+    },
+    {
+     "fund": "IS3S",
+     "probability": 0.5
+    },
+    {
+     "fund": "DFEN",
+     "probability": 0.56
+    },
+    {
+     "fund": "IQQ6",
+     "probability": 0.4
+    },
+    {
+     "fund": "XAIX",
+     "probability": 0.5
+    },
+    {
+     "fund": "ISAE",
+     "probability": 0.47
+    },
+    {
+     "fund": "2B76",
+     "probability": 0.47
+    },
+    {
+     "fund": "IBCI",
+     "probability": 0.42
+    },
+    {
+     "fund": "EUN5",
+     "probability": 0.4
+    },
+    {
+     "fund": "EUNH",
+     "probability": 0.41
+    },
+    {
+     "fund": "SXRV",
+     "probability": 0.52
+    },
+    {
+     "fund": "VVSM",
+     "probability": 0.52
+    },
+    {
+     "fund": "EXV1",
+     "probability": 0.52
+    },
+    {
+     "fund": "EMIM",
+     "probability": 0.44
+    },
+    {
+     "fund": "EUNW",
+     "probability": 0.38
+    },
+    {
+     "fund": "IS3R",
+     "probability": 0.5
+    },
+    {
+     "fund": "4GLD",
+     "probability": 0.53
+    },
+    {
+     "fund": "ICGA",
+     "probability": 0.47
+    },
+    {
+     "fund": "IQQH",
+     "probability": 0.43
+    },
+    {
+     "fund": "NUKL",
+     "probability": 0.47
+    },
+    {
+     "fund": "VVMX",
+     "probability": 0.49
+    }
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "date": "2026-12-09",
+   "fund": "L0CK",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.006,
+   "runs": "0.47 0.47 0.48",
+   "second": "",
+   "return_12m_pct": 47.2,
+   "trend_up": 1,
+   "record_raw": 0.51,
+   "record_shrunk": 0.508
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "2B70",
+   "model": "opus",
+   "probability": 0.45,
+   "spread": 0.017,
+   "runs": "0.45 0.48 0.45",
+   "second": "",
+   "return_12m_pct": 44.3,
+   "trend_up": 1,
+   "record_raw": 0.53,
+   "record_shrunk": 0.524
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "CBUF",
+   "model": "opus",
+   "probability": 0.5,
+   "spread": 0.0,
+   "runs": "0.50 0.50 0.50",
+   "second": "",
+   "return_12m_pct": 25.8,
+   "trend_up": 1,
+   "record_raw": 0.41,
+   "record_shrunk": 0.428
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IQQ0",
+   "model": "opus",
+   "probability": 0.51,
+   "spread": 0.01,
+   "runs": "0.52 0.51 0.50",
+   "second": "",
+   "return_12m_pct": 18.7,
+   "trend_up": 1,
+   "record_raw": 0.38,
+   "record_shrunk": 0.404
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IQQI",
+   "model": "opus",
+   "probability": 0.48,
+   "spread": 0.021,
+   "runs": "0.48 0.49 0.45",
+   "second": "",
+   "return_12m_pct": 18.4,
+   "trend_up": 1,
+   "record_raw": 0.36,
+   "record_shrunk": 0.388
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "QDV5",
+   "model": "opus",
+   "probability": 0.45,
+   "spread": 0.01,
+   "runs": "0.44 0.46 0.45",
+   "second": "",
+   "return_12m_pct": 5.9,
+   "trend_up": 1,
+   "record_raw": 0.37,
+   "record_shrunk": 0.396
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IS3Q",
+   "model": "opus",
+   "probability": 0.5,
+   "spread": 0.0,
+   "runs": "0.50 0.50 0.50",
+   "second": "",
+   "return_12m_pct": 17.7,
+   "trend_up": 1,
+   "record_raw": 0.41,
+   "record_shrunk": 0.428
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IQQQ",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.01,
+   "runs": "0.47 0.48 0.46",
+   "second": "",
+   "return_12m_pct": 10.8,
+   "trend_up": 1,
+   "record_raw": 0.41,
+   "record_shrunk": 0.428
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IUSN",
+   "model": "opus",
+   "probability": 0.43,
+   "spread": 0.006,
+   "runs": "0.43 0.44 0.43",
+   "second": "",
+   "return_12m_pct": 19.2,
+   "trend_up": 1,
+   "record_raw": 0.45,
+   "record_shrunk": 0.46
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "EUNK",
+   "model": "opus",
+   "probability": 0.45,
+   "spread": 0.006,
+   "runs": "0.46 0.45 0.45",
+   "second": "",
+   "return_12m_pct": 16.7,
+   "trend_up": 1,
+   "record_raw": 0.5,
+   "record_shrunk": 0.5
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "XMLC",
+   "model": "opus",
+   "probability": 0.46,
+   "spread": 0.006,
+   "runs": "0.46 0.46 0.45",
+   "second": "",
+   "return_12m_pct": 10.8,
+   "trend_up": 1,
+   "record_raw": 0.41,
+   "record_shrunk": 0.428
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IJPA",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.006,
+   "runs": "0.47 0.47 0.48",
+   "second": "",
+   "return_12m_pct": 21.2,
+   "trend_up": 1,
+   "record_raw": 0.46,
+   "record_shrunk": 0.468
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IS3S",
+   "model": "opus",
+   "probability": 0.5,
+   "spread": 0.0,
+   "runs": "0.50 0.50 0.50",
+   "second": "",
+   "return_12m_pct": 37.4,
+   "trend_up": 1,
+   "record_raw": 0.53,
+   "record_shrunk": 0.524
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "DFEN",
+   "model": "opus",
+   "probability": 0.55,
+   "spread": 0.006,
+   "runs": "0.55 0.55 0.56",
+   "second": "",
+   "return_12m_pct": 5.0,
+   "trend_up": 1,
+   "record_raw": 0.55,
+   "record_shrunk": 0.54
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IQQ6",
+   "model": "opus",
+   "probability": 0.4,
+   "spread": 0.012,
+   "runs": "0.40 0.42 0.40",
+   "second": "",
+   "return_12m_pct": 11.2,
+   "trend_up": 1,
+   "record_raw": 0.35,
+   "record_shrunk": 0.38
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "XAIX",
+   "model": "opus",
+   "probability": 0.5,
+   "spread": 0.012,
+   "runs": "0.50 0.48 0.50",
+   "second": "",
+   "return_12m_pct": 28.9,
+   "trend_up": 1,
+   "record_raw": 0.57,
+   "record_shrunk": 0.556
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "ISAE",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.0,
+   "runs": "0.47 0.47 0.47",
+   "second": "",
+   "return_12m_pct": 12.8,
+   "trend_up": 0,
+   "record_raw": 0.39,
+   "record_shrunk": 0.412
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "2B76",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.006,
+   "runs": "0.48 0.47 0.47",
+   "second": "",
+   "return_12m_pct": 19.2,
+   "trend_up": 0,
+   "record_raw": 0.5,
+   "record_shrunk": 0.5
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IBCI",
+   "model": "opus",
+   "probability": 0.42,
+   "spread": 0.006,
+   "runs": "0.42 0.41 0.42",
+   "second": "",
+   "return_12m_pct": 1.2,
+   "trend_up": 0,
+   "record_raw": 0.3,
+   "record_shrunk": 0.34
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "EUN5",
+   "model": "opus",
+   "probability": 0.39,
+   "spread": 0.006,
+   "runs": "0.39 0.39 0.40",
+   "second": "",
+   "return_12m_pct": -2.5,
+   "trend_up": 0,
+   "record_raw": 0.27,
+   "record_shrunk": 0.316
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "EUNH",
+   "model": "opus",
+   "probability": 0.4,
+   "spread": 0.006,
+   "runs": "0.40 0.40 0.41",
+   "second": "",
+   "return_12m_pct": -2.6,
+   "trend_up": 0,
+   "record_raw": 0.29,
+   "record_shrunk": 0.332
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "SXRV",
+   "model": "opus",
+   "probability": 0.52,
+   "spread": 0.012,
+   "runs": "0.52 0.50 0.52",
+   "second": "",
+   "return_12m_pct": 12.3,
+   "trend_up": 0,
+   "record_raw": 0.51,
+   "record_shrunk": 0.508
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "VVSM",
+   "model": "opus",
+   "probability": 0.52,
+   "spread": 0.021,
+   "runs": "0.53 0.49 0.52",
+   "second": "",
+   "return_12m_pct": 38.1,
+   "trend_up": 0,
+   "record_raw": 0.59,
+   "record_shrunk": 0.572
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "EXV1",
+   "model": "opus",
+   "probability": 0.52,
+   "spread": 0.0,
+   "runs": "0.52 0.52 0.52",
+   "second": "",
+   "return_12m_pct": 14.6,
+   "trend_up": 0,
+   "record_raw": 0.58,
+   "record_shrunk": 0.564
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "EMIM",
+   "model": "opus",
+   "probability": 0.44,
+   "spread": 0.006,
+   "runs": "0.44 0.45 0.44",
+   "second": "",
+   "return_12m_pct": 17.7,
+   "trend_up": 0,
+   "record_raw": 0.52,
+   "record_shrunk": 0.516
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "EUNW",
+   "model": "opus",
+   "probability": 0.38,
+   "spread": 0.006,
+   "runs": "0.38 0.37 0.38",
+   "second": "",
+   "return_12m_pct": -4.3,
+   "trend_up": 0,
+   "record_raw": 0.27,
+   "record_shrunk": 0.316
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IS3R",
+   "model": "opus",
+   "probability": 0.5,
+   "spread": 0.006,
+   "runs": "0.50 0.49 0.50",
+   "second": "",
+   "return_12m_pct": 10.8,
+   "trend_up": 0,
+   "record_raw": 0.57,
+   "record_shrunk": 0.556
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "4GLD",
+   "model": "opus",
+   "probability": 0.52,
+   "spread": 0.015,
+   "runs": "0.50 0.52 0.53",
+   "second": "",
+   "return_12m_pct": -3.8,
+   "trend_up": 0,
+   "record_raw": 0.52,
+   "record_shrunk": 0.516
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "ICGA",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.012,
+   "runs": "0.45 0.47 0.47",
+   "second": "",
+   "return_12m_pct": -16.2,
+   "trend_up": 0,
+   "record_raw": 0.35,
+   "record_shrunk": 0.38
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "IQQH",
+   "model": "opus",
+   "probability": 0.43,
+   "spread": 0.006,
+   "runs": "0.42 0.43 0.43",
+   "second": "",
+   "return_12m_pct": -6.0,
+   "trend_up": 0,
+   "record_raw": 0.45,
+   "record_shrunk": 0.46
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "NUKL",
+   "model": "opus",
+   "probability": 0.47,
+   "spread": 0.006,
+   "runs": "0.47 0.48 0.47",
+   "second": "",
+   "return_12m_pct": -29.0,
+   "trend_up": 0,
+   "record_raw": 0.46,
+   "record_shrunk": 0.468
+  },
+  {
+   "date": "2026-12-09",
+   "fund": "VVMX",
+   "model": "opus",
+   "probability": 0.49,
+   "spread": 0.015,
+   "runs": "0.47 0.50 0.49",
+   "second": "",
+   "return_12m_pct": -33.6,
+   "trend_up": 0,
+   "record_raw": 0.42,
+   "record_shrunk": 0.436
+  }
+ ]
+}
