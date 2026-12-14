@@ -170,6 +170,161 @@ def margin_study(prices_file: Path | None = None) -> dict:
     return out
 
 
+BROAD_DESIGN = """Broader universe: do more sectors and regions add alpha? (fixed 2026-12-14, before any price was fetched)
+
+Question (owner, 2026-12-14): why so few funds; broaden with more sectors, themes and regions. Owner chose
+"keep margin 25, broaden the universe with a test".
+Additions (BROAD_ADD below), chosen as complete sets, not picked on past returns:
+  sectors  all MSCI World sectors (Xtrackers, since 2016) except health care (CBUF already covers it), and the
+           STOXX Europe 600 supersectors (iShares DE, since 2002) not already held; one satellite per sector
+           (world and Europe line share a tag), European health care shares the health-care tag with CBUF
+  regions  the country/region trackers verified for weekly-index on 2026-12-14 that ETF EU does not have yet
+Variants (rules = policy.yml as merged; margin 25; only the universe changes):
+  U0 current universe   U1 + sectors   U2 + regions   U3 + sectors + regions
+A candidate enters only if its Xetra/Euronext line quotes in EUR on Yahoo, has more than 300 closes, and either the
+reported fund name matches or Yahoo's ISIN search maps the ISIN to that line;
+history before a fund existed is simply absent (it is ranked once it has 12 months).
+Prices: total return (Yahoo adjusted close) for EVERY instrument in every variant, because many added funds
+distribute dividends; so U0 here differs slightly from the price-only margin study.
+Same method otherwise: weekly from 2016-01-06, EUR 100k cash, 0.10% cost, max 2 changes a week; design period
+2016-2021, test period 2022-2026; alpha = return minus an IWDA/EUNH mix with the same volatility.
+Decision rule: a variant replaces U0 only if its alpha is higher than U0's in BOTH periods and its largest fall is
+at most 2 points worse in both; among those, the highest design-period alpha is chosen. Every variant's test
+result is reported, chosen or not. Funds that fail the check are listed and stay out.
+Caveats: the regions list was made in December 2026 (some hindsight); Korea/Taiwan/Brazil carry country risk; regions
+overlap the weekly-index report, which the owner can decide on separately.
+"""
+
+BROAD_ADD = [
+    # MSCI World sectors (Xtrackers 1C, Xetra)
+    {"id": "XDW0", "name": "Xtrackers MSCI World Energy UCITS ETF 1C", "isin": "IE00BM67HM91", "segment": "sector_energy", "group": "sector"},
+    {"id": "XDWM", "name": "Xtrackers MSCI World Materials UCITS ETF 1C", "isin": "IE00BM67HS53", "segment": "sector_materials", "group": "sector"},
+    {"id": "XDWI", "name": "Xtrackers MSCI World Industrials UCITS ETF 1C", "isin": "IE00BM67HV82", "segment": "sector_industrials", "group": "sector"},
+    {"id": "XDWC", "name": "Xtrackers MSCI World Consumer Discretionary UCITS ETF 1C", "isin": "IE00BM67HP23", "segment": "sector_discretionary", "group": "sector"},
+    {"id": "XDWS", "name": "Xtrackers MSCI World Consumer Staples UCITS ETF 1C", "isin": "IE00BM67HN09", "segment": "sector_staples", "group": "sector"},
+    {"id": "XDWF", "name": "Xtrackers MSCI World Financials UCITS ETF 1C", "isin": "IE00BM67HL84", "segment": "sector_financials", "group": "sector"},
+    {"id": "XDWT", "name": "Xtrackers MSCI World Information Technology UCITS ETF 1C", "isin": "IE00BM67HT60", "segment": "sector_technology", "group": "sector"},
+    {"id": "XWTS", "name": "Xtrackers MSCI World Communication Services UCITS ETF 1C", "isin": "IE00BM67HR47", "segment": "sector_communication", "group": "sector"},
+    {"id": "XDWU", "name": "Xtrackers MSCI World Utilities UCITS ETF 1C", "isin": "IE00BM67HQ30", "segment": "sector_utilities", "group": "sector"},
+    # STOXX Europe 600 supersectors (iShares DE, Xetra)
+    {"id": "EXH1", "name": "iShares STOXX Europe 600 Oil & Gas UCITS ETF (DE)", "isin": "DE000A0H08M3", "segment": "sector_energy", "group": "sector"},
+    {"id": "EXV6", "name": "iShares STOXX Europe 600 Basic Resources UCITS ETF (DE)", "isin": "DE000A0F5UK5", "segment": "sector_materials", "group": "sector"},
+    {"id": "EXH4", "name": "iShares STOXX Europe 600 Industrial Goods & Services UCITS ETF (DE)", "isin": "DE000A0H08J9", "segment": "sector_industrials", "group": "sector"},
+    {"id": "EXV8", "name": "iShares STOXX Europe 600 Construction & Materials UCITS ETF (DE)", "isin": "DE000A0H08F7", "segment": "sector_construction", "group": "sector"},
+    {"id": "EXV5", "name": "iShares STOXX Europe 600 Automobiles & Parts UCITS ETF (DE)", "isin": "DE000A0Q4R28", "segment": "sector_discretionary", "group": "sector"},
+    {"id": "EXV9", "name": "iShares STOXX Europe 600 Travel & Leisure UCITS ETF (DE)", "isin": "DE000A0H08S0", "segment": "sector_travel", "group": "sector"},
+    {"id": "EXH3", "name": "iShares STOXX Europe 600 Food & Beverage UCITS ETF (DE)", "isin": "DE000A0H08H3", "segment": "sector_staples", "group": "sector"},
+    {"id": "EXH5", "name": "iShares STOXX Europe 600 Insurance UCITS ETF (DE)", "isin": "DE000A0H08K7", "segment": "sector_insurance", "group": "sector"},
+    {"id": "EXV3", "name": "iShares STOXX Europe 600 Technology UCITS ETF (DE)", "isin": "DE000A0H08Q4", "segment": "sector_technology", "group": "sector"},
+    {"id": "EXV2", "name": "iShares STOXX Europe 600 Telecommunications UCITS ETF (DE)", "isin": "DE000A0H08R2", "segment": "sector_communication", "group": "sector"},
+    {"id": "EXH9", "name": "iShares STOXX Europe 600 Utilities UCITS ETF (DE)", "isin": "DE000A0Q4R02", "segment": "sector_utilities", "group": "sector"},
+    {"id": "EXV4", "name": "iShares STOXX Europe 600 Health Care UCITS ETF (DE)", "isin": "DE000A0Q4R36", "theme": "healthcare", "group": "sector"},
+    # Countries / regions (verified for weekly-index, 2026-12-14)
+    {"id": "ZPRR", "name": "SPDR Russell 2000 US Small Cap UCITS ETF", "isin": "IE00BJ38QD84", "region": "us_small", "group": "region"},
+    {"id": "XDEW", "name": "Xtrackers S&P 500 Equal Weight UCITS ETF 1C", "isin": "IE00BLNMYC90", "region": "us_equal_weight", "group": "region"},
+    {"id": "SXRT", "name": "iShares Core EURO STOXX 50 UCITS ETF Acc", "isin": "IE00B53L3W79", "region": "eurozone", "group": "region"},
+    {"id": "EXS1", "name": "iShares Core DAX UCITS ETF (DE)", "isin": "DE0005933931", "region": "germany", "group": "region"},
+    {"id": "IAEX", "name": "iShares AEX UCITS ETF", "isin": "IE00B0M62Y33", "region": "netherlands", "group": "region", "exchange": "Euronext Amsterdam"},
+    {"id": "XSMI", "name": "Xtrackers Switzerland UCITS ETF 1D", "isin": "LU0274221281", "region": "switzerland", "group": "region"},
+    {"id": "XDUK", "name": "Xtrackers FTSE 100 UCITS ETF 1C", "isin": "LU0838780707", "region": "uk", "group": "region"},
+    {"id": "SXR1", "name": "iShares Core MSCI Pacific ex Japan UCITS ETF", "isin": "IE00B52MJY50", "region": "pacific_ex_japan", "group": "region"},
+    {"id": "DBX5", "name": "Xtrackers MSCI Taiwan UCITS ETF 1C", "isin": "LU0292109187", "region": "taiwan", "group": "region"},
+    {"id": "DBX8", "name": "Xtrackers MSCI Korea UCITS ETF 1C", "isin": "LU0292100046", "region": "korea", "group": "region"},
+    {"id": "IQQB", "name": "iShares MSCI Brazil UCITS ETF (Dist)", "isin": "IE00B0M63516", "region": "brazil", "group": "region"},
+]
+
+
+def _broad_inst(c: dict) -> dict:
+    inst = {k: v for k, v in c.items() if k != "group"}
+    inst.setdefault("exchange", "Xetra")
+    return {**inst, "currency": "EUR", "asset_class": "equity", "sleeve": "satellite", "status": "verified"}
+
+
+def _yahoo_adjusted(sym: str, start: date, end: date) -> dict:
+    """Daily adjusted closes (total return) plus meta for one Yahoo symbol."""
+    from datetime import datetime, timezone
+    from v2 import sources as S
+    p1 = int(datetime(start.year, start.month, start.day, tzinfo=timezone.utc).timestamp())
+    p2 = int(datetime(end.year, end.month, end.day, 23, 59, tzinfo=timezone.utc).timestamp())
+    out = {"symbol": sym, "closes": {}, "adjusted": False, "error": None}
+    for host in ("query1", "query2"):
+        try:
+            r = S._get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{sym}", period1=p1, period2=p2, interval="1d", events="div,split")
+            if r.status_code != 200:
+                out["error"] = f"http_{r.status_code}"
+                continue
+            c = ((r.json().get("chart") or {}).get("result") or [None])[0]
+            if not c:
+                out["error"] = "no_result"
+                continue
+            meta = c.get("meta") or {}
+            out.update(currency=meta.get("currency"), name=meta.get("longName") or meta.get("shortName"), error=None)
+            ind = c.get("indicators") or {}
+            adj = ((ind.get("adjclose") or [{}])[0] or {}).get("adjclose")
+            raw = ((ind.get("quote") or [{}])[0] or {}).get("close") or []
+            vals, out["adjusted"] = (adj, True) if adj else (raw, False)
+            off = int(meta.get("gmtoffset") or 0)
+            for t, v in zip(c.get("timestamp") or [], vals):
+                if v is not None:
+                    out["closes"][datetime.fromtimestamp(t + off, tz=timezone.utc).date().isoformat()] = float(v)
+            return out
+        except Exception as exc:  # network / parse
+            out["error"] = type(exc).__name__
+    return out
+
+
+def broad_fetch() -> None:
+    """GitHub-only (Yahoo is not reachable from the dev container): check the candidates, fetch total-return
+    history for the current universe and the candidates, write v2/state/prices_broad.csv + probe evidence."""
+    from v2 import sources as S
+    from v2.probe import name_match
+    end, start = date.today(), date(2014, 10, 1)
+    cur = [i for i in yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"] if i.get("status") == "verified"]
+    rows, probe = [], []
+    for inst in cur + [_broad_inst(c) for c in BROAD_ADD]:
+        is_cand = inst["id"] in {c["id"] for c in BROAD_ADD}
+        r = _yahoo_adjusted(S.symbol_for("yahoo", inst["id"], inst["exchange"]), start, end)
+        rec = {"id": inst["id"], "candidate": is_cand, "symbol": r["symbol"], "currency": r.get("currency"), "yahoo_name": r.get("name"),
+               "adjusted": r["adjusted"], "closes": len(r["closes"]), "first": min(r["closes"]) if r["closes"] else None,
+               "last": max(r["closes"]) if r["closes"] else None, "error": r["error"]}
+        if is_cand:
+            isin_syms = [q["symbol"] for q in S.yahoo_isin_symbols(inst["isin"])]
+            rec["isin_maps_to_symbol"] = r["symbol"] in isin_syms
+            rec["name_match"] = bool(r.get("name")) and name_match(inst["name"], r["name"])
+            rec["passed"] = r.get("currency") == "EUR" and (rec["name_match"] or rec["isin_maps_to_symbol"]) and len(r["closes"]) > 300
+        if r.get("currency") == "EUR":
+            rows += [{"date": d, "id": inst["id"], "close": round(v, 4)} for d, v in sorted(r["closes"].items())]
+        probe.append(rec)
+        print("PROBE " + json.dumps(rec), flush=True)
+        S.pause(0.5)
+    with (ROOT / "state" / "prices_broad.csv").open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["date", "id", "close"])
+        w.writeheader()
+        w.writerows(sorted(rows, key=lambda x: (x["date"], x["id"])))
+    (ROOT / "evidence" / "probe_broad_20261214.json").write_text(json.dumps(probe, indent=1))
+
+
+def broad_study(prices_file: Path) -> dict:
+    prices, hicp, uni, base = _setup(prices_file)
+    probe = {r["id"]: r for r in json.loads((ROOT / "evidence" / "probe_broad_20261214.json").read_text())}
+    ok = [c for c in BROAD_ADD if (probe.get(c["id"]) or {}).get("passed")]
+    add = {g: [_broad_inst(c) for c in ok if c["group"] == g] for g in ("sector", "region")}
+    variants = {"U0 current": [], "U1 +sectors": add["sector"], "U2 +regions": add["region"], "U3 +sectors+regions": add["sector"] + add["region"]}
+    dates = wednesdays(date(2016, 1, 6), date.fromisoformat(max(prices.dates["IWDA"])))
+    res = {}
+    for name, extra in variants.items():
+        res[name] = _measure(run(copy.deepcopy(base), prices, uni + extra, hicp, dates), prices)
+        print("RES " + name + " " + json.dumps(res[name]), flush=True)
+    b = res["U0 current"]
+    good = [n for n in res if n != "U0 current" and all(res[n][p]["alpha"] > b[p]["alpha"] and res[n][p]["mdd"] >= b[p]["mdd"] - 2 for p in b)]
+    chosen = max(good, key=lambda n: res[n]["design 2016-21"]["alpha"]) if good else "U0 current"
+    out = {"design": BROAD_DESIGN, "added": [c["id"] for c in ok], "failed_check": [c["id"] for c in BROAD_ADD if c not in ok],
+           "results": res, "qualifying": good, "chosen": chosen}
+    (ROOT / "evidence" / "research_broaden_20261214.json").write_text(json.dumps(out, indent=1))
+    print("CHOSEN " + chosen)
+    return out
+
+
 def main() -> None:
     prices, hicp, uni, base = _setup()
     v = {
@@ -209,5 +364,9 @@ if __name__ == "__main__":
     import sys
     if sys.argv[1:2] == ["margin"]:
         margin_study(Path(sys.argv[2]) if len(sys.argv) > 2 else None)
+    elif sys.argv[1:2] == ["broaden_fetch"]:
+        broad_fetch()
+    elif sys.argv[1:2] == ["broaden"]:
+        broad_study(Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "state" / "prices_broad.csv")
     else:
         main()
