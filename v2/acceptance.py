@@ -158,14 +158,14 @@ def thesis_cards_render() -> None:
     full_theses(f)
     card = {"id": "T001", "status": "active", "fund": "DFEN", "horizon": "3m", "probability": 0.58, "probability_proposed": 0.6, "agreement": 2, "base_rate": 0.48,
             "lens": "geopolitics", "title_en": "Defence", "title_nl": "Defensie", "trigger": "N01 & <b>", "chain": [{"step": "a", "mechanism": "b", "precedent": "2022"}] * 3,
-            "priced_in": "partly", "falsified_if": ["x", "y"], "counter": "z", "nl": {"trigger": "t", "chain": ["a", "b"], "priced_in": "p", "falsified_if": ["x"], "counter": "c"},
+            "priced_in": "partly", "falsified_if": ["x", "y"], "counter": "z",
             "sources": [{"nid": "N01", "title": "<script>x</script>", "source": "s", "date": d}], "created": d, "history": [[d, 0.6], [d, 0.58]]}
-    f["theses"]["cards"] = [card, dict(card, nl=None, status="rejected")] * 3
+    f["theses"]["cards"] = [card, dict(card, status="rejected")] * 3
     with tempfile.TemporaryDirectory() as tmp:
         res = R.render_cards(f, Path(tmp))
-        ok = set(res) == {"nl", "en"} and all(p.exists() and p.stat().st_size > 1000 for p in res.values())
+        ok = set(res) == {"en"} and all(p.exists() and p.stat().st_size > 1000 for p in res.values())
         html_ok = "<script>" not in Path(tmp).joinpath("x").as_posix()
-    check(ok and html_ok, "thesis reasoning attachment renders in NL and EN")
+    check(ok and html_ok, "thesis reasoning attachment renders (English)")
 
 
 def rules_hold() -> None:

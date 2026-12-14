@@ -67,7 +67,7 @@ def _attach(msg: EmailMessage, pdf: Path) -> None:
 
 
 def deliver(facts: dict, commentary: dict, pdfs: dict[str, Path], dry_run: bool = False, label: str = "TRIAL", extras: dict[str, Path] | None = None) -> dict:
-    extras = extras or {}  # per language: the opportunity-radar reasoning (v2/thesis.py), when there are theses
+    extras = extras or {}  # {"en": path}: the opportunity-radar reasoning (v2/thesis.py), when there are theses
     m = mode()
     date_ = facts["report_date"]
     subj = {"en": f"Weekly ETF Review – {date_}", "nl": f"Wekelijkse ETF Review – {date_}"}
@@ -79,8 +79,8 @@ def deliver(facts: dict, commentary: dict, pdfs: dict[str, Path], dry_run: bool 
         msg.add_alternative(_body(commentary["nl"], facts, "nl") + _body(commentary["en"], facts, "en"), subtype="html")
         _attach(msg, pdfs["nl"])
         _attach(msg, pdfs["en"])
-        if extras.get("nl"):
-            _attach(msg, extras["nl"])
+        if extras.get("en"):
+            _attach(msg, extras["en"])
         plan.append(("trial", msg, owner()))
     elif m == "live":
         for lang, to in (("en", _addrs(os.environ.get("MRKT_RPRTS_MAIL_TO"))),
@@ -90,8 +90,8 @@ def deliver(facts: dict, commentary: dict, pdfs: dict[str, Path], dry_run: bool 
             msg.set_content(commentary[lang]["headline"])
             msg.add_alternative(_body(commentary[lang], facts, lang), subtype="html")
             _attach(msg, pdfs[lang])
-            if extras.get(lang):
-                _attach(msg, extras[lang])
+            if extras.get("en"):  # the reasoning attachment is English for every reader (owner 2026-12-14)
+                _attach(msg, extras["en"])
             plan.append((f"live_{lang}", msg, to))
     result = {"mode": m, "dry_run": dry_run, "messages": []}
     for name, msg, to in plan:
