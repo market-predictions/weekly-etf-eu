@@ -1,0 +1,63 @@
+# Kansenradar 2.0 — forward-looking theses by Claude (PILOT, information only).
+# Code: v2/thesis.py. Nothing here ever changes a decision of the rules in policy.yml.
+#
+# Pre-registered on 2026-12-14, before any live result (owner chose "pilot in ETF EU" on 2026-12-14).
+# A change to a number below after the start is a new pilot: log it with date and reason in OUTCOME.md.
+parameters:
+  model: opus                # Claude via the owner's subscription (CLAUDE_CODE_OAUTH_TOKEN); no API key
+  fallback_model: sonnet     # used when the first model is not available on the subscription
+  proposal_runs: 3           # independent runs; a fund must come back in at least min_agreement of them
+  min_agreement: 2
+  min_probability: 0.52      # after the red-team review (owner 2026-12-14, before the start)
+  max_open: 5                # open theses (idea + active)
+  max_new_per_week: 2
+  horizons_weeks: {1m: 4, 3m: 13, 6m: 26}
+  confirm_within_pct: 2.0    # "active" = trend up, or price at most 2% below its 200-day average
+  card_max_words: 18         # title of a thesis in the report (page budget)
+  max_news_items: 60
+  max_news_age_days: 10
+
+# What a probability means (the thing that is scored): the chance that the fund's price return beats
+# VWCE's over the thesis horizon, measured from the Wednesday close on which the thesis was made.
+# Every thesis is scored at its horizon, also when it was dropped or refuted earlier (no escape from scoring).
+evaluation:
+  start: 2026-12-16
+  review_after_weeks: 26
+  min_closed: 30
+  success_if: "shadow portfolio ahead of the momentum radar since the start AND mean Brier score below 0.25 (always saying 50%)"
+  then: "owner decides whether theses may steer 1-2 of the 5 satellite slots; otherwise they stay information only"
+
+# Regime map: deterministic starting point for Claude, not the verdict. Growth = world-equity trend and
+# breadth; inflation = euro-area HICP now vs 3 months earlier. Fund tags that have tended to do relatively
+# well in each quadrant (coarse rule of thumb, fixed in advance).
+regimes:
+  growth_up_inflation_up:
+    label_en: Reflation
+    label_nl: Reflatie
+    tags: [critical_minerals_materials, european_banks, infrastructure, uranium_nuclear, agriculture_food_security, value, gold, euro_inflation_linked]
+  growth_up_inflation_down:
+    label_en: Goldilocks
+    label_nl: Groei zonder inflatiedruk
+    tags: [ai_compute_semiconductors, ai_software_data, us_growth, robotics_automation, global_small_cap, cybersecurity, quality, momentum]
+  growth_down_inflation_up:
+    label_en: Stagflation
+    label_nl: Stagflatie
+    tags: [gold, min_vol, euro_inflation_linked, healthcare, defense_resilience, agriculture_food_security]
+  growth_down_inflation_down:
+    label_en: Slowdown
+    label_nl: Afkoeling
+    tags: [euro_government, euro_ig_credit, healthcare, biotech, min_vol, quality, global_listed_property, water]
+
+# Public news, fetched by code and numbered (N01, N02, ...). Claude may only cite these numbers and the
+# data numbers (D..); a thesis without a valid citation is rejected.
+feeds:
+  - {name: ECB press, url: "https://www.ecb.europa.eu/rss/press.html"}
+  - {name: Federal Reserve monetary policy, url: "https://www.federalreserve.gov/feeds/press_monetary.xml"}
+  - {name: News - central banks, query: "central bank interest rate decision"}
+  - {name: News - inflation, query: "euro zone inflation economy"}
+  - {name: News - geopolitics and oil, query: "geopolitics oil prices"}
+  - {name: News - defence, query: "defence spending Europe NATO"}
+  - {name: News - AI and power, query: "AI data centers chips power demand"}
+  - {name: News - trade, query: "tariffs trade China exports"}
+  - {name: News - markets, query: "stock market outlook sectors"}
+  - {name: News - commodities, query: "copper gold uranium prices"}

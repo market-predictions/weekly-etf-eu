@@ -1,0 +1,357 @@
+{
+ "next_id": 4,
+ "theses": [
+  {
+   "id": "T001",
+   "created": "2026-12-09",
+   "status": "rejected",
+   "fund": "IQQI",
+   "horizon": "6m",
+   "probability": 0.53,
+   "probability_proposed": 0.563,
+   "agreement": 3,
+   "title_en": "Global infrastructure may outperform as AI power demand meets energy security needs",
+   "title_nl": "Wereldwijde infrastructuur kan beter presteren door stroomvraag van AI en energiezekerheid",
+   "trigger": "Battery backlogs for AI data centres now stretch into 2027 (N36). Grid approval for AI data centres is becoming a bottleneck (N17). onsemi expects its AI data-centre revenue to double (N14). The US-Iran war and attacks on Gulf shipping keep energy security a priority (N08, N09).",
+   "evidence": [
+    "N14",
+    "N17",
+    "N36",
+    "N15",
+    "N08",
+    "N09",
+    "N23",
+    "N25",
+    "D11"
+   ],
+   "chain": [
+    {
+     "step": "AI data-centre power demand outruns grid capacity",
+     "mechanism": "Utilities and grid operators win approval for larger regulated capital spending, which grows their rate base and earnings",
+     "precedent": "US utility capex guidance was raised repeatedly through 2024-2025 on data-centre load"
+    },
+    {
+     "step": "The energy-security shock from the Iran conflict adds pressure for domestic generation, pipelines and storage",
+     "mechanism": "Policy support and pricing power shift toward owners of physical energy infrastructure",
+     "precedent": "In 2022, European and US infrastructure beat global equities during the energy shock"
+    },
+    {
+     "step": "IQQI outperforms VWCE",
+     "mechanism": "The fund has an inflation-linked, regulated revenue base and low tech weight, and infrastructure is a tag the reflation regime favours",
+     "precedent": "Infrastructure has historically held up relative to equities in growth-up, inflation-up regimes"
+    }
+   ],
+   "priced_in": "Partly priced in. The fund ranks 5th with a score of 77, returned +10.0% over three months versus +0.6% for VWCE, and trades only 6.1% above its 200-day average. That is a moderate extension compared with health care and cybersecurity, leaving room if the power-demand story broadens.",
+   "falsified_if": [
+    "The euro 10-year AAA yield rises back above 3.5% (it is 3.23% now)",
+    "IQQI falls below its 200-day average",
+    "A US-Iran settlement sharply lowers the energy-security premium and VWCE outperforms by more than 5%"
+   ],
+   "counter": "IQQI is a broad listed-infrastructure fund: utilities, toll roads, airports and pipelines. It is not a pure AI grid play, so news about data-centre batteries and chips (N14, N36) transmits only weakly. The asset class is rate-sensitive, and the ECB is expected to hike in December and again next quarter (N04) while the Fed hikes too (N05). The euro 10-year AAA yield has already fallen from 3.52% to 3.23% (D11), so that tailwind is largely spent and could reverse. A US-Iran settlement (N32) would deflate the energy-security premium. Over six months, a relief rally led by tech, with semiconductors stretched to the downside at 12.6% below their 200-day average, could leave infrastructure behind. The reflation regime and moderate extension still argue for a slight edge.",
+   "verdict": "keep",
+   "model": "opus",
+   "entry_close": 36.05,
+   "entry_vwce": 167.18,
+   "sources": [
+    {
+     "title": "COMMENTARY: Why the Experts Cannot Agree on Where the US-Iran War & Oil Is Headed - Jim Warren - EnergyNow",
+     "source": "EnergyNow",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWkwzYUF6RXRNN1NZTjRnR2w4UVZJRi1pR3Itb1JJTExUZTFfWjdmdGdPWlNnVXp2WTk0TmZMSGs2a0NfS0tSQTB3QjZ3S2JjM2VPSFhDY0FGekhlRktJNHBCaVNlUkRKY05MR3BvNW9mOHRrUEQ5dUVzYzlXSlEwbTVQRV83ZUJHemd0d25jNWFDVjJ3MERnMVh1SEJBZDZkQTNqRFRNUG9xbktfc1EyM1FHRVVoUnh5RnV2S0ZiN09",
+     "feed": "News - geopolitics and oil",
+     "nid": "N08"
+    },
+    {
+     "title": "Gulf oil exports adapt to shipping attacks, Goldman Sachs says - Oil & Gas 360",
+     "source": "Oil & Gas 360",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkFzU1N1Y09hVDh0NDJFTmdqSkNQbHpEc2FPVWo2eEhSbDJKdFRfSjkwTTE2Z0RFUnJMekhVcUlzZ0otQVhWVWVQUHRSTHRRQW5Rc3U5RUpVSG1lSnlWcjc5TE1jWElwTENqVGh1d1NJcHhoVVNhaGsybm4tQndXT2FOWnRZT2FxamhaaW5MZlNkLXBYdXc?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N09"
+    },
+    {
+     "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves - TradingView",
+     "source": "TradingView",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGg1VDV3N0RLaVV3RGMzdW9GSnRkek5kQnJSMmdKUmgxazUyZEJJNzdqSVlOcTZJMHVEd0V3UkFCa0hzVHZBelUxSkQteGpOVWx0ZlRNUEcySlUxcFlzc1BrNUVkZEUxN19yNFg0T0FMUmNET0Z0ZlFqOVMwWTdlOVE3dDBFZ0JTM0NBN2w5TUo3RG9paHBwNlRJd2hLbVdaSGw0NG9kdnVlanBJQU9KaGZwMURhZmJmNmoxcUhKcnZ",
+     "feed": "News - AI and power",
+     "nid": "N14"
+    },
+    {
+     "title": "Samsung pays $14.5 billion for US data centre cooling specialist - France 24",
+     "source": "France 24",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWURVMzd6STZSWkxwZmI4VW1pZHduaG5LaUJldzh1M3B3TXNJWWlBb2ZqLURHckJBZ3VZaXZ4OVl1eC1oQlkxVkZBOXhZemZ4RDA1emVIS3FlS2NYV0dmU3NhMlE4VWl2OTlCUzd1NEVOc3dZUEZ1TjlhTGJ2SEpULUJIbjhMREN3Y1piOElCM0QyQWlEWVhKcWhlRTVudDlGcFZSR21ha0FGZUhXbGVv?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N15"
+    },
+    {
+     "title": "THE AI DATA CENTRE OPPORTUNITY: How Will Alberta Approve the Incredible Demand for Electricity From AI Data Centres? - Yogi Schulz - EnergyNow",
+     "source": "EnergyNow",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOT29tU3VHNG05TlRYOWZLcmJGT0JmVmV4ODIwbFFUVkdvS3lFVEdTQThZNnZ5UkdMNEd1Q19lRGZiQ2ItemdQVzQ5X0Jqb2licy15ZlJLcEROU09vb2FTWm1TNWtmdm5ZM3FaWk5JRkYtbDlFT1JvN00tNEN3clFpeFlyNVBfMDBEUEQ3Z0JMSXE3Nk5CaGZ1YkpvOXZOUklTdlZra2dhTDQ4UU9KcXNsQ3BjazhzSmQxQkczTWxCRDF",
+     "feed": "News - AI and power",
+     "nid": "N17"
+    },
+    {
+     "title": "US copper imports surge to record in October, set annual high in 10 months - Mining.com",
+     "source": "Mining.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRl92UjVROTFWUERWbWx6YlNxZC1oR2NtU29TVHJoVHNHNkkyOWQxWmlueXpyRjgxSDl0ZFljaVAtX2xKZEFZT1dGNjMxR3JOR1AzMjdjZnFzSzZVMXU3azMwcU05eTFxdDBTd2dHaE4yYzRsVDhzOVliRWtraDNNZjhTZF9wcDl4TXFucFBkNF9vaFVVTkJ5emZlbUZlTnB0YktR?oc=5",
+     "feed": "News - commodities",
+     "nid": "N23"
+    },
+    {
+     "title": "Copper price extends gains in lead-up to Fed rate decision - Mining.com.au",
+     "source": "Mining.com.au",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1weFM3UW9kcjdRTk95dEtHRE15QjRGRU5yOFVUM2cwVUlNZjRtSzBMZXpwODM1WjZUaV9tS3NNUVk3NVJfNXhpVGpoRnBQVFB6SUdjS1ZZSzRIdWx4SWJzS21UZ0Nscmlja05GNTVsOC1LWG1HMVE?oc=5",
+     "feed": "News - commodities",
+     "nid": "N25"
+    },
+    {
+     "title": "Tesla's Megapack Backlog Stretches Into 2027 as AI Data Center Battery Demand Set to Double - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USk0tSE1IMk1kN3dJRkxZR1BMckZldERyaGdEbWRHUmItUDMzYXVzZV9tLUVoUEtUUkw2VHZGUkM3MzByeE5Cbi1LaWRhTHllZngyTmlWVXB5XzFiaHYwOVBKbFNlM1pza1Q4VElSQ2RjUURzV2c?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N36"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-09",
+     "value": 3.2302,
+     "value_1m_ago": 3.272,
+     "value_3m_ago": 3.5227,
+     "value_1y_ago": 2.9324,
+     "did": "D11"
+    }
+   ]
+  },
+  {
+   "id": "T002",
+   "created": "2026-12-09",
+   "status": "rejected",
+   "fund": "IQQ0",
+   "horizon": "1m",
+   "probability": 0.52,
+   "probability_proposed": 0.565,
+   "agreement": 2,
+   "title_en": "Low-volatility world equities may keep beating global stocks while central banks tighten",
+   "title_nl": "Wereldaandelen met lage beweeglijkheid kunnen het beter blijven doen terwijl centrale banken de rente verhogen",
+   "trigger": "The Fed's December statement and projections (N02, N03) come with a likely hike (N05). An ECB hike on December seventeenth is expected (N04). Meanwhile, the war in Iran is unresolved (N32, N08).",
+   "evidence": [
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N08",
+    "N32",
+    "D01",
+    "D02",
+    "D10"
+   ],
+   "chain": [
+    {
+     "step": "Event risk clusters in the next month around the ECB meeting and the Fed's follow-through",
+     "mechanism": "Tightening into peaking inflation (HICP fell from 4.0 to 3.7, D13) raises the odds of a growth scare",
+     "precedent": "Equity drawdowns in December 2018 after the Fed hiked into a slowdown"
+    },
+    {
+     "step": "Geopolitical oil risk is unresolved",
+     "mechanism": "A headline shock from the US-Iran conflict lifts volatility, and low-beta portfolios lose less",
+     "precedent": "Min-vol outperformance during the 2022 energy shock"
+    },
+    {
+     "step": "Minimum volatility beats VWCE",
+     "mechanism": "Lower beta and an underweight in mega-cap tech, which already shows weakness (SXRV trending down)",
+     "precedent": "IQQ0 is up 10.9% over three months versus 0.6% for VWCE, which shows the pattern is already working"
+    }
+   ],
+   "priced_in": "Largely priced in. IQQ0 ranks fourth (score 82) and is already held. The edge is continuation over one month, not a re-rating, so the probability is kept modest.",
+   "falsified_if": [
+    "VWCE rallies more than 4% in the month after the ECB meeting",
+    "The ECB signals the December hike is the last one",
+    "Credible US-Iran ceasefire news"
+   ],
+   "counter": "Both rate hikes are already expected (N04, N05), so the meetings may be a relief event rather than a shock. December seasonality and a post-meeting rally would leave low-beta equities behind. IQQ0 is already 10.9% above its 200-day average and has beaten VWCE by roughly ten points in three months (D01), so the one-month edge relies on continuation of an extended move. Min-vol portfolios lean on utilities, staples and health care, which are bond proxies and vulnerable if hikes push real yields up. The euro fell from 1.159 to 1.088 (D12), which keeps lifting dollar-heavy VWCE in euro terms. The thesis also argues inflation is peaking because HICP eased from 4.0 to 3.7 (D13), but it is still far above target and up from 3.2 three months ago. A small defensive tilt survives, but the edge is thin.",
+   "verdict": "keep",
+   "model": "opus",
+   "entry_close": 73.89,
+   "entry_vwce": 167.18,
+   "sources": [
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "source": "Federal Reserve monetary policy",
+     "date": "2026-12-09",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "feed": "Federal Reserve monetary policy",
+     "nid": "N02"
+    },
+    {
+     "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+     "source": "Federal Reserve monetary policy",
+     "date": "2026-12-09",
+     "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+     "feed": "Federal Reserve monetary policy",
+     "nid": "N03"
+    },
+    {
+     "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N04"
+    },
+    {
+     "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
+     "source": "Investment Week",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+     "feed": "News - inflation",
+     "nid": "N05"
+    },
+    {
+     "title": "COMMENTARY: Why the Experts Cannot Agree on Where the US-Iran War & Oil Is Headed - Jim Warren - EnergyNow",
+     "source": "EnergyNow",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWkwzYUF6RXRNN1NZTjRnR2w4UVZJRi1pR3Itb1JJTExUZTFfWjdmdGdPWlNnVXp2WTk0TmZMSGs2a0NfS0tSQTB3QjZ3S2JjM2VPSFhDY0FGekhlRktJNHBCaVNlUkRKY05MR3BvNW9mOHRrUEQ5dUVzYzlXSlEwbTVQRV83ZUJHemd0d25jNWFDVjJ3MERnMVh1SEJBZDZkQTNqRFRNUG9xbktfc1EyM1FHRVVoUnh5RnV2S0ZiN09",
+     "feed": "News - geopolitics and oil",
+     "nid": "N08"
+    },
+    {
+     "title": "Neither Peace nor War: Why the Iran War Won’t End Without a Treaty - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcm0tZGtqMlpoRHI2MnlSa29taVlUM194UFpUclZSVUdpNl9EM0Z6cDIzQzA2T3BBbTlaR05xcnQ2X1BDTHJpNHlMOWZ5X0tYa1hUN3NQSTYtdzRtT3c0SGV0STk2ZUoybmpaQnp6YlF4TUllNlVfY2hXZHN3cVNLS1J5aTFnQQ?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N32"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -1.68,
+     "return_3m_pct": 0.6,
+     "return_12m_pct": 15.3,
+     "did": "D01"
+    },
+    {
+     "what": "US equity (S&P 500) (SXR8)",
+     "week_pct": -2.2,
+     "return_3m_pct": 1.9,
+     "return_12m_pct": 14.2,
+     "did": "D02"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-09",
+     "value": 3.89,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.63,
+     "value_1y_ago": 3.89,
+     "did": "D10"
+    }
+   ]
+  },
+  {
+   "id": "T003",
+   "created": "2026-12-09",
+   "status": "rejected",
+   "fund": "EUNK",
+   "horizon": "1m",
+   "probability": 0.47,
+   "probability_proposed": 0.535,
+   "agreement": 2,
+   "title_en": "European equities may hold up better than world equities during US rate hikes",
+   "title_nl": "Europese aandelen kunnen beter standhouden dan wereldaandelen tijdens Amerikaanse renteverhogingen",
+   "trigger": "US futures fell ahead of the likely Fed hike (N05) while European stocks rose on sector gains (N22). This week EUNK was flat (-0.04%) while VWCE fell 1.68% and SXR8 fell 2.2% (D03, D01, D02).",
+   "evidence": [
+    "N05",
+    "N22",
+    "N43",
+    "D01",
+    "D02",
+    "D03",
+    "D12"
+   ],
+   "chain": [
+    {
+     "step": "The Fed hike pressures highly valued US megacaps",
+     "mechanism": "US equities carry a higher equity duration than Europe's value, financials and industrials mix",
+     "precedent": "Europe beat the US in the 2022 tightening year in local-currency terms"
+    },
+    {
+     "step": "Rotation toward cheaper markets continues",
+     "mechanism": "This fits the owner's Europe and Japan theme of lower valuations and less concentration in a few tech stocks",
+     "precedent": "Europe outperformed the US in the first half of 2025"
+    }
+   ],
+   "priced_in": "Barely priced in. The fund ranks 10th with a score of 65, returned +3.2% over three months versus +0.6% for VWCE, and trades 4.8% above its 200-day average. The relative strength is modest and recent.",
+   "falsified_if": [
+    "EUR/USD falls below 1.06, because a weakening euro lifts dollar assets in euro terms",
+    "EUNK lags VWCE by more than 2% over the next month"
+   ],
+   "counter": "The trigger is one week of relative strength (D03 vs D01), which is noise over a one-month horizon. EUR/USD has fallen from 1.159 to 1.088 in three months (D12) and is near the 1.06 falsification level. A falling euro mechanically favours dollar-heavy VWCE for a euro investor. Europe is an energy importer exposed to the US-Iran oil shock (N07, N08). Its 3.7% inflation forces the ECB to hike into slowing growth (N04, N06). European banks are already trending down (EXV1, -10.9% over three months), and they are a large part of the index. If a Fed hike stirs risk-off, the dollar tends to strengthen, hurting euro-based returns of Europe relative to VWCE. The thesis's edge is thinner than a coin flip.",
+   "verdict": "drop",
+   "model": "opus",
+   "entry_close": 107.12,
+   "entry_vwce": 167.18,
+   "sources": [
+    {
+     "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
+     "source": "Investment Week",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+     "feed": "News - inflation",
+     "nid": "N05"
+    },
+    {
+     "title": "European stocks rise on sector gains as traders eye Fed policy; Lindt, Nestle among cuts at Bernstein - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbDVoWWx5Uno5dWZRVmFMdjhMaWpMSzBDWUVvN0VfX2g4bmdqQWY1MzduVDg5UDdkUlg4dnMxMlFJcHRMZ2h5eEExNzZicGpDU0Exalppa1I1YmVaeEgwRlNENkRVcDZqWGJZRG5rbjNjWUl3LWZETFJmU3hIZGF2NzllOU96czZiVjM0OFd6RTZ2UWRnVkVxdVB4SjN4b0xRMTd2eDNiVUd1dkhjelNHMjVTalVnWDJKdGVncm5uaFR",
+     "feed": "News - markets",
+     "nid": "N22"
+    },
+    {
+     "title": "New EU ‘Kill Switch’ Aims to Even Trade Odds With US and China - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTUNOVzBOYlBSMHFIUmhIT1Boa1ZVWnhYdVRLeVJlMURfdThMa2stdTdyOUlwZldobzJtWVA5djBMaEhxQmt4TlgyT1IxM0FmNDZmdG5XRGhzMWNkbHBGT3FMWnRpYXAyV05wQnN6UGZycjVETldyRkMwNmhXbUNzMkJ1TzlKWVdlMk9tQU1WenBicldwTGttcWIzUFhEcTBITk1IUm1SX0VpZHBCTkI1ag?oc=5",
+     "feed": "News - trade",
+     "nid": "N43"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -1.68,
+     "return_3m_pct": 0.6,
+     "return_12m_pct": 15.3,
+     "did": "D01"
+    },
+    {
+     "what": "US equity (S&P 500) (SXR8)",
+     "week_pct": -2.2,
+     "return_3m_pct": 1.9,
+     "return_12m_pct": 14.2,
+     "did": "D02"
+    },
+    {
+     "what": "European equity (EUNK)",
+     "week_pct": -0.04,
+     "return_3m_pct": 3.0,
+     "return_12m_pct": 16.7,
+     "did": "D03"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-09",
+     "value": 1.088,
+     "value_1m_ago": 1.1193,
+     "value_3m_ago": 1.1592,
+     "value_1y_ago": 1.1637,
+     "did": "D12"
+    }
+   ]
+  }
+ ]
+}

@@ -193,6 +193,12 @@ def main() -> None:
     facts = build(d, applied={"hold_before": hold, "cash_before": cash, "decision": dec, "hold_after": hold_after, "cash_after": cash_after})
     facts["price_checks"] = status
     append_csv("radar_log.csv", [dict(x, date=d) for x in facts["radar"]["log"]])  # radar candidates per week, for the 13-week forward check
+    try:  # forward-looking theses (pilot, information only): a failure here never blocks the report
+        from v2 import thesis as TH
+        facts["theses"] = TH.run(d, facts, prices, sc, uni_by, STATE, out_dir=out)
+    except Exception as exc:
+        facts["theses"] = {"available": False, "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
+    print("THESES " + json.dumps({k: facts["theses"].get(k) for k in ("source", "new_this_week", "problems", "error")}, ensure_ascii=False))
     (out / "facts.json").write_text(json.dumps(facts, indent=1, ensure_ascii=False))
     commentary = N.narrate(facts)
     (out / "commentary.json").write_text(json.dumps(commentary, indent=1, ensure_ascii=False))

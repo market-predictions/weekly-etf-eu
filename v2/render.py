@@ -346,13 +346,6 @@ RADAR_T = {
     "m_beats_reference": {"en": "> {ref} 12 mo", "nl": "> {ref} 12 mnd"},
     "m_improving": {"en": "score up", "nl": "score omhoog"},
     "m_no_overlap": {"en": "no overlap", "nl": "geen overlap"},
-    "themes": {"en": "Themes we follow", "nl": "Thema's die we volgen"},
-    "themes_intro": {"en": "The owner's themes, checked against the data: confirmed = best fund in the top {k}, trend up and ahead of {ref} over 12 months.",
-                     "nl": "Thema's van de beheerder, getoetst aan de data: bevestigd = beste fonds in de top {k}, trend op en over 12 maanden beter dan {ref}."},
-    "theme": {"en": "Theme", "nl": "Thema"}, "status": {"en": "Status", "nl": "Status"},
-    "confirmed": {"en": "Confirmed", "nl": "Bevestigd"}, "partly": {"en": "Partly", "nl": "Deels"},
-    "not_confirmed": {"en": "Not confirmed", "nl": "Niet bevestigd"}, "no_data": {"en": "No data", "nl": "Geen data"},
-    "draft": {"en": "draft", "nl": "concept"}, "review": {"en": "to review", "nl": "te herzien"},
 }
 
 
@@ -379,21 +372,52 @@ def radar_html(f: dict, lang: str) -> str:
     table = (f'<table class="scan"><thead><tr><th>{t("fund", lang)}</th><th>{rt("stage", lang)}</th><th class="num">{rt("rank_then", lang)}</th>'
              f'<th class="num">{rt("score_then", lang)}</th><th class="num">{t("m12", lang)}</th><th>{rt("missing", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
              if rows else f'<p class="note">{rt("radar_none", lang)}</p>')
-    th_rows = []
-    for th in rd["themes"]:
-        flags = ("" if th["approved"] else f' <span class="pill">{rt("draft", lang)}</span>') + (f' <span class="pill">{rt("review", lang)}</span>' if th["review_due"] else "")
-        held = f' <span class="pill">{t("held", lang)}</span>' if th["held"] else ""
-        st = th["status"]
-        cls = {"confirmed": "buy", "partly": "planned", "not_confirmed": "sell", "no_data": "planned"}[st]
-        th_rows.append(f'<tr><td><b>{e(th["name_" + lang])}</b>{flags}<div class="sub">{e(th["thesis_" + lang])}</div></td>'
-                       f'<td class="nw"><b>{e(th["best"] or "–")}</b>{held}</td><td class="num">{th["rank"] or "–"}</td><td>{t(th["trend"], lang) if th["trend"] else "–"}</td>'
-                       f'<td class="num {tone(th["return_12m_pct"])}">{num(th["return_12m_pct"], lang, 1, True)}%</td><td><span class="tag {cls}">{rt(st, lang)}</span></td></tr>')
-    themes = ""
-    if th_rows:
-        themes = (f'<h3>{rt("themes", lang)}</h3><p class="note">{rt("themes_intro", lang, k=k, ref=ref)}</p>'
-                  f'<table class="scan"><thead><tr><th>{rt("theme", lang)}</th><th>{t("fund", lang)}</th><th class="num">{t("rank", lang)}</th><th>{t("trend", lang)}</th>'
-                  f'<th class="num">{t("m12", lang)}</th><th>{rt("status", lang)}</th></tr></thead><tbody>{"".join(th_rows)}</tbody></table>')
-    return f'<h3>{rt("radar", lang)}</h3><p class="note">{e(intro)}</p>{table}{themes}'
+    return f'<h3>{rt("radar", lang)}</h3><p class="note">{e(intro)}</p>{table}{theses_html(f, lang)}'
+
+
+# ── Forward-looking theses (pilot, information only; v2/thesis.py) ───────────
+TH_T = {
+    "title": {"en": "Outlook: Claude's theses (pilot)", "nl": "Vooruitblik: theses van Claude (pilot)"},
+    "intro": {"en": "Information only, no decisions. Each week Claude reads public news and the data above, builds theses with a cause-and-effect chain, and estimates the chance that the fund beats VWCE over the horizon; a second Claude round argues against each one. Active = the price confirms (trend up or close to it); rejected = the red team put the chance below {m}%, still scored. Every thesis is logged and scored at its horizon. Regime: {r}.",
+              "nl": "Alleen informatie, geen besluit. Claude leest elke week openbaar nieuws en de data hierboven, bouwt theses met een keten van oorzaak en gevolg, en schat de kans dat het fonds VWCE verslaat binnen de horizon; een tweede Claude-ronde zoekt de tegenargumenten. Actief = de koers bevestigt (trend op of er dichtbij); afgewezen = het rode team schat de kans onder {m}%, wordt toch gescoord. Elke these wordt vastgelegd en op de horizon gescoord. Regime: {r}."},
+    "thesis": {"en": "Thesis", "nl": "These"}, "chance": {"en": "Chance", "nl": "Kans"}, "horizon": {"en": "Horizon", "nl": "Horizon"},
+    "stage": {"en": "Stage", "nl": "Fase"}, "active": {"en": "Active", "nl": "Actief"}, "idea": {"en": "Idea", "nl": "Idee"},
+    "rejected": {"en": "Rejected", "nl": "Afgewezen"},
+    "since": {"en": "since {d}", "nl": "sinds {d}"},
+    "1m": {"en": "1 mo", "nl": "1 mnd"}, "3m": {"en": "3 mo", "nl": "3 mnd"}, "6m": {"en": "6 mo", "nl": "6 mnd"},
+    "none": {"en": "No open theses.", "nl": "Geen open theses."},
+    "no_ai": {"en": " No new theses this week: Claude was not available.", "nl": " Geen nieuwe theses deze week: Claude was niet beschikbaar."},
+    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (price returns). Scored so far: {n} theses, {h} correct{b}. Review after {w} weeks and at least {m} scored theses.",
+              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (koersrendement). Tot nu toe gescoord: {n} theses, {h} goed{b}. Evaluatie na {w} weken en minstens {m} gescoorde theses."},
+    "brier": {"en": ", Brier score {x} (always 50% = 0.25)", "nl": ", Brier-score {x} (altijd 50% = 0,25)"},
+}
+
+
+def tht(key: str, lang: str, **kw) -> str:
+    return TH_T[key][lang].format(**kw)
+
+
+def theses_html(f: dict, lang: str) -> str:
+    th = f.get("theses")
+    if not th or not th.get("available"):
+        return ""
+    intro = tht("intro", lang, r=th["regime"]["label_" + lang], m=th.get("min_probability_pct", 55))
+    if th.get("source") == "none":
+        intro += tht("no_ai", lang)
+    rows = []
+    for x in th["open"]:
+        cls, st = {"active": ("buy", tht("active", lang)), "idea": ("planned", tht("idea", lang))}.get(x["stage"], ("sell", tht("rejected", lang)))
+        rows.append(f'<tr><td>{e(x["title_" + lang])}<div class="sub">{e(x["id"])} · {tht("since", lang, d=long_date(x["created"], lang))}</div></td>'
+                    f'<td class="nw"><b>{e(x["fund"])}</b></td><td class="num">{x["probability_pct"]}%</td><td class="nw">{tht(x["horizon"], lang)}</td>'
+                    f'<td><span class="tag {cls}">{st}</span></td></tr>')
+    table = (f'<table class="scan"><thead><tr><th>{tht("thesis", lang)}</th><th>{t("fund", lang)}</th><th class="num">{tht("chance", lang)}</th>'
+             f'<th>{tht("horizon", lang)}</th><th>{tht("stage", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>'
+             if rows else f'<p class="note">{tht("none", lang)}</p>')
+    sc, sh = th["score"], th["shadow"]
+    b = tht("brier", lang, x=num(sc["brier"], lang, 3)) if sc["brier"] is not None else ""
+    score = tht("score", lang, d=long_date(sh["since"], lang), s=num(sh["shadow_pct"], lang, sign=True), r=num(sh["radar_pct"], lang, sign=True),
+                v=num(sh["vwce_pct"], lang, sign=True), n=sc["closed"], h=sc["hits"], b=b, w=sc["review_after_weeks"], m=sc["min_closed"])
+    return f'<h3>{tht("title", lang)}</h3><p class="note">{e(intro)}</p>{table}<p class="note">{e(score)}</p>'
 
 CSS = f"""
 @font-face {{ font-family: Inter; src: url('{(FONTS / "Inter-Regular.otf").as_uri()}'); font-weight: 400; }}

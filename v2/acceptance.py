@@ -43,6 +43,7 @@ def report_renders() -> None:
     from v2.facts import build
     d = json.loads((ROOT / "state" / "portfolio.json").read_text())["as_of"]
     facts = full_macro(build(d, with_macro=False))
+    full_theses(facts)  # an open thesis list at its fullest is the normal state once the pilot runs
     commentary = N.narrate(facts)  # fallback text without a key; raises if it fails the number check
     check(commentary["source"]["nl"] in ("fallback",) or commentary["source"]["nl"].startswith("ai:"), "commentary produced (NL)")
     over = [p for lang in ("nl", "en") for p in N.length_problems(commentary[lang])]
@@ -74,6 +75,7 @@ def worst_week(facts: dict, commentary: dict) -> tuple[dict, dict]:
                     "kind": "resize", "why": "resize", "detail": "resize"} for k in range(10)]
     f["deferred"] = [{"id": pos[k % len(pos)]["id"], "name": pos[k % len(pos)]["name"], "kind": "exit" if k % 2 else "entry"} for k in range(5)]
     busiest_radar(f)
+    full_theses(f)
     filler = ("De portefeuille daalde deze week licht terwijl de benchmark steeg, vooral door de zwakke satellieten in "
               "halfgeleiders en grondstoffen; de kern van aandelen en obligaties hield goed stand.").split()
     words = lambda n: " ".join((filler * 5)[:n])  # natural Dutch text at exactly the longest length narrate accepts
@@ -118,6 +120,32 @@ def busiest_radar(f: dict) -> None:
                          review_due=True, best=base[0]["id"], held=True, rank=12, trend="up", return_12m_pct=12.3, status="partly", funds=[base[0]["id"]], as_of="2026-01-01")
                     for _ in range(cfg["parameters"]["max_themes"])]
 
+def full_theses(f: dict) -> None:
+    """Thesis section at its fullest: max_open theses with titles at the longest length thesis.py accepts."""
+    from v2 import thesis as TH
+    p = TH.config()["parameters"]
+    long = " ".join(("Hogere defensie-uitgaven in Europa geven Europese defensiebedrijven jarenlang meer orders en betere marges".split() * 2)[: p["card_max_words"]])
+    f["theses"] = {"available": True, "source": "none", "problems": [], "regime": {"key": "growth_up_inflation_up", "label_en": "Reflation", "label_nl": "Reflatie"},
+                   "open": [{"id": f"T{k:03d}", "fund": "DFEN", "title_en": long, "title_nl": long, "probability_pct": 62, "horizon": "3m",
+                             "stage": "active" if k % 2 else "idea", "created": f["report_date"], "review": f["report_date"]} for k in range(p["max_open"])],
+                   "new_this_week": 2, "score": {"closed": 123, "hits": 67, "brier": 0.231, "evaluation_start": "2026-12-16", "review_after_weeks": 26, "min_closed": 30},
+                   "shadow": {"since": "2026-12-16", "shadow_pct": -12.34, "radar_pct": 12.34, "vwce_pct": -12.34, "n_active": 5}}
+
+
+def thesis_rules() -> None:
+    """Prevents: an ungrounded thesis (unknown source, fund outside the universe, no causal chain) reaching the report or the log."""
+    from v2 import thesis as TH
+    cfg = TH.config()
+    ev = cfg.get("evaluation") or {}
+    check(all(ev.get(k) for k in ("start", "review_after_weeks", "min_closed", "success_if")), "thesis pilot has its evaluation fixed in advance (thesis.yml)")
+    good = {"title": "Hogere defensie-uitgaven helpen Europese defensiebedrijven", "fund": "DFEN", "horizon": "3m", "probability": 0.6, "trigger": "NATO budgets",
+            "evidence": ["N01", "D02"], "chain": [{"step": "a", "mechanism": "b"}, {"step": "c", "mechanism": "d"}], "priced_in": "partly", "falsified_if": ["x"], "counter": "y"}
+    ids, funds = {"N01", "D02"}, {"DFEN"}
+    bad = [dict(good, evidence=["N99"]), dict(good, fund="SPY"), dict(good, chain=good["chain"][:1]), dict(good, probability=0.99), dict(good, title="Stijgt 20% in 3 maanden")]
+    check(not TH.validate(good, ids, funds, cfg) and all(TH.validate(b, ids, funds, cfg) for b in bad),
+          "thesis check accepts a grounded card and rejects unknown sources, funds outside the universe, a missing chain, overconfidence and numbers in titles")
+
+
 def rules_hold() -> None:
     """Prevents: a rule change that silently breaks the agreed limits."""
     from v2 import simulate as sim
@@ -155,7 +183,7 @@ def size_budget() -> None:
 
 
 def main() -> None:
-    for step in (themes_fit, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (themes_fit, thesis_rules, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check
