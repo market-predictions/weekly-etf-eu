@@ -1,11 +1,16 @@
 # Kansenradar 2.0 — forward-looking theses by Claude (PILOT, information only).
 # Code: v2/thesis.py. Nothing here ever changes a decision of the rules in policy.yml.
 #
-# Pre-registered on 2026-12-14, before any live result (owner chose "pilot in ETF EU" on 2026-12-14).
-# A change to a number below after the start is a new pilot: log it with date and reason in OUTCOME.md.
+# Pilot 3, pre-registered on 2026-12-14 before any live result. Owner adopted the independent review of 2026-12-14
+# ("We nemen alle aanbevelingen over"): blind weekly score of all funds, no anchors in the prompts, red team repeated
+# to measure spread, the record shrunk and blended afterwards, rejected split from "no room", no model fallback,
+# broader news with a source-support check. A change to a number below after the start is a new pilot:
+# log it with date and reason in OUTCOME.md.
+pilot: 3
 parameters:
   model: opus                # Claude via the owner's subscription (CLAUDE_CODE_OAUTH_TOKEN); no API key
-  fallback_model: sonnet     # used when the first model is not available on the subscription
+  fallback_model: null       # no fallback: a week without the model is skipped, never mixed with another model
+  review_runs: 3             # the red team runs this often, independently; median = its probability, spread is recorded
   proposal_runs: 3           # independent runs, each through its own lens (below); agreement is recorded, not required
   min_agreement: 1           # was 2: three runs with different lenses rarely name the same fund; the red team filters instead
   lenses:
@@ -13,15 +18,33 @@ parameters:
     - {en: "geopolitics, energy, commodities, trade and supply chains", nl: "geopolitiek, energie, grondstoffen, handel en toeleveringsketens"}
     - {en: "technology, industry and long structural trends (AI, electrification, demographics, defence)", nl: "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)"}
   exclude_held: true         # new theses only on funds the portfolio does not hold: that is where new information is
-  base_rate_from: 2023-11-13 # outside view: how often the fund beat VWCE over the same horizon since this date
-  min_probability: 0.52      # after the red-team review (owner 2026-12-14, before the start)
+  base_rate_from: 2023-11-13 # "recent record": how often the fund beat VWCE over the same horizon since this date
+  record_shrink_k: 10        # the record is shrunk to 0.5: weight = n_eff / (n_eff + k), n_eff = years of data / horizon
+  blend_record: 0.5          # final = (1 - w) x Claude + w x shrunk record; Claude = mean(analyst, red-team median)
+  min_probability: 0.52      # final probability needed for a thesis (owner 2026-12-14, before the start)
+  max_spread_vs_edge: 1.0    # a thesis passes only if the red team's spread (sd) is at most its edge (Claude - 0.5)
   max_open: 5                # open theses (idea + active)
   max_new_per_week: 2
   horizons_weeks: {1m: 4, 3m: 13, 6m: 26}
   confirm_within_pct: 2.0    # "active" = trend up, or price at most 2% below its 200-day average
   card_max_words: 18         # title of a thesis in the report (page budget)
-  max_news_items: 60
+  max_news_items: 80
+  max_news_per_feed: 5       # equal room per feed, taken in turn, so no single topic dominates
   max_news_age_days: 10
+
+# Blind score (recommendation 1): every week Claude gives every fund (portfolio universe and radar group) a chance to beat
+# VWCE over `horizon_weeks`, WITHOUT fund prices, ranks, trends or the record: only the news and macro data. Measured
+# against what momentum and the record already predict, so only Claude's own contribution counts.
+blind:
+  runs: 3                    # same prompt, independent runs: median = the score, spread is recorded
+  horizon_weeks: 4           # primary; also measured at 13 weeks (secondary, exploratory)
+  secondary_weeks: 13
+
+# Second, independent model (recommendation 7). OFF: owner chose 2026-12-14 to start without it. Runs the blind score
+# through the Codex CLI on the owner's ChatGPT plan when enabled and a login is present; never a paid API key.
+second_voice:
+  enabled: false
+  cli: codex
 
 # What a probability means (the thing that is scored): the chance that the fund's total return (dividends
 # included, v2/state/prices_tr.csv; owner 2026-12-14) beats VWCE's over the thesis horizon, measured from the Wednesday close on which the thesis was made.
@@ -37,9 +60,12 @@ decision_rule:
 
 evaluation:
   start: 2026-12-16
-  review_after_weeks: 26
+  review_after_weeks: 26     # process check only: calibration, spread between runs, coverage, rule-following
+  verdict_after_weeks: 52    # first verdict on added value; 26 weeks cannot show alpha (too few independent outcomes)
   min_closed: 30
-  success_if: "shadow portfolio ahead of the momentum radar since the start AND mean Brier score below 0.25 (always 50%) AND below the naive trend forecast (55% if the fund's trend is up, else 45%)"
+  primary: "blind score: weekly cross-section regression of each fund's 4-week excess total return over VWCE on Claude's blind score, momentum (12-month return) and the record (all standardised); the mean Claude coefficient over the weeks, with a Newey-West t-statistic (lag 3)"
+  success_if: "at the verdict: Claude coefficient > 0 with t >= 2 (blind score adds information beyond momentum and the record) AND theses' final Brier score below both the shrunk record alone and the naive trend forecast"
+  also_measured: "Brier of analyst, red team, record, final and naive separately; mean excess return per thesis; shadow portfolio vs momentum radar and VWCE; rank correlation (IC) of blind score, momentum and record"
   then: "owner decides whether theses may steer 1-2 of the 5 satellite slots; otherwise they stay information only"
 
 # Regime map: deterministic starting point for Claude, not the verdict. Growth = world-equity trend and
@@ -64,15 +90,26 @@ regimes:
     tags: [euro_government, euro_ig_credit, healthcare, biotech, min_vol, quality, global_listed_property, water]
 
 # Public news, fetched by code and numbered (N01, N02, ...). Claude may only cite these numbers and the
-# data numbers (D..); a thesis without a valid citation is rejected.
+# data numbers (D..); a thesis without a valid citation is rejected. Broad, neutral topics first (recommendation 6),
+# so the input is not steered towards the owner's own themes; feeds with a summary give Claude more than a headline.
 feeds:
   - {name: ECB press, url: "https://www.ecb.europa.eu/rss/press.html"}
   - {name: Federal Reserve monetary policy, url: "https://www.federalreserve.gov/feeds/press_monetary.xml"}
+  - {name: BBC business, url: "https://feeds.bbci.co.uk/news/business/rss.xml"}
+  - {name: CNBC economy, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"}
+  - {name: News - world economy, query: "global economy outlook"}
   - {name: News - central banks, query: "central bank interest rate decision"}
-  - {name: News - inflation, query: "euro zone inflation economy"}
-  - {name: News - geopolitics and oil, query: "geopolitics oil prices"}
-  - {name: News - defence, query: "defence spending Europe NATO"}
-  - {name: News - AI and power, query: "AI data centers chips power demand"}
-  - {name: News - trade, query: "tariffs trade China exports"}
-  - {name: News - markets, query: "stock market outlook sectors"}
-  - {name: News - commodities, query: "copper gold uranium prices"}
+  - {name: News - euro area, query: "euro zone economy inflation"}
+  - {name: News - United States, query: "US economy jobs consumer spending"}
+  - {name: News - China and Asia, query: "China Japan economy"}
+  - {name: News - emerging markets, query: "emerging markets stocks currencies"}
+  - {name: News - company earnings, query: "earnings results guidance"}
+  - {name: News - bond markets, query: "bond yields credit spreads"}
+  - {name: News - energy and commodities, query: "oil gas metals prices"}
+  - {name: News - geopolitics, query: "geopolitics sanctions conflict markets"}
+  - {name: News - trade, query: "tariffs trade exports"}
+  - {name: News - sectors, query: "stock market sectors rotation"}
+  - {name: News - healthcare and consumer, query: "healthcare pharma consumer stocks"}
+  - {name: News - technology, query: "technology stocks AI chips"}
+  - {name: News - defence, query: "defence spending Europe"}
+  - {name: News - property, query: "real estate property market"}

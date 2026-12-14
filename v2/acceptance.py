@@ -129,7 +129,12 @@ def full_theses(f: dict) -> None:
                    "open": [{"id": f"T{k:03d}", "fund": "DFEN", "title_en": long, "title_nl": long, "probability_pct": 62, "horizon": "3m",
                              "stage": "active" if k % 2 else "idea", "created": f["report_date"], "review": f["report_date"]} for k in range(p["max_open"])],
                    "new_this_week": 2, "score": {"closed": 123, "hits": 67, "brier": 0.231, "evaluation_start": "2026-12-16", "review_after_weeks": 26, "min_closed": 30},
-                   "shadow": {"since": "2026-12-16", "shadow_pct": -12.34, "radar_pct": 12.34, "vwce_pct": -12.34, "n_active": 5}}
+                   "shadow": {"since": "2026-12-16", "shadow_pct": -12.34, "radar_pct": 12.34, "vwce_pct": -12.34, "n_active": 5},
+                   "brier_parts": {"brier_analyst": 0.251, "brier_redteam": 0.249, "brier_record": 0.248, "brier": 0.247, "brier_naive": 0.2475}, "mean_excess_pts": -1.23,
+                   "blind": {"weeks_logged": 52, "mean_spread": 0.04, "this_week": [{"fund": f"F{k:02d}", "probability": 0.62 - k * 0.003, "spread": 0.05} for k in range(64)],
+                             "horizons": {h: {"weeks": w, "closed_weeks": 48, "claude_coef_pts": -0.123, "claude_t": -12.3, "ic": {"claude": -0.12, "momentum": 0.08, "record": -0.01}}
+                                          for h, w in (("primary", 4), ("secondary", 13))}}}
+    f["theses"]["open"][-1]["stage"] = "no_room"
 
 
 def thesis_rules() -> None:
@@ -149,6 +154,111 @@ def thesis_rules() -> None:
           "thesis check accepts a grounded card and rejects unknown sources, funds outside the universe, held funds, a missing chain, overconfidence, numbers in titles and numbers not in the inputs")
 
 
+def thesis_pilot3() -> None:
+    """Prevents: the review's findings coming back (anchored prompts, a red team that sees the analyst's number, a blind
+    score that sees prices, a model fallback, no-room mixed with rejected) and an evaluation that cannot find a real signal."""
+    import random
+    from v2 import thesis as TH
+    from v2.engine import Prices, scan
+    from v2.facts import build
+    cfg = TH.config()
+    check("0.55-0.65" not in TH.PROPOSE and "expected range" in TH.PROPOSE and "not shown the analyst's probability" in TH.REVIEW,
+          "no anchors in the prompts: no expected probability range, the red team is told it does not see the analyst's number")
+    check(cfg["parameters"].get("fallback_model") in (None, "") and cfg.get("pilot") == 3 and (cfg.get("second_voice") or {}).get("enabled") is False,
+          "pilot 3: no model fallback; second model present but off (owner 2026-12-14)")
+    rec = TH.combine_reviews([{"verdict": "keep", "probability": 0.6, "support": {"N01": "yes"}}, {"verdict": "drop", "probability": 0.5, "support": {"N01": "no"}},
+                              {"verdict": "keep", "probability": 0.56, "support": {"N01": "no"}}], {"N01"})
+    tie = TH.combine_reviews([{"verdict": "keep", "probability": 0.6}, {"verdict": "drop", "probability": 0.5}], set())
+    check(rec["probability"] == 0.56 and rec["verdict"] == "keep" and rec["unsupported"] and rec["spread"] > 0.04 and tie["verdict"] == "drop",
+          "red-team runs combine to the median, a majority verdict (tie = drop), a spread, and a majority source check")
+
+    # A full weekly step offline, with Claude replaced by a stub that records what it was shown.
+    rows = list(csv.DictReader((ROOT / "state" / "prices.csv").open()))
+    prices = Prices(rows)
+    uni_all = yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"]
+    uni = [i for i in uni_all if i.get("status") == "verified"]
+    pol = yaml.safe_load((ROOT / "policy.yml").read_text())
+    d = json.loads((ROOT / "state" / "portfolio.json").read_text())["as_of"]
+    sc = scan(prices, uni, pol, d)
+    facts = build(d, with_macro=False)
+    pool = [r["id"] for r in sc["ranked"] + TH.radar_pool(sc) if r["id"] not in {x["id"] for x in facts["positions"]}]
+    seen: dict[str, list] = {"blind": [], "review": [], "propose": 0}
+
+    def stub(system, payload, c):
+        if system.startswith("You score funds"):
+            seen["blind"].append(payload)
+            return {"scores": [{"fund": f["fund"], "probability": 0.5 + 0.01 * (k % 7)} for k, f in enumerate(payload["funds"])]}, "stub"
+        if system.startswith("You are the red team"):
+            seen["review"].append(payload["review"])
+            return {"reviews": [{"key": x["key"], "verdict": "keep", "probability": 0.62, "counter": "c", "evidence": ["D01"], "support": {},
+                                 "title_en": "European defence orders keep rising", "title_nl": "Europese defensieorders blijven stijgen"} for x in payload["review"]]}, "stub"
+        seen["propose"] += 1
+        base = {"horizon": "3m", "probability": 0.6, "trigger": "t", "evidence": ["D01"], "chain": [{"step": "a", "mechanism": "b"}, {"step": "c", "mechanism": "d"}],
+                "priced_in": "partly", "falsified_if": ["x"], "counter": "y", "title": "Orders keep rising"}
+        return {"theses": [dict(base, fund=pool[(seen["propose"] - 1) * 2 + j]) for j in range(2)]}, "stub"
+
+    old = (TH.call_claude, TH.fetch_news)
+    TH.call_claude, TH.fetch_news = stub, (lambda cfg, d: [])
+    try:
+        with tempfile.TemporaryDirectory() as tmp:
+            sec = TH.run(d, facts, prices, sc, {i["id"]: i for i in uni_all}, Path(tmp), use_claude=True)
+            blind_rows = list(csv.DictReader((Path(tmp) / "blind_scores.csv").open()))
+            th = json.loads((Path(tmp) / "theses.json").read_text())["theses"]
+    finally:
+        TH.call_claude, TH.fetch_news = old
+    bp = seen["blind"][0] if seen["blind"] else {}
+    leak = {k for f in bp.get("funds", []) for k in f} - {"fund", "name", "tag"}
+    check(len(seen["blind"]) == cfg["blind"]["runs"] and not leak and not any("return_3m_pct" in x for x in bp.get("macro", []))
+          and len(blind_rows) >= len(bp.get("funds", [])) > 30,
+          f"blind score: {cfg['blind']['runs']} runs, every fund scored, no prices, returns, ranks or trends in its input ({len(blind_rows)} funds)")
+    rv = [x for run in seen["review"] for x in run]
+    check(len(seen["review"]) == cfg["parameters"]["review_runs"] and rv and not any(k in x for x in rv for k in ("probability", "mean_probability", "record", "base_rate")),
+          f"red team runs {cfg['parameters']['review_runs']} times and never sees the analyst's probability or the record")
+    st = {t["status"] for t in th}
+    ok_parts = all(t.get("probability_redteam") == 0.62 and t.get("record_shrunk") is not None and t.get("redteam_runs") for t in th)
+    blend = all(abs(t["probability"] - round(0.5 * ((t["probability_proposed"] + 0.62) / 2) + 0.5 * t["record_shrunk"], 3)) < 0.002 for t in th)
+    check({"idea", "no_room"} <= st | {"idea"} and "no_room" in st and ok_parts and blend and sec.get("blind", {}).get("weeks_logged") == 1,
+          f"passed theses beyond the weekly room are 'no room', not 'rejected'; final chance = fixed blend of analyst, red team and shrunk record ({sorted(st)})")
+    r = TH.record(prices, "DFEN", 26, d, cfg)
+    check(r["raw"] is None or abs(r["shrunk"] - 0.5) < abs(r["raw"] - 0.5), f"recent record is shrunk to 50% by its effective sample (DFEN 6m: {r})")
+
+    # The evaluation finds a planted signal and does not invent one.
+    class P:
+        def __init__(self, px):
+            self.px = px
+        def close(self, i, day, max_stale_days=5):
+            return self.px.get((i, day))
+    def world(signal: float, seed: int):
+        rnd, px, out = random.Random(seed), {}, []
+        start = date(2026, 1, 7)
+        funds = [f"F{k:02d}" for k in range(40)]
+        days = [(start + timedelta(weeks=w)).isoformat() for w in range(34)]
+        level = {f: 100.0 for f in funds + ["VWCE"]}
+        score = {}
+        for w, day in enumerate(days):
+            for f in funds + ["VWCE"]:
+                px[(f, day)] = level[f]
+            if w < 30:
+                for f in funds:
+                    score[(f, day)] = rnd.random()
+                    out.append({"date": day, "fund": f, "model": "x", "probability": round(0.4 + 0.2 * score[(f, day)], 3), "spread": 0.01, "runs": "", "second": "",
+                                "return_12m_pct": round(rnd.gauss(0, 10), 1), "trend_up": 1, "record_raw": "", "record_shrunk": ""})
+            for f in funds:  # next week's return: a little of the scores of the last 4 weeks plus noise
+                drift = sum(score.get((f, days[w - j]), 0.5) - 0.5 for j in range(4) if w - j >= 0) / 4
+                level[f] *= 1 + signal * drift / 4 + rnd.gauss(0, 0.02)
+            level["VWCE"] *= 1 + rnd.gauss(0, 0.01)
+        return P(px), out, days[-1]
+    res = {}
+    for name, sig in (("signal", 0.4), ("null", 0.0)):
+        px, out, last = world(sig, 7)
+        with tempfile.TemporaryDirectory() as tmp:
+            TH._append(Path(tmp) / "blind_scores.csv", TH.BLIND_FIELDS, out)
+            res[name] = TH.evaluate_blind(Path(tmp), px, cfg, last)["horizons"]["primary"]
+    s, n = res["signal"], res["null"]
+    check(s["closed_weeks"] >= 25 and s["claude_coef_pts"] > 0 and (s["claude_t"] or 0) >= 2 and abs(n["claude_t"] or 0) < 2,
+          f"blind evaluation finds a planted signal (t {s['claude_t']}) and none in pure noise (t {n['claude_t']})")
+
+
 def thesis_cards_render() -> None:
     """Prevents: a weekly run whose reasoning attachment fails to build (it is mailed with the report)."""
     from v2 import render as R
@@ -160,7 +270,9 @@ def thesis_cards_render() -> None:
             "lens": "geopolitics", "title_en": "Defence", "title_nl": "Defensie", "trigger": "N01 & <b>", "chain": [{"step": "a", "mechanism": "b", "precedent": "2022"}] * 3,
             "priced_in": "partly", "falsified_if": ["x", "y"], "counter": "z",
             "sources": [{"nid": "N01", "title": "<script>x</script>", "source": "s", "date": d}], "created": d, "history": [[d, 0.6], [d, 0.58]]}
-    f["theses"]["cards"] = [card, dict(card, status="rejected")] * 3
+    card.update(probability_redteam=0.55, redteam_runs=[0.5, 0.55, 0.6], record_raw=0.72, record_shrunk=0.584, why_not="red team: drop",
+                support={"N01": "yes", "N02": "no"})
+    f["theses"]["cards"] = [card, dict(card, status="rejected"), dict(card, status="no_room", why_not="")] * 2
     with tempfile.TemporaryDirectory() as tmp:
         res = R.render_cards(f, Path(tmp))
         ok = set(res) == {"en"} and all(p.exists() and p.stat().st_size > 1000 for p in res.values())
@@ -227,7 +339,7 @@ def size_budget() -> None:
 
 
 def main() -> None:
-    for step in (themes_fit, thesis_rules, thesis_cards_render, radar_pool_apart, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (themes_fit, thesis_rules, thesis_pilot3, thesis_cards_render, radar_pool_apart, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check
