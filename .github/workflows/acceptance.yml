@@ -5,6 +5,8 @@ on:
   pull_request:
   push:
     branches: [main]
+  schedule:
+    - cron: "41 10 * * 4"   # weekly, after the weekly run: a stalled run shows up as stale state
   workflow_dispatch:
 
 permissions:
