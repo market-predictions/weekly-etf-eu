@@ -1,0 +1,4 @@
+date,event,id,fund,horizon,probability,detail
+2026-12-09,rejected,T001,IQQI,6m,0.53,"red team: IQQI is a broad listed-infrastructure fund: utilities, toll roads, airports and pipelines. It is not a pure AI grid play, so news about data-centre batteries and chips (N14, N36) transmits only weakly"
+2026-12-09,rejected,T002,IQQ0,1m,0.52,"red team: Both rate hikes are already expected (N04, N05), so the meetings may be a relief event rather than a shock. December seasonality and a post-meeting rally would leave low-beta equities behind. IQQ0 is "
+2026-12-09,rejected,T003,EUNK,1m,0.47,"red team: The trigger is one week of relative strength (D03 vs D01), which is noise over a one-month horizon. EUR/USD has fallen from 1.159 to 1.088 in three months (D12) and is near the 1.06 falsification leve"

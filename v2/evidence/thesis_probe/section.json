@@ -1,0 +1,32 @@
+{
+ "available": true,
+ "source": "ai:claude-opus",
+ "problems": [],
+ "regime": {
+  "key": "growth_up_inflation_up",
+  "label_en": "Reflation",
+  "label_nl": "Reflatie"
+ },
+ "open": [],
+ "new_this_week": 0,
+ "rejected_this_week": 3,
+ "rejected_scored": {
+  "closed": 0,
+  "hits": 0
+ },
+ "score": {
+  "closed": 0,
+  "hits": 0,
+  "brier": null,
+  "evaluation_start": "2026-12-16",
+  "review_after_weeks": 26,
+  "min_closed": 30
+ },
+ "shadow": {
+  "since": "2026-12-09",
+  "shadow_pct": 0.0,
+  "radar_pct": 0.0,
+  "vwce_pct": 0.0,
+  "n_active": 0
+ }
+}
