@@ -378,10 +378,11 @@ def radar_html(f: dict, lang: str) -> str:
 # ── Forward-looking theses (pilot, information only; v2/thesis.py) ───────────
 TH_T = {
     "title": {"en": "Outlook: Claude's theses (pilot)", "nl": "Vooruitblik: theses van Claude (pilot)"},
-    "intro": {"en": "Information only, no decisions. Each week Claude reads public news and the data above, builds theses with a cause-and-effect chain, and estimates the chance that the fund beats VWCE over the horizon; a second Claude round argues against each one. Active = the price confirms (trend up or close to it). Every thesis is logged and scored at its horizon. Regime: {r}.",
-              "nl": "Alleen informatie, geen besluit. Claude leest elke week openbaar nieuws en de data hierboven, bouwt theses met een keten van oorzaak en gevolg, en schat de kans dat het fonds VWCE verslaat binnen de horizon; een tweede Claude-ronde zoekt de tegenargumenten. Actief = de koers bevestigt (trend op of er dichtbij). Elke these wordt vastgelegd en op de horizon gescoord. Regime: {r}."},
+    "intro": {"en": "Information only, no decisions. Each week Claude reads public news and the data above, builds theses with a cause-and-effect chain, and estimates the chance that the fund beats VWCE over the horizon; a second Claude round argues against each one. Active = the price confirms (trend up or close to it); rejected = the red team put the chance below {m}%, still scored. Every thesis is logged and scored at its horizon. Regime: {r}.",
+              "nl": "Alleen informatie, geen besluit. Claude leest elke week openbaar nieuws en de data hierboven, bouwt theses met een keten van oorzaak en gevolg, en schat de kans dat het fonds VWCE verslaat binnen de horizon; een tweede Claude-ronde zoekt de tegenargumenten. Actief = de koers bevestigt (trend op of er dichtbij); afgewezen = het rode team schat de kans onder {m}%, wordt toch gescoord. Elke these wordt vastgelegd en op de horizon gescoord. Regime: {r}."},
     "thesis": {"en": "Thesis", "nl": "These"}, "chance": {"en": "Chance", "nl": "Kans"}, "horizon": {"en": "Horizon", "nl": "Horizon"},
     "stage": {"en": "Stage", "nl": "Fase"}, "active": {"en": "Active", "nl": "Actief"}, "idea": {"en": "Idea", "nl": "Idee"},
+    "rejected": {"en": "Rejected", "nl": "Afgewezen"},
     "since": {"en": "since {d}", "nl": "sinds {d}"},
     "1m": {"en": "1 mo", "nl": "1 mnd"}, "3m": {"en": "3 mo", "nl": "3 mnd"}, "6m": {"en": "6 mo", "nl": "6 mnd"},
     "none": {"en": "No open theses.", "nl": "Geen open theses."},
@@ -400,12 +401,12 @@ def theses_html(f: dict, lang: str) -> str:
     th = f.get("theses")
     if not th or not th.get("available"):
         return ""
-    intro = tht("intro", lang, r=th["regime"]["label_" + lang])
+    intro = tht("intro", lang, r=th["regime"]["label_" + lang], m=th.get("min_probability_pct", 55))
     if th.get("source") == "none":
         intro += tht("no_ai", lang)
     rows = []
     for x in th["open"]:
-        cls, st = ("buy", tht("active", lang)) if x["stage"] == "active" else ("planned", tht("idea", lang))
+        cls, st = {"active": ("buy", tht("active", lang)), "idea": ("planned", tht("idea", lang))}.get(x["stage"], ("sell", tht("rejected", lang)))
         rows.append(f'<tr><td>{e(x["title_" + lang])}<div class="sub">{e(x["id"])} · {tht("since", lang, d=long_date(x["created"], lang))}</div></td>'
                     f'<td class="nw"><b>{e(x["fund"])}</b></td><td class="num">{x["probability_pct"]}%</td><td class="nw">{tht(x["horizon"], lang)}</td>'
                     f'<td><span class="tag {cls}">{st}</span></td></tr>')

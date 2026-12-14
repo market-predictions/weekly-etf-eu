@@ -387,10 +387,13 @@ def section(d: str, st: dict, shadow: dict, source: str, problems: list[str], cf
     hz = cfg["parameters"]["horizons_weeks"]
     shown = [t for t in st["theses"] if t["status"] in ("active", "idea")]
     shown.sort(key=lambda t: (t["status"] != "active", -t["probability"]))
+    # Then this week's candidates the red team turned down, so the reader sees the reasoning and the discipline.
+    shown += sorted((t for t in st["theses"] if t["status"] == "rejected" and t["created"] == d), key=lambda t: -t["probability"])
+    shown = shown[: cfg["parameters"]["max_open"]]
     closed = [t for t in st["theses"] if t["status"] == "closed" and t.get("was") != "rejected"]
     rejected = [t for t in st["theses"] if t["status"] == "closed" and t.get("was") == "rejected"]
     return {
-        "available": True, "source": source, "problems": problems, "regime": {k: reg[k] for k in ("key", "label_en", "label_nl")},
+        "available": True, "source": source, "min_probability_pct": round(cfg["parameters"]["min_probability"] * 100), "problems": problems, "regime": {k: reg[k] for k in ("key", "label_en", "label_nl")},
         "open": [{"id": t["id"], "fund": t["fund"], "title_en": t["title_en"], "title_nl": t["title_nl"], "probability_pct": round(t["probability"] * 100),
                   "horizon": t["horizon"], "stage": t["status"], "created": t["created"],
                   "review": (date.fromisoformat(t["created"]) + timedelta(weeks=hz[t["horizon"]])).isoformat()} for t in shown],
