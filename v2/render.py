@@ -390,8 +390,8 @@ TH_T = {
     "1m": {"en": "1 mo", "nl": "1 mnd"}, "3m": {"en": "3 mo", "nl": "3 mnd"}, "6m": {"en": "6 mo", "nl": "6 mnd"},
     "none": {"en": "No open theses.", "nl": "Geen open theses."},
     "no_ai": {"en": " No new theses this week: Claude was not available.", "nl": " Geen nieuwe theses deze week: Claude was niet beschikbaar."},
-    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (price returns). Scored so far: {n} theses, {h} correct{b}. Review after {w} weeks and at least {m} scored theses.",
-              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (koersrendement). Tot nu toe gescoord: {n} theses, {h} goed{b}. Evaluatie na {w} weken en minstens {m} gescoorde theses."},
+    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (total returns, dividends included). Scored so far: {n} theses, {h} correct{b}. Review after {w} weeks and at least {m} scored theses.",
+              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (totaalrendement, inclusief dividend). Tot nu toe gescoord: {n} theses, {h} goed{b}. Evaluatie na {w} weken en minstens {m} gescoorde theses."},
     "brier": {"en": ", Brier score {x} (always 50% = 0.25)", "nl": ", Brier-score {x} (altijd 50% = 0,25)"},
 }
 

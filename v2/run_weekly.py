@@ -132,6 +132,8 @@ def main() -> None:
     market.main()
     if rehearsal:  # market.main writes to the real state dir; copy fresh prices into scratch
         (STATE / "prices.csv").write_text((ROOT / "state" / "prices.csv").read_text())
+        if (ROOT / "state" / "prices_tr.csv").exists():
+            (STATE / "prices_tr.csv").write_text((ROOT / "state" / "prices_tr.csv").read_text())
     prices = Prices(read_csv("prices.csv"))
     uni_all = yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"]
     uni_by = {i["id"]: i for i in uni_all}
@@ -195,7 +197,9 @@ def main() -> None:
     append_csv("radar_log.csv", [dict(x, date=d) for x in facts["radar"]["log"]])  # radar candidates per week, for the 13-week forward check
     try:  # forward-looking theses (pilot, information only): a failure here never blocks the report
         from v2 import thesis as TH
-        facts["theses"] = TH.run(d, facts, prices, sc, uni_by, STATE, out_dir=out)
+        # theses are scored on total return (dividends included); falls back to prices.csv before the first fetch
+        tr = Prices(read_csv("prices_tr.csv")) if (STATE / "prices_tr.csv").exists() else prices
+        facts["theses"] = TH.run(d, facts, tr, sc, uni_by, STATE, out_dir=out)
     except Exception as exc:
         facts["theses"] = {"available": False, "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
     print("THESES " + json.dumps({k: facts["theses"].get(k) for k in ("source", "new_this_week", "problems", "error")}, ensure_ascii=False))

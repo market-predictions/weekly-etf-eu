@@ -111,13 +111,20 @@ def data_points(facts: dict, sc: dict, uni_by: dict) -> tuple[list[dict], list[d
     for k, x in enumerate(pts, 1):
         x["did"] = f"D{k:02d}"
     funds = []
-    for r in sc["ranked"]:
+    for r in sc["ranked"] + radar_pool(sc):
         tag = ", ".join(t.split(":", 1)[1] for t in r["tags"])
         dist = round((r["close"] / r["sma200"] - 1) * 100, 1) if r.get("sma200") else None
-        funds.append({"fund": r["id"], "name": uni_by[r["id"]]["name"], "tag": tag, "rank": r["rank"], "score": round(r["score"]),
+        funds.append({"fund": r["id"], "name": uni_by[r["id"]]["name"], "tag": tag, "rank": r.get("rank"), "score": round(r["score"]) if r.get("score") is not None else None,
+                      "pool": "portfolio_universe" if r.get("rank") else "radar_only",
                       "return_3m_pct": round(r["r63"] * 100, 1), "return_12m_pct": round(r["r252"] * 100, 1),
                       "trend": "up" if r["trend_up"] else "down", "vs_200d_avg_pct": dist})
     return pts, funds
+
+
+def radar_pool(sc: dict) -> list[dict]:
+    """Radar-only funds (universe sleeve "radar": sectors and regions, owner 2026-12-14): Claude may use them for
+    theses and the shadow portfolio; the momentum rules never rank or buy them. Needs 12 months of prices."""
+    return [r for r in sc["rows"] if r["sleeve"] == "radar" and r.get("r252") is not None and r.get("r63") is not None and r.get("sma200")]
 
 
 # ── 2-3. Claude ──────────────────────────────────────────────────────────────
@@ -133,8 +140,11 @@ Hard rules:
 1. Ground every claim in the inputs. Cite news items by their "nid" (N01...) and data by "did" (D01...). Your own
    background knowledge may explain mechanisms and precedents, but the trigger must be a cited input.
 2. Express each thesis with ONE fund from "funds" that is NOT in "held_by_portfolio" (long only). Do not choose a fund only because it is already strong:
-   say in "priced_in" how much of the thesis its rank, score and returns already reflect.
-3. "probability" = your calibrated chance (0.05-0.95) that this fund's price return beats VWCE over the horizon.
+   say in "priced_in" how much of the thesis its rank, score and returns already reflect. Funds with "pool":
+   "radar_only" (sectors, regions) are outside the momentum ranking (rank and score null) and just as valid; often
+   the most precise way to express a thesis.
+3. "probability" = your calibrated chance (0.05-0.95) that this fund's total return (dividends included) beats VWCE
+   over the horizon.
    Be honest: 0.5 means no edge. Most real edges are 0.55-0.65.
 4. Consider the owner's themes ("themes") and the regime map as starting points, not conclusions.
 5. At most 4 theses. Fewer is fine; none is fine when nothing is convincing.
@@ -151,7 +161,7 @@ Scenario probabilities add up to 1."""
 
 REVIEW = """You are the red team of the forward-looking analyst of a European UCITS ETF model portfolio.
 For every thesis in "review" (new candidates and open theses), argue the strongest case AGAINST it using the same inputs,
-then set your final calibrated probability (0.05-0.95) that the fund's price return beats VWCE over its horizon.
+then set your final calibrated probability (0.05-0.95) that the fund's total return (dividends included) beats VWCE over its horizon.
 Start from the outside view: "base_rate" is how often this fund beat VWCE over the same horizon since late 2023
 (null when unknown). Move away from it only as far as the evidence justifies.
 For open theses, say "refuted" only when one of its "falsified_if" conditions is now visible in the inputs (cite it).
@@ -284,7 +294,7 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
     st = _load(state)
     log: list[dict] = []
     rows = {r["id"]: r for r in sc["rows"]}
-    satellites = {r["id"] for r in sc["ranked"]}
+    satellites = {r["id"] for r in sc["ranked"]} | {r["id"] for r in radar_pool(sc)}  # funds a thesis may use
     hz = p["horizons_weeks"]
     use_claude = bool(os.environ.get("CLAUDE_CODE_OAUTH_TOKEN")) if use_claude is None else use_claude
 
