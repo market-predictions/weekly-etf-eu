@@ -242,7 +242,8 @@ def thesis_pilot3() -> None:
                 for f in funds:
                     score[(f, day)] = rnd.random()
                     out.append({"date": day, "fund": f, "model": "x", "probability": round(0.4 + 0.2 * score[(f, day)], 3), "spread": 0.01, "runs": "", "second": "",
-                                "return_12m_pct": round(rnd.gauss(0, 10), 1), "trend_up": 1, "record_raw": "", "record_shrunk": ""})
+                                "return_12m_pct": round(rnd.gauss(0, 10), 1), "trend_up": 1, "record_raw": "", "record_shrunk": "",
+                                "beta": round(rnd.uniform(0.2, 1.4), 2)})
             for f in funds:  # next week's return: a little of the scores of the last 4 weeks plus noise
                 drift = sum(score.get((f, days[w - j]), 0.5) - 0.5 for j in range(4) if w - j >= 0) / 4
                 level[f] *= 1 + signal * drift / 4 + rnd.gauss(0, 0.02)

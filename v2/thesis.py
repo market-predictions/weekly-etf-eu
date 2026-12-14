@@ -353,7 +353,25 @@ def combine_reviews(rs: list[dict], ids: set[str]) -> dict:
 
 
 # ── Blind score (recommendation 1) ───────────────────────────────────────────
-BLIND_FIELDS = ["date", "fund", "model", "probability", "spread", "runs", "second", "return_12m_pct", "trend_up", "record_raw", "record_shrunk"]
+BLIND_FIELDS = ["date", "fund", "model", "probability", "spread", "runs", "second", "return_12m_pct", "trend_up", "record_raw", "record_shrunk", "beta"]
+
+
+def beta(prices, fund: str, d: str, weeks: int = 52) -> float | None:
+    """Weekly beta to VWCE over the past year. A control in the evaluation: bond and defensive funds beat VWCE when
+    equities fall, so without it a market call would pass for a view on the fund."""
+    xs, ys = [], []
+    end = date.fromisoformat(d)
+    for k in range(weeks, 0, -1):
+        a, b = (end - timedelta(weeks=k)).isoformat(), (end - timedelta(weeks=k - 1)).isoformat()
+        rf, rb = _ret(prices, fund, a, b), _ret(prices, "VWCE", a, b)
+        if rf is not None and rb is not None:
+            xs.append(rb)
+            ys.append(rf)
+    if len(xs) < 26:
+        return None
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    vx = sum((x - mx) ** 2 for x in xs)
+    return round(sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / vx, 3) if vx else None
 
 
 def blind_score(d: str, news: list[dict], pts: list[dict], funds: list[dict], sc: dict, prices, cfg: dict, state: Path, out_dir: Path | None) -> dict:
@@ -396,7 +414,7 @@ def blind_score(d: str, news: list[dict], pts: list[dict], funds: list[dict], sc
         out.append({"date": d, "fund": f["fund"], "model": model, "probability": round(_median(ps), 3), "spread": round(_sd(ps), 3),
                     "runs": " ".join(f"{x:.2f}" for x in ps), "second": second.get(f["fund"], ""), "return_12m_pct": f["return_12m_pct"],
                     "trend_up": int(bool(row.get("trend_up"))), "record_raw": rec["raw"] if rec["raw"] is not None else "",
-                    "record_shrunk": rec["shrunk"] if rec["shrunk"] is not None else ""})
+                    "record_shrunk": rec["shrunk"] if rec["shrunk"] is not None else "", "beta": "" if (bt := beta(prices, f["fund"], d)) is None else bt})
     if len(out) < max(10, len(pool) // 2):
         raise ValueError(f"blind score covered only {len(out)} of {len(pool)} funds")
     _append(path, BLIND_FIELDS, out)
@@ -466,7 +484,7 @@ def _nw_t(xs: list[float], lag: int) -> float | None:
 
 def evaluate_blind(state: Path, prices, cfg: dict, d: str) -> dict:
     """The pre-registered measure: per closed week, the cross-section of 4-week excess total returns regressed on
-    Claude's blind score, momentum and the record (standardised); mean Claude coefficient with a Newey-West t.
+    Claude's blind score, momentum, the record and beta to VWCE (standardised); mean Claude coefficient with a Newey-West t.
     Also the rank correlations (IC) of each, and the same at the secondary horizon."""
     bc = cfg.get("blind") or {}
     path = state / "blind_scores.csv"
@@ -488,16 +506,17 @@ def evaluate_blind(state: Path, prices, cfg: dict, d: str) -> dict:
                 if rf is None or rb is None:
                     continue
                 rec = float(r["record_shrunk"]) if r["record_shrunk"] not in ("", None) else 0.5
-                xs.append((rf - rb, float(r["probability"]), float(r["return_12m_pct"]), rec))
+                bt = float(r["beta"]) if r.get("beta") not in ("", None) else 1.0
+                xs.append((rf - rb, float(r["probability"]), float(r["return_12m_pct"]), rec, bt))
             if len(xs) < 10:
                 continue
-            y, cl, mo, rc = (list(c) for c in zip(*xs))
+            y, cl, mo, rc, bt = (list(c) for c in zip(*xs))
             ry = _ranks(y)
             for name, col in (("claude", cl), ("momentum", mo), ("record", rc)):
                 ic = _corr(_ranks(col), ry)
                 if ic is not None:
                     ics[name].append(ic)
-            controls = [_z(c) for c in (mo, rc) if _sd(c) > 0]  # a control without variation (e.g. no record yet) is left out
+            controls = [_z(c) for c in (mo, rc, bt) if _sd(c) > 0]  # a control without variation (e.g. no record yet) is left out
             b = _ols([v * 100 for v in y], [_z(cl)] + controls) if _sd(cl) > 0 else None
             if b:
                 coefs.append(b[0])

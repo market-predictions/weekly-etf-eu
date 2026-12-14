@@ -63,8 +63,8 @@ evaluation:
   review_after_weeks: 26     # process check only: calibration, spread between runs, coverage, rule-following
   verdict_after_weeks: 52    # first verdict on added value; 26 weeks cannot show alpha (too few independent outcomes)
   min_closed: 30
-  primary: "blind score: weekly cross-section regression of each fund's 4-week excess total return over VWCE on Claude's blind score, momentum (12-month return) and the record (all standardised); the mean Claude coefficient over the weeks, with a Newey-West t-statistic (lag 3)"
-  success_if: "at the verdict: Claude coefficient > 0 with t >= 2 (blind score adds information beyond momentum and the record) AND theses' final Brier score below both the shrunk record alone and the naive trend forecast"
+  primary: "blind score: weekly cross-section regression of each fund's 4-week excess total return over VWCE on Claude's blind score, momentum (12-month return), the record and beta to VWCE (all standardised; beta added 2026-12-14 after the first probe, before the start, because bond funds scored low on a market view); the mean Claude coefficient over the weeks, with a Newey-West t-statistic (lag 3)"
+  success_if: "at the verdict: Claude coefficient > 0 with t >= 2 (blind score adds information beyond momentum, the record and beta) AND theses' final Brier score below both the shrunk record alone and the naive trend forecast"
   also_measured: "Brier of analyst, red team, record, final and naive separately; mean excess return per thesis; shadow portfolio vs momentum radar and VWCE; rank correlation (IC) of blind score, momentum and record"
   then: "owner decides whether theses may steer 1-2 of the 5 satellite slots; otherwise they stay information only"
 
