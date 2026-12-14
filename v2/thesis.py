@@ -65,7 +65,7 @@ def fetch_news(cfg: dict, d: str) -> list[dict]:
                 when = parsedate_to_datetime(it.findtext("pubDate") or "").date()
             except Exception:
                 continue
-            if not title or when < oldest or when > date.fromisoformat(d) + timedelta(days=1):
+            if not title or when < oldest or when > date.fromisoformat(d):  # nothing from after the report date
                 continue
             key = re.sub(r"\W+", " ", title.lower())[:80]
             if key in seen:
@@ -254,7 +254,7 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
             if rf is None or rb is None:
                 continue
             hit = 1 if rf > rb else 0
-            t.update(status="closed", closed=d, outcome_pts=round((rf - rb) * 100, 2), hit=hit, brier=round((t["probability"] - hit) ** 2, 4))
+            t.update(was=t.get("was", t["status"]), status="closed", closed=d, outcome_pts=round((rf - rb) * 100, 2), hit=hit, brier=round((t["probability"] - hit) ** 2, 4))
             log.append({"date": d, "event": "scored", "id": t["id"], "fund": t["fund"], "horizon": t["horizon"], "probability": t["probability"],
                         "detail": f"fund {rf * 100:+.2f}% vs VWCE {rb * 100:+.2f}%; hit={hit}; brier={t['brier']}"})
 
@@ -285,7 +285,8 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
                     by_fund.setdefault(c["fund"], [])
                     if not any(x["_run"] == k for x in by_fund[c["fund"]]):
                         by_fund[c["fund"]].append(dict(c, _run=k))
-            open_funds = {t["fund"] for t in open_}
+            recent = (date.fromisoformat(d) - timedelta(weeks=4)).isoformat()
+            open_funds = {t["fund"] for t in open_} | {t["fund"] for t in st["theses"] if t["status"] == "rejected" and t["created"] >= recent}
             cands = []
             for fund, cs in by_fund.items():
                 if len(cs) < p["min_agreement"] or fund in open_funds:
@@ -312,26 +313,28 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
             for c in cands:
                 r = reviews.get(c["key"]) or {}
                 fp = r.get("probability")
-                if r.get("verdict") != "keep" or not isinstance(fp, (int, float)) or fp < p["min_probability"] or fp > 0.95:
-                    log.append({"date": d, "event": "dropped", "id": "", "fund": c["fund"], "horizon": c["horizon"], "probability": fp,
-                                "detail": f"red team: {str(r.get('counter', 'no review'))[:200]}"})
-                    continue
-                if not (_title_ok(r.get("title_en", ""), cfg) and _title_ok(r.get("title_nl", ""), cfg)):
-                    problems.append(f"{c['fund']}: review titles invalid")
-                    continue
-                keep.append((fp, c, r))
-            keep.sort(key=lambda x: -x[0])
-            for fp, c, r in keep[: max(0, min(p["max_new_per_week"], p["max_open"] - n_open))]:
+                fp = fp if isinstance(fp, (int, float)) and 0.05 <= fp <= 0.95 else c["mean_probability"]
+                titles_ok = _title_ok(r.get("title_en", ""), cfg) and _title_ok(r.get("title_nl", ""), cfg)
+                passed = r.get("verdict") == "keep" and fp >= p["min_probability"] and titles_ok
+                keep.append((passed, fp, c, r if titles_ok else dict(r, title_en=c["title"], title_nl=c["title"])))
+            # Passed theses (best first, within the limits) are shown and tracked; the others are logged as
+            # rejected and still scored at their horizon, so the red team's judgement is measured too.
+            keep.sort(key=lambda x: (not x[0], -x[1]))
+            room = max(0, min(p["max_new_per_week"], p["max_open"] - n_open))
+            for passed, fp, c, r in keep:
+                status = "idea" if passed and room > 0 else "rejected"
+                room -= status == "idea"
                 tid = f"T{st['next_id']:03d}"
                 st["next_id"] += 1
-                card = {"id": tid, "created": d, "status": "idea", "fund": c["fund"], "horizon": c["horizon"], "probability": round(fp, 3),
+                card = {"id": tid, "created": d, "status": status, "fund": c["fund"], "horizon": c["horizon"], "probability": round(fp, 3),
                         "probability_proposed": c["mean_probability"], "agreement": c["agreement"], "title_en": r["title_en"], "title_nl": r["title_nl"],
                         "trigger": c["trigger"], "evidence": c["evidence"], "chain": c["chain"], "priced_in": c["priced_in"],
-                        "falsified_if": c["falsified_if"], "counter": r.get("counter", c.get("counter", "")), "model": model,
+                        "falsified_if": c["falsified_if"], "counter": r.get("counter", c.get("counter", "")), "verdict": r.get("verdict"), "model": model,
                         "entry_close": round(prices.close(c["fund"], d, max_stale_days=5), 4), "entry_vwce": round(prices.close("VWCE", d, max_stale_days=5), 4),
                         "sources": [x for x in news if x["nid"] in c["evidence"]] + [x for x in pts if x["did"] in c["evidence"]]}
                 st["theses"].append(card)
-                log.append({"date": d, "event": "new", "id": tid, "fund": c["fund"], "horizon": c["horizon"], "probability": card["probability"], "detail": r["title_en"]})
+                log.append({"date": d, "event": "new" if status == "idea" else "rejected", "id": tid, "fund": c["fund"], "horizon": c["horizon"],
+                            "probability": card["probability"], "detail": (r["title_en"] if status == "idea" else f"red team: {str(r.get('counter', ''))[:200]}")})
             source = f"ai:claude-{model}"
             if out_dir:
                 (out_dir / "theses_input.json").write_text(json.dumps(payload, indent=1, ensure_ascii=False))
@@ -384,13 +387,16 @@ def section(d: str, st: dict, shadow: dict, source: str, problems: list[str], cf
     hz = cfg["parameters"]["horizons_weeks"]
     shown = [t for t in st["theses"] if t["status"] in ("active", "idea")]
     shown.sort(key=lambda t: (t["status"] != "active", -t["probability"]))
-    closed = [t for t in st["theses"] if t["status"] == "closed"]
+    closed = [t for t in st["theses"] if t["status"] == "closed" and t.get("was") != "rejected"]
+    rejected = [t for t in st["theses"] if t["status"] == "closed" and t.get("was") == "rejected"]
     return {
         "available": True, "source": source, "problems": problems, "regime": {k: reg[k] for k in ("key", "label_en", "label_nl")},
         "open": [{"id": t["id"], "fund": t["fund"], "title_en": t["title_en"], "title_nl": t["title_nl"], "probability_pct": round(t["probability"] * 100),
                   "horizon": t["horizon"], "stage": t["status"], "created": t["created"],
                   "review": (date.fromisoformat(t["created"]) + timedelta(weeks=hz[t["horizon"]])).isoformat()} for t in shown],
-        "new_this_week": sum(1 for t in st["theses"] if t["created"] == d),
+        "new_this_week": sum(1 for t in st["theses"] if t["created"] == d and t["status"] in ("idea", "active")),
+        "rejected_this_week": sum(1 for t in st["theses"] if t["created"] == d and t["status"] == "rejected"),
+        "rejected_scored": {"closed": len(rejected), "hits": sum(t["hit"] for t in rejected)},
         "score": {"closed": len(closed), "hits": sum(t["hit"] for t in closed),
                   "brier": round(sum(t["brier"] for t in closed) / len(closed), 3) if closed else None,
                   "evaluation_start": str(cfg["evaluation"]["start"]), "review_after_weeks": cfg["evaluation"]["review_after_weeks"],
