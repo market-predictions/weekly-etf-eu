@@ -384,6 +384,9 @@ TH_T = {
     "stage": {"en": "Stage", "nl": "Fase"}, "active": {"en": "Active", "nl": "Actief"}, "idea": {"en": "Idea", "nl": "Idee"},
     "rejected": {"en": "Rejected", "nl": "Afgewezen"},
     "since": {"en": "since {d}", "nl": "sinds {d}"},
+    "base": {"en": " · beat VWCE before: {b}% of the time", "nl": " · versloeg VWCE eerder: {b}% van de tijd"},
+    "cards_note": {"en": " The full reasoning per thesis is in the attachment.", "nl": " De volledige onderbouwing per these staat in de bijlage."},
+    "naive": {"en": "; trend-only forecast {x}", "nl": "; alleen-trend-voorspelling {x}"},
     "1m": {"en": "1 mo", "nl": "1 mnd"}, "3m": {"en": "3 mo", "nl": "3 mnd"}, "6m": {"en": "6 mo", "nl": "6 mnd"},
     "none": {"en": "No open theses.", "nl": "Geen open theses."},
     "no_ai": {"en": " No new theses this week: Claude was not available.", "nl": " Geen nieuwe theses deze week: Claude was niet beschikbaar."},
@@ -407,7 +410,7 @@ def theses_html(f: dict, lang: str) -> str:
     rows = []
     for x in th["open"]:
         cls, st = {"active": ("buy", tht("active", lang)), "idea": ("planned", tht("idea", lang))}.get(x["stage"], ("sell", tht("rejected", lang)))
-        rows.append(f'<tr><td>{e(x["title_" + lang])}<div class="sub">{e(x["id"])} · {tht("since", lang, d=long_date(x["created"], lang))}</div></td>'
+        rows.append(f'<tr><td>{e(x["title_" + lang])}<div class="sub">{e(x["id"])} · {tht("since", lang, d=long_date(x["created"], lang))}{tht("base", lang, b=x["base_rate_pct"]) if x.get("base_rate_pct") is not None else ""}</div></td>'
                     f'<td class="nw"><b>{e(x["fund"])}</b></td><td class="num">{x["probability_pct"]}%</td><td class="nw">{tht(x["horizon"], lang)}</td>'
                     f'<td><span class="tag {cls}">{st}</span></td></tr>')
     table = (f'<table class="scan"><thead><tr><th>{tht("thesis", lang)}</th><th>{t("fund", lang)}</th><th class="num">{tht("chance", lang)}</th>'
@@ -415,9 +418,68 @@ def theses_html(f: dict, lang: str) -> str:
              if rows else f'<p class="note">{tht("none", lang)}</p>')
     sc, sh = th["score"], th["shadow"]
     b = tht("brier", lang, x=num(sc["brier"], lang, 3)) if sc["brier"] is not None else ""
+    if sc.get("brier_naive") is not None:
+        b += tht("naive", lang, x=num(sc["brier_naive"], lang, 3))
     score = tht("score", lang, d=long_date(sh["since"], lang), s=num(sh["shadow_pct"], lang, sign=True), r=num(sh["radar_pct"], lang, sign=True),
                 v=num(sh["vwce_pct"], lang, sign=True), n=sc["closed"], h=sc["hits"], b=b, w=sc["review_after_weeks"], m=sc["min_closed"])
+    if th.get("cards"):
+        score += tht("cards_note", lang)
     return f'<h3>{tht("title", lang)}</h3><p class="note">{e(intro)}</p>{table}<p class="note">{e(score)}</p>'
+
+CARD_T = {
+    "title": {"en": "Opportunity radar: the reasoning behind each thesis", "nl": "Kansenradar: de onderbouwing per these"},
+    "intro": {"en": "Written by Claude from the numbered public news and data of this week; checked by code (every source exists, every number is in the inputs). Information only, not advice. The chance is Claude's estimate that the fund beats VWCE over the horizon; the outside view is how often it did before.",
+              "nl": "Geschreven door Claude op basis van het genummerde openbare nieuws en de data van deze week; gecontroleerd door code (elke bron bestaat, elk getal staat in de invoer). Alleen informatie, geen advies. De kans is Claude's schatting dat het fonds VWCE verslaat binnen de horizon; de basiskans is hoe vaak dat eerder gebeurde."},
+    "meta": {"en": "{st} · {f} · horizon {h} · chance {p}% (proposed {pp}%) · outside view {b} · lens: {l}",
+             "nl": "{st} · {f} · horizon {h} · kans {p}% (voorstel {pp}%) · basiskans {b} · invalshoek: {l}"},
+    "trigger": {"en": "Trigger", "nl": "Aanleiding"}, "chain": {"en": "Cause and effect", "nl": "Keten van oorzaak en gevolg"},
+    "priced": {"en": "What is already priced in", "nl": "Wat al is ingeprijsd"}, "falsified": {"en": "Refuted if", "nl": "Weerlegd als"},
+    "counter": {"en": "Red team", "nl": "Rode team"}, "sources": {"en": "Sources", "nl": "Bronnen"},
+    "path": {"en": "Chance over time", "nl": "Kans door de tijd"},
+}
+
+
+def render_cards(f: dict, out_dir: Path) -> dict:
+    """Separate PDF with the full thesis cards (the attachment). Returns {lang: path}; empty when there are no cards."""
+    from weasyprint import HTML
+    th = f.get("theses") or {}
+    cards = th.get("cards") or []
+    if not cards:
+        return {}
+    res = {}
+    for lang in ("nl", "en"):
+        ct = lambda k, **kw: CARD_T[k][lang].format(**kw)
+        blocks = []
+        for c in cards:
+            nl = c.get("nl") if lang == "nl" and c.get("nl") else None
+            trig = nl["trigger"] if nl else c["trigger"]
+            chain = (nl.get("chain") or []) if nl else [f'{x.get("step", "")}: {x.get("mechanism", "")}' + (f' ({x["precedent"]})' if x.get("precedent") else "") for x in c["chain"]]
+            priced = nl["priced_in"] if nl else c["priced_in"]
+            fals = (nl.get("falsified_if") or []) if nl else c["falsified_if"]
+            counter = nl.get("counter", c["counter"]) if nl else c["counter"]
+            stage = {"active": TH_T["active"], "idea": TH_T["idea"]}.get(c["status"], TH_T["rejected"])[lang]
+            br = f'{round(c["base_rate"] * 100)}%' if c.get("base_rate") is not None else "–"
+            src = "".join(f'<li><b>{e(x.get("nid") or x.get("did"))}</b> {e(x.get("title") or x.get("what", ""))}'
+                          + (f' <span class="sub">({e(x.get("source", ""))}, {e(x.get("date", ""))})</span>' if x.get("nid") else "") + "</li>" for x in c.get("sources") or [])
+            hist = " → ".join(f'{num(p_ * 100, lang, 0)}%' for _, p_ in (c.get("history") or []))
+            blocks.append(f'''<div class="card"><div class="sub">{e(c["id"])} · {ct("meta", st=stage, f=e(c["fund"]), h=tht(c["horizon"], lang), p=round(c["probability"] * 100),
+pp=round((c.get("probability_proposed") or c["probability"]) * 100), b=br, l=e(c.get("lens") or "–"))}</div>
+<h2>{e(c["title_" + lang])}</h2>
+<h3>{ct("trigger")}</h3><p>{e(trig)}</p>
+<h3>{ct("chain")}</h3><ol class="how">{"".join(f"<li>{e(x)}</li>" for x in chain)}</ol>
+<h3>{ct("priced")}</h3><p>{e(priced)}</p>
+<h3>{ct("falsified")}</h3><ul class="watch">{"".join(f"<li>{e(x)}</li>" for x in fals)}</ul>
+<h3>{ct("counter")}</h3><p>{e(counter)}</p>
+{f'<h3>{ct("path")}</h3><p>{hist}</p>' if hist and len(c.get("history") or []) > 1 else ""}
+<h3>{ct("sources")}</h3><ul class="watch small">{src}</ul></div>''')
+        css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"') + ".card {{ border-top: 2px solid #1d1d1b; margin-top: 12pt; padding-top: 4pt; }} .card h2 {{ border: 0; margin-top: 4pt; padding-top: 0; }}".replace("{{", "{").replace("}}", "}")
+        doc = (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><style>{css}</style></head><body>'
+               f'<div class="mast"><div><div class="brand">{ct("title")}</div><div class="subbrand">{t("title", lang)}</div></div><div class="date">{long_date(f["report_date"], lang)}</div></div>'
+               f'<p class="note">{e(ct("intro"))}</p>{"".join(blocks)}</body></html>')
+        path = out_dir / f"kansenradar_{lang}_{f['report_date'].replace('-', '')}.pdf"
+        HTML(string=doc).write_pdf(path)
+        res[lang] = path
+    return res
 
 CSS = f"""
 @font-face {{ font-family: Inter; src: url('{(FONTS / "Inter-Regular.otf").as_uri()}'); font-weight: 400; }}

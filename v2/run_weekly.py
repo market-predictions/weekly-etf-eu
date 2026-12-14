@@ -214,7 +214,13 @@ def main() -> None:
         raise SystemExit("RUN_BLOCKED: report checks failed: " + "; ".join(problems))
 
     # 6. Deliver
-    delivery = mailer.deliver(facts, commentary, {k: Path(v["pdf"]) for k, v in rendered.items()}, dry_run=dry, label="REHEARSAL" if rehearsal else "TRIAL")
+    try:  # the thesis reasoning as a separate attachment; never blocks the weekly report
+        cards = R.render_cards(facts, out)
+    except Exception as exc:
+        cards = {}
+        print(f"THESIS_CARDS_FAILED {type(exc).__name__}: {exc}")
+    delivery = mailer.deliver(facts, commentary, {k: Path(v["pdf"]) for k, v in rendered.items()}, dry_run=dry,
+                              label="REHEARSAL" if rehearsal else "TRIAL", extras=cards)
     (out / "delivery.json").write_text(json.dumps(delivery, indent=1))
     print(f"RUN_OK {d}")
 
