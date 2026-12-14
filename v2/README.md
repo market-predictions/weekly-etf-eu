@@ -18,7 +18,7 @@ every number in that commentary must already exist in the computed facts.
    >1% disagreement **blocks** the run. Verifier missing → flagged, run continues.
 3. **Decide** – rank the universe, apply `policy.yml`, produce trades with reasons.
 4. **Save state** – `state/portfolio.json`, `trades.csv`, `valuations.csv`, `history.csv`.
-5. **Report** – facts → commentary (AI or fixed fallback) → PDF ×2 → checks.
+5. **Report** – facts → commentary (AI or fixed fallback) → PDF ×2 → checks. Includes the **opportunity radar** (`radar.py`, themes and thresholds in `radar.yml`): candidates and the owner's themes checked against the data; information only, never a decision. Logged weekly in `state/radar_log.csv`.
 6. **Deliver** – per `delivery.yml` (`off` / `trial` / `live`).
 7. **Commit** – state and report are committed **only if every step succeeded**.
    A failed run leaves the saved state untouched, alerts the owner, and can
