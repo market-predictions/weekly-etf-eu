@@ -463,7 +463,7 @@ def render_cards(f: dict, out_dir: Path) -> dict:
                           + (f' <span class="sub">({e(x.get("source", ""))}, {e(x.get("date", ""))})</span>' if x.get("nid") else "") + "</li>" for x in c.get("sources") or [])
             hist = " → ".join(f'{num(p_ * 100, lang, 0)}%' for _, p_ in (c.get("history") or []))
             blocks.append(f'''<div class="card"><div class="sub">{e(c["id"])} · {ct("meta", st=stage, f=e(c["fund"]), h=tht(c["horizon"], lang), p=round(c["probability"] * 100),
-pp=round((c.get("probability_proposed") or c["probability"]) * 100), b=br, l=e(c.get("lens") or "–"))}</div>
+pp=round((c.get("probability_proposed") or c["probability"]) * 100), b=br, l=e(c.get("lens_nl" if lang == "nl" else "lens") or c.get("lens") or "–"))}</div>
 <h2>{e(c["title_" + lang])}</h2>
 <h3>{ct("trigger")}</h3><p>{e(trig)}</p>
 <h3>{ct("chain")}</h3><ol class="how">{"".join(f"<li>{e(x)}</li>" for x in chain)}</ol>

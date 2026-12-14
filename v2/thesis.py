@@ -320,10 +320,10 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
         ids = {x["nid"] for x in news} | {x["did"] for x in pts}
         from v2.narrate import allowed_numbers
         allowed = allowed_numbers(payload)
-        lenses = p.get("lenses") or ["all"]
+        lenses = p.get("lenses") or [{"en": "all", "nl": "alles"}]
         try:
             with ThreadPoolExecutor(max_workers=p["proposal_runs"]) as ex:
-                answers = list(ex.map(lambda k: call_claude(PROPOSE.replace("{lens}", lenses[k % len(lenses)]), payload, cfg), range(p["proposal_runs"])))
+                answers = list(ex.map(lambda k: call_claude(PROPOSE.replace("{lens}", lenses[k % len(lenses)]["en"]), payload, cfg), range(p["proposal_runs"])))
             model = answers[0][1]
             by_fund: dict[str, list[dict]] = {}
             scenarios = [a.get("scenarios", []) for a, _ in answers]
@@ -348,6 +348,12 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
                                   base_rate=base_rate(prices, fund, hz[rep["horizon"]], d, str(p["base_rate_from"]))))
             review_in = [{k: v for k, v in c.items() if not k.startswith("_")} for c in cands] + \
                         [dict({k: t.get(k) for k in ("fund", "title_en", "horizon", "probability", "trigger", "chain", "falsified_if", "created", "base_rate")}, key=t["id"]) for t in open_]
+            # The review may quote the candidates' probabilities, base rates and the open theses (also as percentages).
+            allowed |= allowed_numbers(review_in)
+            for x in review_in:
+                for k in ("probability", "mean_probability", "base_rate"):
+                    if isinstance(x.get(k), (int, float)):
+                        allowed |= {round(x[k] * 100), round(x[k] * 100, 1)}
             reviews = {}
             if review_in:
                 rv, _m = call_claude(REVIEW, dict(payload, review=review_in), cfg)
@@ -390,7 +396,7 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
                         "probability_proposed": c["mean_probability"], "agreement": c["agreement"], "title_en": r["title_en"], "title_nl": r["title_nl"],
                         "trigger": c["trigger"], "evidence": c["evidence"], "chain": c["chain"], "priced_in": c["priced_in"],
                         "falsified_if": c["falsified_if"], "counter": r.get("counter", c.get("counter", "")), "verdict": r.get("verdict"), "model": model,
-                        "nl": r.get("nl"), "lens": lenses[c["_run"] % len(lenses)], "base_rate": c["base_rate"],
+                        "nl": r.get("nl"), "lens": lenses[c["_run"] % len(lenses)]["en"], "lens_nl": lenses[c["_run"] % len(lenses)]["nl"], "base_rate": c["base_rate"],
                         "trend_up_at_entry": bool((rows.get(c["fund"]) or {}).get("trend_up")), "history": [[d, round(fp, 3)]],
                         "entry_close": round(prices.close(c["fund"], d, max_stale_days=5), 4), "entry_vwce": round(prices.close("VWCE", d, max_stale_days=5), 4),
                         "sources": [x for x in news if x["nid"] in c["evidence"]] + [x for x in pts if x["did"] in c["evidence"]]}
@@ -476,7 +482,7 @@ def section(d: str, st: dict, shadow: dict, source: str, problems: list[str], cf
                   "min_closed": cfg["evaluation"]["min_closed"]},
         "shadow": shadow,
         # Full cards for the attachment: what the reader needs to judge the reasoning.
-        "cards": [{k: t.get(k) for k in ("id", "status", "fund", "horizon", "probability", "probability_proposed", "agreement", "base_rate", "lens",
+        "cards": [{k: t.get(k) for k in ("id", "status", "fund", "horizon", "probability", "probability_proposed", "agreement", "base_rate", "lens", "lens_nl",
                                           "title_en", "title_nl", "trigger", "chain", "priced_in", "falsified_if", "counter", "nl", "sources", "created", "history")}
                   for t in shown],
     }

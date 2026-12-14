@@ -9,9 +9,9 @@ parameters:
   proposal_runs: 3           # independent runs, each through its own lens (below); agreement is recorded, not required
   min_agreement: 1           # was 2: three runs with different lenses rarely name the same fund; the red team filters instead
   lenses:
-    - "monetary policy, interest rates, inflation, currencies and credit"
-    - "geopolitics, energy, commodities, trade and supply chains"
-    - "technology, industry and long structural trends (AI, electrification, demographics, defence)"
+    - {en: "monetary policy, interest rates, inflation, currencies and credit", nl: "monetair beleid, rente, inflatie, valuta en krediet"}
+    - {en: "geopolitics, energy, commodities, trade and supply chains", nl: "geopolitiek, energie, grondstoffen, handel en toeleveringsketens"}
+    - {en: "technology, industry and long structural trends (AI, electrification, demographics, defence)", nl: "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)"}
   exclude_held: true         # new theses only on funds the portfolio does not hold: that is where new information is
   base_rate_from: 2023-11-13 # outside view: how often the fund beat VWCE over the same horizon since this date
   min_probability: 0.52      # after the red-team review (owner 2026-12-14, before the start)
