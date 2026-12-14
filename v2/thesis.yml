@@ -6,8 +6,14 @@
 parameters:
   model: opus                # Claude via the owner's subscription (CLAUDE_CODE_OAUTH_TOKEN); no API key
   fallback_model: sonnet     # used when the first model is not available on the subscription
-  proposal_runs: 3           # independent runs; a fund must come back in at least min_agreement of them
-  min_agreement: 2
+  proposal_runs: 3           # independent runs, each through its own lens (below); agreement is recorded, not required
+  min_agreement: 1           # was 2: three runs with different lenses rarely name the same fund; the red team filters instead
+  lenses:
+    - {en: "monetary policy, interest rates, inflation, currencies and credit", nl: "monetair beleid, rente, inflatie, valuta en krediet"}
+    - {en: "geopolitics, energy, commodities, trade and supply chains", nl: "geopolitiek, energie, grondstoffen, handel en toeleveringsketens"}
+    - {en: "technology, industry and long structural trends (AI, electrification, demographics, defence)", nl: "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)"}
+  exclude_held: true         # new theses only on funds the portfolio does not hold: that is where new information is
+  base_rate_from: 2023-11-13 # outside view: how often the fund beat VWCE over the same horizon since this date
   min_probability: 0.52      # after the red-team review (owner 2026-12-14, before the start)
   max_open: 5                # open theses (idea + active)
   max_new_per_week: 2
@@ -20,11 +26,20 @@ parameters:
 # What a probability means (the thing that is scored): the chance that the fund's price return beats
 # VWCE's over the thesis horizon, measured from the Wednesday close on which the thesis was made.
 # Every thesis is scored at its horizon, also when it was dropped or refuted earlier (no escape from scoring).
+# Decision rule that the pilot tests (fixed in advance; applied only to the shadow portfolio until the owner decides):
+# weight of an active thesis = its edge (probability - 0.5), normalised over the active theses. If the pilot succeeds,
+# the same rule would fill at most 2 satellite slots: 8% x min(1, edge / 0.10) per thesis.
+decision_rule:
+  weight: edge
+  max_slots_if_adopted: 2
+  slot_weight_pct: 8
+  full_weight_edge: 0.10
+
 evaluation:
   start: 2026-12-16
   review_after_weeks: 26
   min_closed: 30
-  success_if: "shadow portfolio ahead of the momentum radar since the start AND mean Brier score below 0.25 (always saying 50%)"
+  success_if: "shadow portfolio ahead of the momentum radar since the start AND mean Brier score below 0.25 (always 50%) AND below the naive trend forecast (55% if the fund's trend is up, else 45%)"
   then: "owner decides whether theses may steer 1-2 of the 5 satellite slots; otherwise they stay information only"
 
 # Regime map: deterministic starting point for Claude, not the verdict. Growth = world-equity trend and

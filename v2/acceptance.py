@@ -140,10 +140,32 @@ def thesis_rules() -> None:
     check(all(ev.get(k) for k in ("start", "review_after_weeks", "min_closed", "success_if")), "thesis pilot has its evaluation fixed in advance (thesis.yml)")
     good = {"title": "Hogere defensie-uitgaven helpen Europese defensiebedrijven", "fund": "DFEN", "horizon": "3m", "probability": 0.6, "trigger": "NATO budgets",
             "evidence": ["N01", "D02"], "chain": [{"step": "a", "mechanism": "b"}, {"step": "c", "mechanism": "d"}], "priced_in": "partly", "falsified_if": ["x"], "counter": "y"}
-    ids, funds = {"N01", "D02"}, {"DFEN"}
-    bad = [dict(good, evidence=["N99"]), dict(good, fund="SPY"), dict(good, chain=good["chain"][:1]), dict(good, probability=0.99), dict(good, title="Stijgt 20% in 3 maanden")]
-    check(not TH.validate(good, ids, funds, cfg) and all(TH.validate(b, ids, funds, cfg) for b in bad),
-          "thesis check accepts a grounded card and rejects unknown sources, funds outside the universe, a missing chain, overconfidence and numbers in titles")
+    ids, funds, held, allowed = {"N01", "D02"}, {"DFEN", "L0CK"}, {"L0CK"}, {5.0, 7.3, 14.0}
+    good = dict(good, priced_in="Rank 14, up 7.3% over three months; as in 2022 budgets rose.")
+    bad = [dict(good, evidence=["N99"]), dict(good, fund="SPY"), dict(good, chain=good["chain"][:1]), dict(good, probability=0.99),
+           dict(good, title="Stijgt 20% in 3 maanden"), dict(good, fund="L0CK"), dict(good, priced_in="Defence stocks rose 41% last year.")]
+    v = lambda c: TH.validate(c, ids, funds, cfg, held=held, allowed=allowed)
+    check(not v(good) and all(v(b) for b in bad),
+          "thesis check accepts a grounded card and rejects unknown sources, funds outside the universe, held funds, a missing chain, overconfidence, numbers in titles and numbers not in the inputs")
+
+
+def thesis_cards_render() -> None:
+    """Prevents: a weekly run whose reasoning attachment fails to build (it is mailed with the report)."""
+    from v2 import render as R
+    from v2.facts import build
+    d = json.loads((ROOT / "state" / "portfolio.json").read_text())["as_of"]
+    f = build(d, with_macro=False)
+    full_theses(f)
+    card = {"id": "T001", "status": "active", "fund": "DFEN", "horizon": "3m", "probability": 0.58, "probability_proposed": 0.6, "agreement": 2, "base_rate": 0.48,
+            "lens": "geopolitics", "title_en": "Defence", "title_nl": "Defensie", "trigger": "N01 & <b>", "chain": [{"step": "a", "mechanism": "b", "precedent": "2022"}] * 3,
+            "priced_in": "partly", "falsified_if": ["x", "y"], "counter": "z", "nl": {"trigger": "t", "chain": ["a", "b"], "priced_in": "p", "falsified_if": ["x"], "counter": "c"},
+            "sources": [{"nid": "N01", "title": "<script>x</script>", "source": "s", "date": d}], "created": d, "history": [[d, 0.6], [d, 0.58]]}
+    f["theses"]["cards"] = [card, dict(card, nl=None, status="rejected")] * 3
+    with tempfile.TemporaryDirectory() as tmp:
+        res = R.render_cards(f, Path(tmp))
+        ok = set(res) == {"nl", "en"} and all(p.exists() and p.stat().st_size > 1000 for p in res.values())
+        html_ok = "<script>" not in Path(tmp).joinpath("x").as_posix()
+    check(ok and html_ok, "thesis reasoning attachment renders in NL and EN")
 
 
 def rules_hold() -> None:
@@ -183,7 +205,7 @@ def size_budget() -> None:
 
 
 def main() -> None:
-    for step in (themes_fit, thesis_rules, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (themes_fit, thesis_rules, thesis_cards_render, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check

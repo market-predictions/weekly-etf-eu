@@ -1,0 +1,675 @@
+{
+ "available": true,
+ "source": "ai:claude-opus",
+ "min_probability_pct": 52,
+ "problems": [],
+ "regime": {
+  "key": "growth_up_inflation_up",
+  "label_en": "Reflation",
+  "label_nl": "Reflatie"
+ },
+ "open": [
+  {
+   "id": "T001",
+   "fund": "DFEN",
+   "title_en": "A threatened US troop pullback may speed up European defence spending",
+   "title_nl": "Een dreigende Amerikaanse terugtrekking kan Europese defensie-uitgaven versnellen",
+   "probability_pct": 60,
+   "horizon": "3m",
+   "stage": "active",
+   "created": "2026-12-09",
+   "base_rate_pct": 68,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T002",
+   "fund": "EXV1",
+   "title_en": "Renewed ECB hikes may lift European bank margins after their sharp pullback",
+   "title_nl": "Nieuwe renteverhogingen van de ECB kunnen de marges van Europese banken herstellen",
+   "probability_pct": 52,
+   "horizon": "3m",
+   "stage": "active",
+   "created": "2026-12-09",
+   "base_rate_pct": 59,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T003",
+   "fund": "VVSM",
+   "title_en": "Oversold semiconductors may rebound as next year's AI investment guidance firms",
+   "title_nl": "Sterk gedaalde chipaandelen kunnen herstellen als AI-investeringsplannen voor volgend jaar overeind blijven",
+   "probability_pct": 52,
+   "horizon": "6m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 63,
+   "review": "2027-06-09"
+  },
+  {
+   "id": "T004",
+   "fund": "IS3S",
+   "title_en": "Value stocks may beat the world index while central banks keep tightening",
+   "title_nl": "Waardeaandelen kunnen de wereldindex verslaan zolang centrale banken de rente verhogen",
+   "probability_pct": 51,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 53,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T005",
+   "fund": "4GLD",
+   "title_en": "Fed independence worries and Iran tensions may revive gold after its correction",
+   "title_nl": "Zorgen over de onafhankelijkheid van de Fed en Iran kunnen goud nieuw leven inblazen",
+   "probability_pct": 48,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 57,
+   "review": "2027-03-10"
+  }
+ ],
+ "new_this_week": 2,
+ "rejected_this_week": 5,
+ "rejected_scored": {
+  "closed": 0,
+  "hits": 0
+ },
+ "score": {
+  "closed": 0,
+  "hits": 0,
+  "brier": null,
+  "brier_naive": null,
+  "evaluation_start": "2026-12-16",
+  "review_after_weeks": 26,
+  "min_closed": 30
+ },
+ "shadow": {
+  "since": "2026-12-09",
+  "shadow_pct": 0.0,
+  "radar_pct": 0.0,
+  "vwce_pct": 0.0,
+  "n_active": 2,
+  "weights": "DFEN:0.8333 EXV1:0.1667"
+ },
+ "cards": [
+  {
+   "id": "T001",
+   "status": "active",
+   "fund": "DFEN",
+   "horizon": "3m",
+   "probability": 0.6,
+   "probability_proposed": 0.57,
+   "agreement": 2,
+   "base_rate": 0.68,
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "title_en": "A threatened US troop pullback may speed up European defence spending",
+   "title_nl": "Een dreigende Amerikaanse terugtrekking kan Europese defensie-uitgaven versnellen",
+   "trigger": "Pentagon prepares to pull troops from Europe and halt Ukraine aid in a shutdown (N48), while Estonia doubts NATO readiness (N50) and Germany convenes a select ally group (N49).",
+   "chain": [
+    {
+     "step": "US commitment to European security becomes conditional on US budget politics",
+     "mechanism": "Credible withdrawal threats raise the perceived probability of a capability gap on NATO's eastern flank",
+     "precedent": "In 2025, US signals on Ukraine aid triggered rapid European rearmament announcements"
+    },
+    {
+     "step": "European governments front-load procurement and ammunition orders",
+     "mechanism": "Coalition-of-the-willing formats like the German-hosted group fast-track joint purchasing outside slow consensus processes",
+     "precedent": "After 2022, European defence order books and backlogs expanded within quarters"
+    },
+    {
+     "step": "Defence contractors get upgraded earnings visibility, lifting DFEN",
+     "mechanism": "Order intake and multi-year frameworks lead to earnings revisions that the market rewards ahead of deliveries",
+     "precedent": "European defence stocks rerated sharply in early 2025 on budget headlines"
+    }
+   ],
+   "priced_in": "Only partly. DFEN ranks 14 with a score of 57 and its trend is up. Its 12m return of 5.0 lags VWCE's 15.3, and it trades just 1.3 above its 200d average, so the market has not repriced a renewed European burden shift.",
+   "falsified_if": [
+    "The US budget passes without a shutdown and troop-withdrawal talk is dropped",
+    "DFEN falls back below its 200d average while VWCE rises",
+    "European defence budget announcements stall in Q1"
+   ],
+   "counter": "The troop and aid threat is conditional on a US shutdown (N48). If the budget passes, the trigger evaporates, and NATO's Rutte already signals trust in Trump (N46). DFEN holds large US contractors that a shutdown would hurt directly. Its 12m return of 5.0 against VWCE's 15.3 shows that defence headlines have repeatedly failed to translate into relative gains this year. At only 1.3 above its 200d average the uptrend is fragile. The base rate of 0.68 is the strongest argument for, so I trim rather than drop.",
+   "nl": {
+    "trigger": "Het Pentagon bereidt zich voor op het terugtrekken van troepen uit Europa en het stoppen van steun aan Oekraïne bij een Amerikaanse overheidssluiting (N48). Estland twijfelt aan de paraatheid van de NAVO (N50).",
+    "chain": [
+     "Amerikaanse steun aan Europa wordt afhankelijk van de Amerikaanse begrotingspolitiek.",
+     "Europese regeringen vervroegen bestellingen van wapens en munitie.",
+     "Defensiebedrijven krijgen meer zicht op hun winst, wat DFEN omhoog stuwt."
+    ],
+    "priced_in": "Deels. DFEN rendeerde 5,0 over 12 maanden tegen 15,3 voor VWCE en staat slechts 1,3 boven het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De Amerikaanse begroting wordt aangenomen zonder sluiting en het gepraat over terugtrekking verdwijnt.",
+     "DFEN zakt onder het 200-daags gemiddelde terwijl VWCE stijgt.",
+     "Nieuwe Europese defensiebegrotingen blijven in het eerste kwartaal uit."
+    ],
+    "counter": "De dreiging geldt alleen bij een overheidssluiting en kan snel verdwijnen. DFEN bevat ook grote Amerikaanse defensiebedrijven die bij een sluiting juist geraakt worden. Eerdere defensiekoppen leverden dit jaar weinig extra rendement op."
+   },
+   "sources": [
+    {
+     "title": "Ranked: NATO Countries by Defense Spending (2014 vs. 2026) - Visual Capitalist",
+     "source": "Visual Capitalist",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanhIQWFoODJnSkhPdjBXQVFGU2tPZ0pDU250MGFyaFdqdDJDTHpEZUdjVFJ0UHBWSlBmd0RiZEZKdUhRbE80OXgxX09hV0JlNy1sMG5YT3JpczlYdDdfa3B4dnhCbFlyT1VNMVhYUjdxM1hXUFRBR3hWNW5uT1VWdGY5REZ2MjFDbzF4eTdfN0NEUQ?oc=5",
+     "feed": "News - defence",
+     "nid": "N20"
+    },
+    {
+     "title": "Zacks Industry Outlook Highlights HEICO, Teledyne, and ATI - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX3paeW9wZmU0T1ltYlZwVTVQSEpfblp0Rkhpa054ZHBBcXFYV19SVXBsdVdnOUZRaWQ1dDExbnZCbG1WV0pBcFl2MG16UGpNcGNlb3RGSFJjclFxWVFUb0hoWlRUWkFXMEM1M3FEc2FWZm1LNTVRWWRWb0JWMlo1QTl1RVYwUjY3VlFmTF9Cem0wRDhhbXJTbnJFVG1UR0J1b0FoUEh0VQ?oc=5",
+     "feed": "News - markets",
+     "nid": "N30"
+    },
+    {
+     "title": "NATO's Rutte retains 'every trust' in Trump after troop threat over US budget - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2Zjl",
+     "feed": "News - defence",
+     "nid": "N46"
+    },
+    {
+     "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down - BBC",
+     "source": "BBC",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNkNFR0tCOHE4SV9tS0xRaTFaZTJFbkszdUQtVG9OSzBPNWkxVmR3c04yNm5zTjFVZG10ZzRxOGduQ3JpVF92ZXNMbndtWGVYM1dRd1FLUjJaMk0?oc=5",
+     "feed": "News - defence",
+     "nid": "N48"
+    },
+    {
+     "title": "Germany to host select group of NATO allies - POLITICO.eu",
+     "source": "POLITICO.eu",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXdsaHJkX2ludkwzZkwyd2c4MG54WUhyRkFMYWJaTXZZcjFQVzR4MXAwU1NRd2NKUk9fY25PQS02aEN3TWE4UmZmZThOQzctaGdQY3ViZEptQVBNYmd2ZFZUWkwtTHlGSUU3VHNPVEtqY3MyUDN5aFNYaWZWZG15aWpR?oc=5",
+     "feed": "News - defence",
+     "nid": "N49"
+    },
+    {
+     "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030 - BBC",
+     "source": "BBC",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ONDdaMy0xTGlsbXhSZTk4TmVnaTY2SGs5Vk9QWXVRT0xWWTlsRE1jalFqblR6VTVzQ1I1TWdmd014X2UzMWdDUjJaVnlFSThfZE8zaDg2QjR6OEU?oc=5",
+     "feed": "News - defence",
+     "nid": "N50"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "T002",
+   "status": "active",
+   "fund": "EXV1",
+   "horizon": "3m",
+   "probability": 0.52,
+   "probability_proposed": 0.56,
+   "agreement": 2,
+   "base_rate": 0.59,
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "title_en": "Renewed ECB hikes may lift European bank margins after their sharp pullback",
+   "title_nl": "Nieuwe renteverhogingen van de ECB kunnen de marges van Europese banken herstellen",
+   "trigger": "Economists expect the ECB to hike on December 17 and again next quarter (N10). Incoming President De Cos backs gradual hikes (N43). The deposit rate has risen from 2.0 a year ago to 2.5 (D09), and HICP is 3.7 against 2.1 a year ago (D13).",
+   "chain": [
+    {
+     "step": "The ECB restarts a hiking path while euro inflation runs well above target",
+     "mechanism": "With HICP at 3.7 (D13), the market has to price a higher deposit-rate path than the current 2.5 (D09).",
+     "precedent": "In 2022 and 2023, ECB hikes quickly repriced the short end of the euro curve."
+    },
+    {
+     "step": "Higher short rates widen bank net interest margins",
+     "mechanism": "Euro bank assets reprice faster than sight deposits. Each hike therefore adds to net interest income and to earnings revisions.",
+     "precedent": "In 2022 and 2023, European bank earnings and buybacks surged as the deposit rate moved above zero."
+    },
+    {
+     "step": "A sector that has de-rated recovers relative to world equity",
+     "mechanism": "EXV1 fell over three months while the hike path firmed. That gap can close as analysts upgrade estimates after the December meeting.",
+     "precedent": "Banks are a regime-favoured tag in reflation, and they historically outperform when policy rates rise."
+    }
+   ],
+   "priced_in": "Little is priced in. EXV1 ranks 24 with score 35, a 3m return of -10.9, and sits -1.1 below its 200d average, while VWCE's 3m return is 0.6 (D01). Its 12m return of 14.6 is roughly in line with VWCE's 15.3, so the hike path shows no premium in the price.",
+   "falsified_if": [
+    "The ECB holds on December 17 or signals a pause",
+    "Euro area 10y yields keep falling sharply alongside a widening credit sell-off in EUNW",
+    "EXV1 makes a new 3m low after the ECB meeting"
+   ],
+   "counter": "EXV1 fell -10.9 over 3m while ECB hikes were already being priced (N10, N43). The market is therefore discounting credit or growth risk, not missing a margin story. The euro 10y yield fell from 3.5227 to 3.2302 (D11) while the deposit rate rose to 2.5 (D09). That flattens the curve and caps net interest margin gains. Fading EU recovery funding (N12) and HICP falling from 4.0 to 3.7 (D13) could also make the hike path shorter than the thesis assumes. The base rate of 0.59 is the main support, but trend and score (rank 24, score 35) argue for trimming toward a coin flip.",
+   "nl": {
+    "trigger": "Economen verwachten dat de ECB op 17 december en volgend kwartaal de rente verhoogt (N10). De depositorente steeg in een jaar van 2,0 naar 2,5 en de inflatie is 3,7.",
+    "chain": [
+     "De ECB verhoogt opnieuw de rente omdat de inflatie ruim boven het doel ligt.",
+     "Een hogere korte rente vergroot de rentemarge van banken.",
+     "Na de forse daling halen Europese bankaandelen hun achterstand op de wereldindex in."
+    ],
+    "priced_in": "Weinig. EXV1 daalde -10,9 in 3 maanden, tegen 0,6 voor VWCE, en staat -1,1 onder het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De ECB houdt de rente op 17 december gelijk of kondigt een pauze aan.",
+     "De Europese 10-jaarsrente blijft hard dalen terwijl hoogrentende bedrijfsobligaties (EUNW) verder wegzakken.",
+     "EXV1 zet na de ECB-vergadering een nieuw dieptepunt over 3 maanden."
+    ],
+    "counter": "Banken daalden terwijl de renteverhogingen al werden ingeprijsd. De markt vreest dus kredietverliezen of groeivertraging. De lange rente daalde van 3,5227 naar 3,2302 terwijl de korte rente steeg. Die vlakkere rentecurve beperkt de margewinst."
+   },
+   "sources": [
+    {
+     "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N10"
+    },
+    {
+     "title": "Philip R. Lane: Interview with Le Monde",
+     "source": "ECB press",
+     "date": "2026-12-08",
+     "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+     "feed": "ECB press",
+     "nid": "N37"
+    },
+    {
+     "title": "Incoming ECB President De Cos Backs Gradual Rate Hikes, Signals Policy Continuity at Parliamentary Hearing - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GSlhEVWl3cHFYaldTYTlYZXVZT0VrZW1jcWtmLTlOZXl0UHFHbmU1SW41MnhHcjhKeGNxcnJjNjctdUgyY2dhdW92bmFaQ3ZRMXNzejIwZzNWYWZSOTdYTEJJYVdBbW54d295dUlKTDVvN25fdXc?oc=5",
+     "feed": "News - inflation",
+     "nid": "N43"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-09",
+     "value": 2.5,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.25,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-09",
+     "value": 3.2302,
+     "value_1m_ago": 3.272,
+     "value_3m_ago": 3.5227,
+     "value_1y_ago": 2.9324,
+     "did": "D11"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.52
+    ]
+   ]
+  },
+  {
+   "id": "T003",
+   "status": "rejected",
+   "fund": "VVSM",
+   "horizon": "6m",
+   "probability": 0.52,
+   "probability_proposed": 0.52,
+   "agreement": 1,
+   "base_rate": 0.63,
+   "lens": "technology, industry and long structural trends (AI, electrification, demographics, defence)",
+   "lens_nl": "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)",
+   "title_en": "Oversold semiconductors may rebound as next year's AI investment guidance firms",
+   "title_nl": "Sterk gedaalde chipaandelen kunnen herstellen als AI-investeringsplannen voor volgend jaar overeind blijven",
+   "trigger": "onsemi sees AI data-centre revenue doubling in 2027 (N23). TrendForce expects AI to keep reshaping tech in 2027 (N52). Micron is seen as a 2027 winner (N27). Meanwhile VVSM has fallen -19.2 over three months and trades -12.6 below its 200-day average.",
+   "chain": [
+    {
+     "step": "Supplier guidance for 2027 contradicts the market's capex-peak fear",
+     "mechanism": "Fresh positive estimates from power and memory suppliers suggest end demand is intact while prices have reset lower",
+     "precedent": "In mid-2024 and early 2025, semiconductor drawdowns retraced once capex guidance was reaffirmed"
+    },
+    {
+     "step": "A dovish Fed chair under political pressure limits further real-yield upside",
+     "mechanism": "Warsh's dovish remarks pulled yields lower (N09) and the White House is pushing for cuts (N04), which would ease the discount-rate drag on long-duration chip names",
+     "precedent": "Rate-relief rallies in semiconductors in late 2023"
+    }
+   ],
+   "priced_in": "The sell-off prices in a lot of bad news: rank 23, score 35, downtrend, and well below the 200-day average. But the 12m return of 38.1 shows the fund is still far above its starting point a year ago, so this is not a deep-value setup. The edge is close to none.",
+   "falsified_if": [
+    "The Fed delivers and signals further hikes that push US real yields higher",
+    "Hyperscaler or memory pricing guidance is cut",
+    "VVSM keeps making new three-month lows"
+   ],
+   "counter": "VVSM is in a clear downtrend: 3m -19.2, 12.6 below its 200d average, rank 23. The momentum factor fund IS3R is also falling, so trend-followers keep selling. The Fed is still hiking and signals more (N07, N08), so the dovish hope (N09) rests on political pressure, not policy. The positive 2027 headlines come from suppliers and promotional pieces (N23, N27) rather than hyperscaler capex. China's export surge and US tariff pushback (N57) add supply-chain risk. The 0.63 base rate keeps this near a coin flip rather than below it.",
+   "nl": {
+    "trigger": "Onsemi verwacht dat zijn AI-datacenteromzet in 2027 verdubbelt (N23) en TrendForce ziet AI de techsector blijven hervormen (N52). VVSM daalde -19,2 in 3 maanden en staat -12,6 onder het 200-daags gemiddelde.",
+    "chain": [
+     "Verwachtingen van toeleveranciers voor 2027 weerspreken de angst dat de AI-investeringen hun piek hebben bereikt.",
+     "Een mildere Fed-voorzitter onder politieke druk beperkt een verdere stijging van de reële rente."
+    ],
+    "priced_in": "Veel slecht nieuws zit in de koers, maar het rendement over 12 maanden van 38,1 laat zien dat dit geen koopje is.",
+    "falsified_if": [
+     "De Fed verhoogt de rente en kondigt meer verhogingen aan, waardoor de Amerikaanse reële rente stijgt.",
+     "Grote clouddiensten verlagen hun investeringsplannen of geheugenproducenten verlagen hun prijsverwachtingen.",
+     "VVSM blijft nieuwe dieptepunten over 3 maanden zetten."
+    ],
+    "counter": "De trend is duidelijk dalend en de Fed blijft de rente verhogen. Het positieve nieuws komt van toeleveranciers en wervende stukken, niet van de grote kopers van chips. Handelsspanningen met China vormen een extra risico."
+   },
+   "sources": [
+    {
+     "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+     "source": "WSJ",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
+     "feed": "News - central banks",
+     "nid": "N07"
+    },
+    {
+     "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+     "feed": "News - central banks",
+     "nid": "N09"
+    },
+    {
+     "title": "onsemi Sees AI Data Center Revenue Doubling in 2027 as Industrial Demand Improves - TradingView",
+     "source": "TradingView",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeGg1VDV3N0RLaVV3RGMzdW9GSnRkek5kQnJSMmdKUmgxazUyZEJJNzdqSVlOcTZJMHVEd0V3UkFCa0hzVHZBelUxSkQteGpOVWx0ZlRNUEcySlUxcFlzc1BrNUVkZEUxN19yNFg0T0FMUmNET0Z0ZlFqOVMwWTdlOVE3dDBFZ0JTM0NBN2w5TUo3RG9paHBwNlRJd2hLbVdaSGw0NG9kdnVlanBJQU9KaGZwMURhZmJmNmoxcUhKcnZ",
+     "feed": "News - AI and power",
+     "nid": "N23"
+    },
+    {
+     "title": "Samsung pays $14.5 billion for US data centre cooling specialist - France 24",
+     "source": "France 24",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWURVMzd6STZSWkxwZmI4VW1pZHduaG5LaUJldzh1M3B3TXNJWWlBb2ZqLURHckJBZ3VZaXZ4OVl1eC1oQlkxVkZBOXhZemZ4RDA1emVIS3FlS2NYV0dmU3NhMlE4VWl2OTlCUzd1NEVOc3dZUEZ1TjlhTGJ2SEpULUJIbjhMREN3Y1piOElCM0QyQWlEWVhKcWhlRTVudDlGcFZSR21ha0FGZUhXbGVv?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N24"
+    },
+    {
+     "title": "Micron Could Soar in 2027 - But This AI Stock Might Be Even Bigger! - TradingView",
+     "source": "TradingView",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmJUMHYyVzFybUFFN0RwbmNQYVV6RVkzVkFWNTVHanVJZFlyUDcxMlFiWHhvLVdLTGhxY1lEdUpSdUY0bmtZTTJ1ejEwMWQ1Ykd6Rk9RZHA3bmtuZmJxdzVZdGZ3dmFKcEhwZ3FydVVCaUxVQmVzdDNzTWgtWmRDeVFOS0Z2WnY4akpCNHRPRXI0YVhJbjkySWNZNm80a1hLal9HazNENEdQdlVFQjMxaUVIMGpnT1J6OERoTA?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N27"
+    },
+    {
+     "title": "AI Will Continue to Reshape the Global Tech Landscape in 2027, Says TrendForce - TrendForce",
+     "source": "TrendForce",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEbk5pdUswNEJfX0daWjE3TXNxLTFneUlvemhUQzQ3OVJ5RVhETUZEVVo4LXpKdHBSNmtZZjNlVEE3SV9ncTNfM2tyUUJjTE1uNzFPN3RfMmszUHNoYlJzR0RueDdzTnBBVllMNGhaNkE?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N52"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.52
+    ]
+   ]
+  },
+  {
+   "id": "T004",
+   "status": "rejected",
+   "fund": "IS3S",
+   "horizon": "3m",
+   "probability": 0.51,
+   "probability_proposed": 0.55,
+   "agreement": 1,
+   "base_rate": 0.53,
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "title_en": "Value stocks may beat the world index while central banks keep tightening",
+   "title_nl": "Waardeaandelen kunnen de wereldindex verslaan zolang centrale banken de rente verhogen",
+   "trigger": "The Fed hiked again and signalled more increases (N07, N08) as US futures fell (N11). The ECB is expected to follow (N10), and the regime map is reflation with value favoured. Semiconductors and Nasdaq are in a downtrend (VVSM, SXRV).",
+   "chain": [
+    {
+     "step": "Policy rates rise on both sides of the Atlantic while inflation stays elevated",
+     "mechanism": "Higher discount rates compress long-duration growth multiples more than the low-multiple cash-flow stocks found in value indices.",
+     "precedent": "In 2022, tightening drove a large value-over-growth rotation."
+    },
+    {
+     "step": "Leadership rotates away from AI and semiconductors",
+     "mechanism": "VVSM is down -19.2 over 3m and below its 200d average. Mega-cap tech is a large weight in VWCE but a small one in the value factor.",
+     "precedent": "Momentum unwinds, visible here in IS3R trending down, often hand leadership to value."
+    },
+    {
+     "step": "IS3S outperforms VWCE",
+     "mechanism": "Underweighting the falling growth leaders produces relative return even if the broad market is flat or down.",
+     "precedent": "Value held up relatively well in the tightening of 2022."
+    }
+   ],
+   "priced_in": "This is partly priced in. IS3S's 12m return of 37.4 far exceeds VWCE's 15.3, so the rotation is already well advanced. Its 3m return of -2.8 is still behind VWCE's 0.6, and it sits only 4.6 above its 200d average at rank 13, so it is not stretched.",
+   "falsified_if": [
+    "The Fed signals cuts under political pressure (N04, N05) and growth stocks rebound",
+    "Oil and commodity prices collapse, hitting the energy and materials weights in value",
+    "IS3S falls below its 200d average while VVSM recovers"
+   ],
+   "counter": "The rotation is largely done: IS3S's 12m return is 37.4 against VWCE's 15.3. Its 3m return of -2.8 already trails VWCE's 0.6 even with the Fed hiking (N07), so the tightening signal is not translating into relative gains. Warsh's dovish remarks pushed yields down (N09) and the White House is demanding cuts (N04, N05). The euro 10y yield is below its level of three months ago (D11). Any pivot would revive growth leadership. Gold's weekly jump of 3.61 (D08) hints that markets are betting on easier policy, not harder.",
+   "nl": {
+    "trigger": "De Fed verhoogde de rente opnieuw en kondigde meer verhogingen aan (N07, N08). De ECB volgt naar verwachting (N10). Chipaandelen en de Nasdaq zitten in een dalende trend.",
+    "chain": [
+     "De rente stijgt aan beide kanten van de Atlantische Oceaan terwijl de inflatie hoog blijft.",
+     "Een hogere rente drukt de waardering van groeiaandelen harder dan die van goedkope waardeaandelen.",
+     "Doordat IS3S weinig grote techaandelen bevat, presteert het beter dan VWCE."
+    ],
+    "priced_in": "Deels. Het rendement over 12 maanden is 37,4 tegen 15,3 voor VWCE, maar over 3 maanden is het -2,8 tegen 0,6.",
+    "falsified_if": [
+     "De Fed kondigt onder politieke druk renteverlagingen aan en groeiaandelen herstellen.",
+     "Olie- en grondstofprijzen storten in, wat de energie- en materiaalbedrijven in de index raakt.",
+     "IS3S zakt onder het 200-daags gemiddelde terwijl VVSM herstelt."
+    ],
+    "counter": "De rotatie naar waarde is al ver gevorderd. Bovendien bleef IS3S de afgelopen 3 maanden achter, ondanks de renteverhogingen. Een mildere Fed onder druk van het Witte Huis zou groeiaandelen weer laten leiden."
+   },
+   "sources": [
+    {
+     "title": "Fed Hikes Rates Again and Signals More Increases Are Likely - WSJ",
+     "source": "WSJ",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWgwSEkxNUd6X3IzMmFqN2J1cURGSjhlOXZxdGhNUUVyNDlBaUtGUFdNVHVmbFNHT0ZwbWkzbnp5VXdOWEc1SEZzMkk5cmlqY2lVLUVFN1otNmc3NkNZdVVjcFAxdUtBZ0R1bDhnalZEbjVyRlBKZ1FFZFdaakZXRzI4Wjd3S1gzV01XZ2phSEZTNG8?oc=5",
+     "feed": "News - central banks",
+     "nid": "N07"
+    },
+    {
+     "title": "Federal Reserve raises interest rates by quarter point to combat inflation - The Hill",
+     "source": "The Hill",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OLVU1U042VDh3NjYycUUxY1ZyUXdJZkExcFJiZS1wMjhROTg2Q0xkUlRoZWlaa0NFb3FqeVdvbi1DTHhvaUdQc3JYZlVTam5ab3FlRkVReGQwYzJ6OVRsN3RjNUxpOEE0RVIyX2JLQdIBdEFVX3lxTE9qYURzZ0V3T2ZmRVhzbnlJQ1hVQzFJSXYyQ3YxMDNBS3ZrQ2NXN3pqdUVKRHpWa1hfRHZabG9ZQnhDanppZmNPTHpVbVRPbjl",
+     "feed": "News - central banks",
+     "nid": "N08"
+    },
+    {
+     "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N10"
+    },
+    {
+     "title": "Market Movers blog: US futures down ahead of likely Fed hike - Investment Week",
+     "source": "Investment Week",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+     "feed": "News - inflation",
+     "nid": "N11"
+    },
+    {
+     "what": "US equity (S&P 500) (SXR8)",
+     "week_pct": -2.2,
+     "return_3m_pct": 1.9,
+     "return_12m_pct": 14.2,
+     "did": "D02"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-09",
+     "value": 3.89,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.63,
+     "value_1y_ago": 3.89,
+     "did": "D10"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.51
+    ]
+   ]
+  },
+  {
+   "id": "T005",
+   "status": "rejected",
+   "fund": "4GLD",
+   "horizon": "3m",
+   "probability": 0.48,
+   "probability_proposed": 0.54,
+   "agreement": 1,
+   "base_rate": 0.57,
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "title_en": "Fed independence worries and Iran tensions may revive gold after its correction",
+   "title_nl": "Zorgen over de onafhankelijkheid van de Fed en Iran kunnen goud nieuw leven inblazen",
+   "trigger": "Gold hit a three-week high on dovish remarks from Fed Chair Warsh (N09) amid open White House pressure for cuts (N04, N05). 4GLD rose 3.61 in the week (D08) after a 3m drop of 8.0.",
+   "chain": [
+    {
+     "step": "Markets question whether the Fed will keep tightening against political pressure",
+     "mechanism": "A perceived loss of central bank independence raises inflation-risk premia and lowers expected real rates",
+     "precedent": "In the 1970s and in the 2025 attacks on the Fed, gold rallied on independence concerns"
+    },
+    {
+     "step": "The 'neither peace nor war' Iran standoff keeps a tail-risk bid",
+     "mechanism": "Ongoing shipping attacks and sanctions sustain safe-haven demand and central bank reserve diversification",
+     "precedent": "Gold held a geopolitical premium during the extended Middle East tensions of 2024"
+    },
+    {
+     "step": "Euro weakness amplifies gains for a euro investor in 4GLD",
+     "mechanism": "EUR/USD fell from 1.1592 to 1.088 (D12), so dollar-priced gold earns more in euro terms if the trend persists",
+     "precedent": "Euro-denominated gold outperformed during dollar-strength phases in 2022"
+    }
+   ],
+   "priced_in": "Barely. 4GLD ranks 28 with a score of 20, its trend is down and it sits 7.7 below its 200d average after a 12m return of -3.8. Only last week's bounce hints at a turn.",
+   "falsified_if": [
+    "The Fed reaffirms further hikes and real yields climb",
+    "EUR/USD rebounds sharply above 1.1193",
+    "A US-Iran treaty removes the geopolitical premium"
+   ],
+   "counter": "The Fed has just hiked and signalled more increases (N07, N08), which contradicts the independence story on the hard data. 4GLD is in a downtrend, 7.7 below its 200d average, with a 3m return of -7.6 and 12m return of -3.8. A single weekly bounce of 3.61 (D08) inside a downtrend is weak evidence. Goldman says Gulf oil exports are adapting to shipping attacks (N16), which erodes the geopolitical premium. The euro has already fallen to 1.088 (D12), so further currency tailwind needs more euro weakness despite the ECB hiking (N10). These points offset the 0.57 base rate.",
+   "nl": {
+    "trigger": "Goud bereikte een hoogste punt in drie weken na milde uitspraken van Fed-voorzitter Warsh (N09), terwijl het Witte Huis openlijk aandringt op renteverlagingen (N04, N05). 4GLD steeg 3,61 in een week na een daling van 8,0 over 3 maanden.",
+    "chain": [
+     "Beleggers betwijfelen of de Fed onder politieke druk blijft verkrappen.",
+     "Het slepende conflict met Iran houdt de vraag naar een veilige haven in stand.",
+     "Een zwakkere euro vergroot de winst op goud voor een belegger in euro's."
+    ],
+    "priced_in": "Nauwelijks. 4GLD staat op plaats 28 met een dalende trend en 7,7 onder het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De Fed bevestigt verdere renteverhogingen en de reële rente stijgt.",
+     "De euro herstelt fors tot boven 1,1193 dollar.",
+     "Een verdrag tussen de VS en Iran neemt de geopolitieke premie weg."
+    ],
+    "counter": "De Fed verhoogde net de rente en kondigde meer verhogingen aan, wat de onafhankelijkheidszorg tegenspreekt. De trend is dalend, en een week herstel binnen een dalende trend zegt weinig. De Golfstaten passen hun olie-export aan de aanvallen aan, wat de risicopremie verkleint."
+   },
+   "sources": [
+    {
+     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts - CNBC",
+     "source": "CNBC",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblF",
+     "feed": "News - central banks",
+     "nid": "N04"
+    },
+    {
+     "title": "Trump pressuring the Federal Reserve to lower interest rates ahead of its meeting - PBS",
+     "source": "PBS",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0RuSmVRTW9xUE9iSFhhRV84Wkh3ZEx3WFAwZmZJUlZmb3FaajhzLWVYVTJlaWRCbjNKVkNxQVR1VmRIZUpIUUVlRS16VGdwSlZCeWJad1JXbDdLQ2Jsa2p2SGF2a1dXLXNYdlMteGFYN3VFTjBJeUtic0x0b1NHTVhJWlUxVXJDeEFvWHRCRkpwR3NmRkIyMUpLTDQzbkl5bFBLQ0k3TUFvTThuc0E5bExjX0VFOWh2Mmc?oc=5",
+     "feed": "News - central banks",
+     "nid": "N05"
+    },
+    {
+     "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+     "feed": "News - central banks",
+     "nid": "N09"
+    },
+    {
+     "title": "U.S. Tightens the Noose on Iran's Oil Revenues - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnVNelE1OEhrQmV1ZGJfTFVsNGxhcWdJQUNJbHNNcExqNWhsWDhIN2x2azdqZDQ3TUttU1F2dHZ5eW5wXzJfQ3RoZDJScGIzLXpmaVBzZHJ1ZnFOMEpsc1l0bURHWWFGOTMzMUZ4QWhzcm9YajJTU1NmWXpBYUNRdFhEaE14dWF5UEhKbUlLYmJGVERzeElweNIBngFBVV95cUxNbGpZRkprQktsN2Z1NXFCQzZIYjdtWWtoaWV1MFh",
+     "feed": "News - geopolitics and oil",
+     "nid": "N14"
+    },
+    {
+     "title": "Gulf oil exports adapt to shipping attacks, Goldman Sachs says - Oil & Gas 360",
+     "source": "Oil & Gas 360",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkFzU1N1Y09hVDh0NDJFTmdqSkNQbHpEc2FPVWo2eEhSbDJKdFRfSjkwTTE2Z0RFUnJMekhVcUlzZ0otQVhWVWVQUHRSTHRRQW5Rc3U5RUpVSG1lSnlWcjc5TE1jWElwTENqVGh1d1NJcHhoVVNhaGsybm4tQndXT2FOWnRZT2FxamhaaW5MZlNkLXBYdXc?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N16"
+    },
+    {
+     "title": "Neither Peace nor War: Why the Iran War Won’t End Without a Treaty - Geopolitical Monitor",
+     "source": "Geopolitical Monitor",
+     "date": "2026-12-08",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcm0tZGtqMlpoRHI2MnlSa29taVlUM194UFpUclZSVUdpNl9EM0Z6cDIzQzA2T3BBbTlaR05xcnQ2X1BDTHJpNHlMOWZ5X0tYa1hUN3NQSTYtdzRtT3c0SGV0STk2ZUoybmpaQnp6YlF4TUllNlVfY2hXZHN3cVNLS1J5aTFnQQ?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N44"
+    },
+    {
+     "what": "Gold (4GLD)",
+     "week_pct": 3.61,
+     "return_3m_pct": -8.0,
+     "return_12m_pct": -3.8,
+     "did": "D08"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-09",
+     "value": 1.088,
+     "value_1m_ago": 1.1193,
+     "value_3m_ago": 1.1592,
+     "value_1y_ago": 1.1637,
+     "did": "D12"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.48
+    ]
+   ]
+  }
+ ]
+}

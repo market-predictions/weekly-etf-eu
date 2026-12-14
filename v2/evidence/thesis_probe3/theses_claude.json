@@ -1,0 +1,831 @@
+{
+ "proposals": [
+  {
+   "scenarios": [
+    {
+     "name": "Synchronised tightening: the Fed has hiked and signals more, the ECB hikes on December 17 and again next quarter, and euro inflation stays high",
+     "probability": 0.45,
+     "evidence": [
+      "N07",
+      "N08",
+      "N10",
+      "N43",
+      "N38",
+      "D09",
+      "D13"
+     ]
+    },
+    {
+     "name": "Fed softens under political pressure: dovish Warsh remarks and White House demands for cuts weaken the dollar and lower yields",
+     "probability": 0.3,
+     "evidence": [
+      "N04",
+      "N05",
+      "N09",
+      "D08",
+      "D11"
+     ]
+    },
+    {
+     "name": "Growth and risk-off shock: the Iran war, oil sanctions, the Pentagon's Europe threat and China trade friction hit global equities",
+     "probability": 0.25,
+     "evidence": [
+      "N14",
+      "N44",
+      "N48",
+      "N54",
+      "N57",
+      "D01",
+      "D05"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "Renewed ECB hikes should lift European bank margins after their sharp pullback",
+     "fund": "EXV1",
+     "horizon": "3m",
+     "probability": 0.57,
+     "trigger": "Economists expect the ECB to hike on December 17 and again next quarter (N10). Incoming President De Cos backs gradual hikes (N43). The deposit rate has risen from 2.0 a year ago to 2.5 (D09), and HICP is 3.7 against 2.1 a year ago (D13).",
+     "evidence": [
+      "N10",
+      "N43",
+      "N37",
+      "D09",
+      "D13",
+      "D11"
+     ],
+     "chain": [
+      {
+       "step": "The ECB restarts a hiking path while euro inflation runs well above target",
+       "mechanism": "With HICP at 3.7 (D13), the market has to price a higher deposit-rate path than the current 2.5 (D09).",
+       "precedent": "In 2022 and 2023, ECB hikes quickly repriced the short end of the euro curve."
+      },
+      {
+       "step": "Higher short rates widen bank net interest margins",
+       "mechanism": "Euro bank assets reprice faster than sight deposits. Each hike therefore adds to net interest income and to earnings revisions.",
+       "precedent": "In 2022 and 2023, European bank earnings and buybacks surged as the deposit rate moved above zero."
+      },
+      {
+       "step": "A sector that has de-rated recovers relative to world equity",
+       "mechanism": "EXV1 fell over three months while the hike path firmed. That gap can close as analysts upgrade estimates after the December meeting.",
+       "precedent": "Banks are a regime-favoured tag in reflation, and they historically outperform when policy rates rise."
+      }
+     ],
+     "priced_in": "Little is priced in. EXV1 ranks 24 with score 35, a 3m return of -10.9, and sits -1.1 below its 200d average, while VWCE's 3m return is 0.6 (D01). Its 12m return of 14.6 is roughly in line with VWCE's 15.3, so the hike path shows no premium in the price.",
+     "falsified_if": [
+      "The ECB holds on December 17 or signals a pause",
+      "Euro area 10y yields keep falling sharply alongside a widening credit sell-off in EUNW",
+      "EXV1 makes a new 3m low after the ECB meeting"
+     ],
+     "counter": "Banks fell even as hikes were being priced, so the market may be worried about credit losses from an oil-driven slowdown and fading EU recovery funds (N12). Falling long yields (D11) also flatten the curve. Higher rates could hurt loan growth more than they help margins."
+    },
+    {
+     "title": "Value equities should beat the world index as Fed and ECB keep tightening",
+     "fund": "IS3S",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "The Fed hiked again and signalled more increases (N07, N08) as US futures fell (N11). The ECB is expected to follow (N10), and the regime map is reflation with value favoured. Semiconductors and Nasdaq are in a downtrend (VVSM, SXRV).",
+     "evidence": [
+      "N07",
+      "N08",
+      "N11",
+      "N10",
+      "D02",
+      "D10",
+      "D13"
+     ],
+     "chain": [
+      {
+       "step": "Policy rates rise on both sides of the Atlantic while inflation stays elevated",
+       "mechanism": "Higher discount rates compress long-duration growth multiples more than the low-multiple cash-flow stocks found in value indices.",
+       "precedent": "In 2022, tightening drove a large value-over-growth rotation."
+      },
+      {
+       "step": "Leadership rotates away from AI and semiconductors",
+       "mechanism": "VVSM is down -19.2 over 3m and below its 200d average. Mega-cap tech is a large weight in VWCE but a small one in the value factor.",
+       "precedent": "Momentum unwinds, visible here in IS3R trending down, often hand leadership to value."
+      },
+      {
+       "step": "IS3S outperforms VWCE",
+       "mechanism": "Underweighting the falling growth leaders produces relative return even if the broad market is flat or down.",
+       "precedent": "Value held up relatively well in the tightening of 2022."
+      }
+     ],
+     "priced_in": "This is partly priced in. IS3S's 12m return of 37.4 far exceeds VWCE's 15.3, so the rotation is already well advanced. Its 3m return of -2.8 is still behind VWCE's 0.6, and it sits only 4.6 above its 200d average at rank 13, so it is not stretched.",
+     "falsified_if": [
+      "The Fed signals cuts under political pressure (N04, N05) and growth stocks rebound",
+      "Oil and commodity prices collapse, hitting the energy and materials weights in value",
+      "IS3S falls below its 200d average while VVSM recovers"
+     ],
+     "counter": "Warsh's dovish remarks pushed yields down (N09) and the euro 10y yield is lower than three months ago (D11). A dovish Fed, which the White House is demanding, would revive growth leadership. Value has also already had a large 12m run."
+    },
+    {
+     "title": "A weak euro and a hawkish Fed favour European over global equities",
+     "fund": "EUNK",
+     "horizon": "6m",
+     "probability": 0.54,
+     "trigger": "EUR/USD fell from 1.1637 a year ago to 1.088 (D12) while the Fed hiked (N07). European stocks held up during the week when US futures fell (N32, N11). Over the week EUNK returned -0.04 versus VWCE's -1.68 (D03, D01).",
+     "evidence": [
+      "D12",
+      "D03",
+      "D01",
+      "D02",
+      "N07",
+      "N32",
+      "N11",
+      "N59"
+     ],
+     "chain": [
+      {
+       "step": "Fed hikes pressure US equity multiples",
+       "mechanism": "US equity is the dominant VWCE weight and the most richly valued part of it. Higher US real rates hit it hardest, as SXR8's weekly return of -2.2 shows (D02).",
+       "precedent": "In 2022, US equities underperformed Europe in local terms during Fed tightening."
+      },
+      {
+       "step": "A weaker euro boosts European exporters' translated earnings",
+       "mechanism": "Euro depreciation from 1.1592 three months ago to 1.088 (D12) lifts foreign-currency revenues reported in euros. This shows up in earnings guidance with a lag of one or two quarters.",
+       "precedent": "European earnings revisions improved after the euro weakened in 2014 and 2015."
+      },
+      {
+       "step": "A lower-multiple, less tech-concentrated index outperforms",
+       "mechanism": "EUNK has less exposure to the derating semiconductor and AI complex, in line with the owner's Europe theme.",
+       "precedent": "European equities outperformed during the 2022 growth-to-value rotation."
+      }
+     ],
+     "priced_in": "This is moderately priced in. EUNK ranks 10 with score 65, a 3m return of 3.2 versus VWCE's 0.6, and sits 4.8 above its 200d average. It already leads, but the gap is modest and the effect of the weaker euro on earnings is not yet reported.",
+     "falsified_if": [
+      "EUR/USD rebounds above its level of three months ago on a Fed pivot",
+      "EUNK trails VWCE in euro terms over two consecutive months",
+      "The US-Europe troop or tariff dispute escalates into EU retaliation, hitting European exporters (N48, N59)"
+     ],
+     "counter": "A weaker euro mechanically raises the euro value of VWCE's large dollar holdings, which offsets Europe's local outperformance. ECB hikes and fading EU recovery funds (N12) could also slow European growth more than the US."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Sticky euro-area inflation keeps the ECB and Fed hiking while the Iran conflict keeps oil supported. Reflation persists with value and banks favoured.",
+     "probability": 0.4,
+     "evidence": [
+      "N07",
+      "N08",
+      "N10",
+      "N43",
+      "N44",
+      "N15",
+      "D13",
+      "D09"
+     ]
+    },
+    {
+     "name": "Political pressure and dovish Fed messaging soften the US policy path. The dollar's rally stalls and real assets recover.",
+     "probability": 0.25,
+     "evidence": [
+      "N04",
+      "N05",
+      "N09",
+      "D08",
+      "D12"
+     ]
+    },
+    {
+     "name": "Tightening plus trade friction trigger a growth scare. Equities fall broadly and defensives and bonds lead.",
+     "probability": 0.35,
+     "evidence": [
+      "N11",
+      "N54",
+      "N57",
+      "N59",
+      "N12",
+      "D01",
+      "D02",
+      "D06"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "A threatened US troop pullback forces Europe to buy more defence, sooner",
+     "fund": "DFEN",
+     "horizon": "3m",
+     "probability": 0.57,
+     "trigger": "Pentagon prepares to pull troops from Europe and halt Ukraine aid in a shutdown (N48), while Estonia doubts NATO readiness (N50) and Germany convenes a select ally group (N49).",
+     "evidence": [
+      "N48",
+      "N49",
+      "N50",
+      "N46",
+      "N20",
+      "N30"
+     ],
+     "chain": [
+      {
+       "step": "US commitment to European security becomes conditional on US budget politics",
+       "mechanism": "Credible withdrawal threats raise the perceived probability of a capability gap on NATO's eastern flank",
+       "precedent": "In 2025, US signals on Ukraine aid triggered rapid European rearmament announcements"
+      },
+      {
+       "step": "European governments front-load procurement and ammunition orders",
+       "mechanism": "Coalition-of-the-willing formats like the German-hosted group fast-track joint purchasing outside slow consensus processes",
+       "precedent": "After 2022, European defence order books and backlogs expanded within quarters"
+      },
+      {
+       "step": "Defence contractors get upgraded earnings visibility, lifting DFEN",
+       "mechanism": "Order intake and multi-year frameworks lead to earnings revisions that the market rewards ahead of deliveries",
+       "precedent": "European defence stocks rerated sharply in early 2025 on budget headlines"
+      }
+     ],
+     "priced_in": "Only partly. DFEN ranks 14 with a score of 57 and its trend is up. Its 12m return of 5.0 lags VWCE's 15.3, and it trades just 1.3 above its 200d average, so the market has not repriced a renewed European burden shift.",
+     "falsified_if": [
+      "The US budget passes without a shutdown and troop-withdrawal talk is dropped",
+      "DFEN falls back below its 200d average while VWCE rises",
+      "European defence budget announcements stall in Q1"
+     ],
+     "counter": "DFEN holds large US contractors that a US shutdown or a ceasefire-driven de-escalation could hurt. Headline risk may already have peaked, and a growth scare could hit cyclicals including defence."
+    },
+    {
+     "title": "ECB hikes into sticky inflation should rebuild European bank margins after the selloff",
+     "fund": "EXV1",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "Economists expect the ECB to hike on December 17 and again next quarter (N10), with the incoming president backing gradual hikes (N43). HICP sits at 3.7 (D13) and the deposit rate has risen to 2.5 from 2.25 three months ago (D09).",
+     "evidence": [
+      "N10",
+      "N43",
+      "N38",
+      "D09",
+      "D13",
+      "D11"
+     ],
+     "chain": [
+      {
+       "step": "The ECB delivers further hikes to fight inflation of 3.7",
+       "mechanism": "A higher deposit rate lifts the yield on excess reserves and the floating-rate loan books of eurozone banks",
+       "precedent": "In the 2022-2023 hiking cycle, European bank net interest income rose to record levels"
+      },
+      {
+       "step": "Deposit betas lag, so net interest margin expands",
+       "mechanism": "Banks reprice assets faster than deposits early in the cycle, and fee income stays steady while the regime is still growth-up",
+       "precedent": "Eurozone bank margins expanded through 2023 before deposit competition caught up"
+      },
+      {
+       "step": "The recent drawdown reverses as earnings revisions rise",
+       "mechanism": "EXV1 fell 10.9 over three months while 12m earnings drivers improved, a valuation gap that closes on Q4 results and guidance",
+       "precedent": "Banks led European equities in 2023 after rate-driven upgrades"
+      }
+     ],
+     "priced_in": "Little. EXV1 ranks 24 with a score of 35, its trend is down and it sits 1.1 below its 200d average after a 3m return of -10.9. That points to growth or credit fears being priced, not the margin upside from further hikes.",
+     "falsified_if": [
+      "The ECB skips the December hike or signals a pause",
+      "The 10y AAA yield keeps falling well below 3.2302 and the curve flattens further",
+      "Euro high-yield spreads widen and EUNW keeps sliding, signalling credit stress"
+     ],
+     "counter": "The 10y yield has fallen from 3.5227 to 3.2302 (D11), a flattening curve that caps margin gains. Hiking into a slowdown such as Poland's (N12) raises loan-loss risk."
+    },
+    {
+     "title": "Fed independence fears and the Iran conflict revive gold after its correction",
+     "fund": "4GLD",
+     "horizon": "3m",
+     "probability": 0.54,
+     "trigger": "Gold hit a three-week high on dovish remarks from Fed Chair Warsh (N09) amid open White House pressure for cuts (N04, N05). 4GLD rose 3.61 in the week (D08) after a 3m drop of 8.0.",
+     "evidence": [
+      "N09",
+      "N04",
+      "N05",
+      "N44",
+      "N14",
+      "N16",
+      "D08",
+      "D12"
+     ],
+     "chain": [
+      {
+       "step": "Markets question whether the Fed will keep tightening against political pressure",
+       "mechanism": "A perceived loss of central bank independence raises inflation-risk premia and lowers expected real rates",
+       "precedent": "In the 1970s and in the 2025 attacks on the Fed, gold rallied on independence concerns"
+      },
+      {
+       "step": "The 'neither peace nor war' Iran standoff keeps a tail-risk bid",
+       "mechanism": "Ongoing shipping attacks and sanctions sustain safe-haven demand and central bank reserve diversification",
+       "precedent": "Gold held a geopolitical premium during the extended Middle East tensions of 2024"
+      },
+      {
+       "step": "Euro weakness amplifies gains for a euro investor in 4GLD",
+       "mechanism": "EUR/USD fell from 1.1592 to 1.088 (D12), so dollar-priced gold earns more in euro terms if the trend persists",
+       "precedent": "Euro-denominated gold outperformed during dollar-strength phases in 2022"
+      }
+     ],
+     "priced_in": "Barely. 4GLD ranks 28 with a score of 20, its trend is down and it sits 7.7 below its 200d average after a 12m return of -3.8. Only last week's bounce hints at a turn.",
+     "falsified_if": [
+      "The Fed reaffirms further hikes and real yields climb",
+      "EUR/USD rebounds sharply above 1.1193",
+      "A US-Iran treaty removes the geopolitical premium"
+     ],
+     "counter": "The Fed just hiked and signalled more increases (N07). Rising real rates have driven gold's downtrend, so last week's bounce may be a short-covering rally inside a downtrend."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Reflation with central banks still hiking: Fed and ECB tighten into sticky euro inflation, value and real assets lead",
+     "probability": 0.45,
+     "evidence": [
+      "N07",
+      "N08",
+      "N10",
+      "N43",
+      "D09",
+      "D13",
+      "D10"
+     ]
+    },
+    {
+     "name": "Political pressure and a dovish Fed chair cap US yields, the dollar softens and long-duration growth recovers",
+     "probability": 0.3,
+     "evidence": [
+      "N04",
+      "N05",
+      "N09",
+      "D08",
+      "D11"
+     ]
+    },
+    {
+     "name": "Risk-off growth scare from tariff pushback, a US shutdown and Middle East oil shocks",
+     "probability": 0.25,
+     "evidence": [
+      "N48",
+      "N57",
+      "N54",
+      "N44",
+      "N14",
+      "D01",
+      "D05"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "A possible US troop pullback from Europe forces faster European defence procurement",
+     "fund": "DFEN",
+     "horizon": "3m",
+     "probability": 0.57,
+     "trigger": "The Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the US government shuts down (N48). Rutte is publicly defending trust in Trump after a troop threat (N46). Estonia doubts NATO readiness by 2030 (N50). Germany is convening a select group of allies (N49).",
+     "evidence": [
+      "N48",
+      "N46",
+      "N50",
+      "N49",
+      "N20",
+      "N30"
+     ],
+     "chain": [
+      {
+       "step": "A credible US troop withdrawal threat turns burden-sharing rhetoric into an operational gap for European allies",
+       "mechanism": "Front-line states and Germany front-load procurement and ammunition contracts to cover lost US capabilities, and coalitions of the willing form outside NATO consensus (N49)",
+       "precedent": "After February 2022, European governments announced emergency defence budgets within weeks, and defence equities rerated before any contracts shipped"
+      },
+      {
+       "step": "Order intake and budget headlines rise during the window when US fiscal politics are most unstable",
+       "mechanism": "Analysts raise multi-year revenue estimates for the European primes and US suppliers in the fund, and order visibility supports multiples even with central banks hiking",
+       "precedent": "US debt-ceiling and shutdown episodes have repeatedly pushed allies to state their spending intentions explicitly"
+      },
+      {
+       "step": "Defence earnings are less tied to the rate cycle and to AI-led tech than VWCE",
+       "mechanism": "In a reflation regime with Fed and ECB hikes (N07, N10), government-funded backlog is a relative hedge against de-rating of the US mega-caps that dominate VWCE (D02 is weaker than D03 this week)",
+       "precedent": "In 2022 defence stocks outperformed world equity while central banks hiked"
+      }
+     ],
+     "priced_in": "Only partly priced in. DFEN is rank 14 with score 57 and a 3m return of 7.3, but its 12m return is just 5.0 against VWCE at 15.3, and it trades only 1.3 above its 200-day average. The market has not rerated defence on this new US withdrawal risk.",
+     "falsified_if": [
+      "A US budget deal removes the shutdown and the troop-withdrawal threat, and European governments announce no new procurement",
+      "A Ukraine ceasefire framework triggers a broad defence-sector sell-off",
+      "DFEN falls back below its 200-day average while VWCE rises"
+     ],
+     "counter": "Defence budget increases have been widely known for years, so the theme may be saturated. The fund's weak 12m return suggests investors see peace-deal risk and limited margin upside, and a shutdown may be averted at the last minute, leaving the trigger without follow-through."
+    },
+    {
+     "title": "AI data centre power demand favours listed grid and infrastructure owners",
+     "fund": "IQQI",
+     "horizon": "6m",
+     "probability": 0.56,
+     "trigger": "Regulators are struggling to approve AI data-centre electricity demand (N26). AI and energy are described as co-evolving curves (N51). Samsung paid a large sum for a data-centre cooling specialist (N24). onsemi expects AI data-centre revenue to double in 2027 (N23). The regime map favours infrastructure.",
+     "evidence": [
+      "N26",
+      "N51",
+      "N24",
+      "N23",
+      "N52",
+      "D11",
+      "D13"
+     ],
+     "chain": [
+      {
+       "step": "Grid connection, not chips, becomes the binding constraint on AI capacity",
+       "mechanism": "Hyperscalers and their suppliers sign long-term power and connection agreements, and regulators approve higher regulated capex, which grows the asset base of utilities and grid operators",
+       "precedent": "Utility rate-base growth guidance was revised up in 2024 as data-centre load forecasts jumped"
+      },
+      {
+       "step": "Second-order effect: capital rotates from crowded AI hardware into the physical bottleneck",
+       "mechanism": "Semiconductor ETFs are in a downtrend (VVSM 3m is -19.2), and investors seeking AI exposure with inflation-linked, regulated cash flows buy infrastructure instead",
+       "precedent": "Infrastructure and utilities outperformed in 2024 as the AI power-demand narrative spread"
+      },
+      {
+       "step": "Inflation-linked tariffs protect real returns in a reflation regime",
+       "mechanism": "Euro HICP at 3.7 feeds indexed tariffs and toll revenues, while the euro 10y yield has fallen from 3.5227 to 3.2302 over three months, easing discount-rate pressure",
+       "precedent": "Listed infrastructure held up better than broad equity during the 2021 to 2022 inflation surge"
+      }
+     ],
+     "priced_in": "Substantially priced in. IQQI is rank 5 with score 77, a 3m return of 10.0 versus VWCE at 0.6, and sits 6.1 above its 200-day average. The edge is the persistence of the rotation, not a rerating, so I give only modest odds.",
+     "falsified_if": [
+      "Fed and ECB signal a longer hiking path, euro 10y yields climb back above their level of three months ago and IQQI underperforms VWCE",
+      "Major hyperscalers cut data-centre capex guidance",
+      "IQQI breaks below its 200-day average"
+     ],
+     "counter": "Infrastructure is bond-proxy equity. With the Fed hiking and signalling more increases (N07) and the ECB expected to hike (N10), rising real yields could de-rate it. The global fund also holds transport and utilities whose earnings link to AI load only indirectly."
+    },
+    {
+     "title": "Oversold semiconductors may rebound as AI capex guidance for next year firms",
+     "fund": "VVSM",
+     "horizon": "6m",
+     "probability": 0.52,
+     "trigger": "onsemi sees AI data-centre revenue doubling in 2027 (N23). TrendForce expects AI to keep reshaping tech in 2027 (N52). Micron is seen as a 2027 winner (N27). Meanwhile VVSM has fallen -19.2 over three months and trades -12.6 below its 200-day average.",
+     "evidence": [
+      "N23",
+      "N52",
+      "N27",
+      "N24",
+      "N07",
+      "N09"
+     ],
+     "chain": [
+      {
+       "step": "Supplier guidance for 2027 contradicts the market's capex-peak fear",
+       "mechanism": "Fresh positive estimates from power and memory suppliers suggest end demand is intact while prices have reset lower",
+       "precedent": "In mid-2024 and early 2025, semiconductor drawdowns retraced once capex guidance was reaffirmed"
+      },
+      {
+       "step": "A dovish Fed chair under political pressure limits further real-yield upside",
+       "mechanism": "Warsh's dovish remarks pulled yields lower (N09) and the White House is pushing for cuts (N04), which would ease the discount-rate drag on long-duration chip names",
+       "precedent": "Rate-relief rallies in semiconductors in late 2023"
+      }
+     ],
+     "priced_in": "The sell-off prices in a lot of bad news: rank 23, score 35, downtrend, and well below the 200-day average. But the 12m return of 38.1 shows the fund is still far above its starting point a year ago, so this is not a deep-value setup. The edge is close to none.",
+     "falsified_if": [
+      "The Fed delivers and signals further hikes that push US real yields higher",
+      "Hyperscaler or memory pricing guidance is cut",
+      "VVSM keeps making new three-month lows"
+     ],
+     "counter": "Trend and momentum are negative, and the Fed is still hiking (N07, N08). Neuromorphic and alternative chip architectures (N22) plus China export surges and tariff pushback (N57) add risk, so trend-following says to stay away."
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "new:EXV1": {
+   "key": "new:EXV1",
+   "verdict": "keep",
+   "probability": 0.52,
+   "counter": "EXV1 fell -10.9 over 3m while ECB hikes were already being priced (N10, N43). The market is therefore discounting credit or growth risk, not missing a margin story. The euro 10y yield fell from 3.5227 to 3.2302 (D11) while the deposit rate rose to 2.5 (D09). That flattens the curve and caps net interest margin gains. Fading EU recovery funding (N12) and HICP falling from 4.0 to 3.7 (D13) could also make the hike path shorter than the thesis assumes. The base rate of 0.59 is the main support, but trend and score (rank 24, score 35) argue for trimming toward a coin flip.",
+   "evidence": [
+    "N10",
+    "N43",
+    "D09",
+    "D11",
+    "D13",
+    "N12"
+   ],
+   "title_en": "Renewed ECB hikes may lift European bank margins after their sharp pullback",
+   "title_nl": "Nieuwe renteverhogingen van de ECB kunnen de marges van Europese banken herstellen",
+   "nl": {
+    "trigger": "Economen verwachten dat de ECB op 17 december en volgend kwartaal de rente verhoogt (N10). De depositorente steeg in een jaar van 2,0 naar 2,5 en de inflatie is 3,7.",
+    "chain": [
+     "De ECB verhoogt opnieuw de rente omdat de inflatie ruim boven het doel ligt.",
+     "Een hogere korte rente vergroot de rentemarge van banken.",
+     "Na de forse daling halen Europese bankaandelen hun achterstand op de wereldindex in."
+    ],
+    "priced_in": "Weinig. EXV1 daalde -10,9 in 3 maanden, tegen 0,6 voor VWCE, en staat -1,1 onder het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De ECB houdt de rente op 17 december gelijk of kondigt een pauze aan.",
+     "De Europese 10-jaarsrente blijft hard dalen terwijl hoogrentende bedrijfsobligaties (EUNW) verder wegzakken.",
+     "EXV1 zet na de ECB-vergadering een nieuw dieptepunt over 3 maanden."
+    ],
+    "counter": "Banken daalden terwijl de renteverhogingen al werden ingeprijsd. De markt vreest dus kredietverliezen of groeivertraging. De lange rente daalde van 3,5227 naar 3,2302 terwijl de korte rente steeg. Die vlakkere rentecurve beperkt de margewinst."
+   }
+  },
+  "new:IS3S": {
+   "key": "new:IS3S",
+   "verdict": "keep",
+   "probability": 0.51,
+   "counter": "The rotation is largely done: IS3S's 12m return is 37.4 against VWCE's 15.3. Its 3m return of -2.8 already trails VWCE's 0.6 even with the Fed hiking (N07), so the tightening signal is not translating into relative gains. Warsh's dovish remarks pushed yields down (N09) and the White House is demanding cuts (N04, N05). The euro 10y yield is below its level of three months ago (D11). Any pivot would revive growth leadership. Gold's weekly jump of 3.61 (D08) hints that markets are betting on easier policy, not harder.",
+   "evidence": [
+    "N07",
+    "N09",
+    "N04",
+    "N05",
+    "D11",
+    "D08",
+    "D01"
+   ],
+   "title_en": "Value stocks may beat the world index while central banks keep tightening",
+   "title_nl": "Waardeaandelen kunnen de wereldindex verslaan zolang centrale banken de rente verhogen",
+   "nl": {
+    "trigger": "De Fed verhoogde de rente opnieuw en kondigde meer verhogingen aan (N07, N08). De ECB volgt naar verwachting (N10). Chipaandelen en de Nasdaq zitten in een dalende trend.",
+    "chain": [
+     "De rente stijgt aan beide kanten van de Atlantische Oceaan terwijl de inflatie hoog blijft.",
+     "Een hogere rente drukt de waardering van groeiaandelen harder dan die van goedkope waardeaandelen.",
+     "Doordat IS3S weinig grote techaandelen bevat, presteert het beter dan VWCE."
+    ],
+    "priced_in": "Deels. Het rendement over 12 maanden is 37,4 tegen 15,3 voor VWCE, maar over 3 maanden is het -2,8 tegen 0,6.",
+    "falsified_if": [
+     "De Fed kondigt onder politieke druk renteverlagingen aan en groeiaandelen herstellen.",
+     "Olie- en grondstofprijzen storten in, wat de energie- en materiaalbedrijven in de index raakt.",
+     "IS3S zakt onder het 200-daags gemiddelde terwijl VVSM herstelt."
+    ],
+    "counter": "De rotatie naar waarde is al ver gevorderd. Bovendien bleef IS3S de afgelopen 3 maanden achter, ondanks de renteverhogingen. Een mildere Fed onder druk van het Witte Huis zou groeiaandelen weer laten leiden."
+   }
+  },
+  "new:EUNK": {
+   "key": "new:EUNK",
+   "verdict": "drop",
+   "probability": 0.43,
+   "counter": "The outside view is poor: EUNK beat VWCE over 6m only at a base rate of 0.37. A weaker euro (1.1637 to 1.088, D12) mechanically lifts the euro value of VWCE's large dollar holdings, which offsets most of Europe's local edge. One good week (-0.04 vs -1.68) is noise. ECB hikes expected on December 17 and next quarter (N10) tighten European financial conditions directly. Fading EU recovery funds (N12) and the US troop and budget dispute (N48) plus the EU 'kill switch' trade tool (N59) add downside risk for exporters. The 3m lead of 3.2 vs 0.6 is modest.",
+   "evidence": [
+    "D12",
+    "D03",
+    "D01",
+    "N10",
+    "N12",
+    "N48",
+    "N59"
+   ],
+   "title_en": "A weak euro and a hawkish Fed may favour European over global equities",
+   "title_nl": "Een zwakke euro en een strenge Fed kunnen Europese aandelen bevoordelen",
+   "nl": {
+    "trigger": "De euro daalde in een jaar van 1,1637 naar 1,088 dollar terwijl de Fed de rente verhoogde. Vorige week rendeerde EUNK -0,04 tegen -1,68 voor VWCE.",
+    "chain": [
+     "Renteverhogingen van de Fed drukken vooral de dure Amerikaanse aandelen.",
+     "Een zwakkere euro verhoogt de omgerekende winst van Europese exporteurs.",
+     "Een goedkopere index met minder techaandelen doet het beter dan de wereldindex."
+    ],
+    "priced_in": "Matig. EUNK leidt over 3 maanden met 3,2 tegen 0,6 voor VWCE en staat 4,8 boven het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De euro stijgt boven het niveau van drie maanden geleden door een ommezwaai van de Fed.",
+     "EUNK blijft twee maanden op rij achter bij VWCE in euro's.",
+     "Het conflict tussen de VS en Europa over troepen of handel escaleert en raakt Europese exporteurs."
+    ],
+    "counter": "Historisch versloeg EUNK de wereldindex maar in een minderheid van de periodes. Een zwakke euro maakt de dollarbeleggingen in VWCE juist meer waard. Renteverhogingen van de ECB en wegvallende EU-steun remmen de Europese groei."
+   }
+  },
+  "new:DFEN": {
+   "key": "new:DFEN",
+   "verdict": "keep",
+   "probability": 0.6,
+   "counter": "The troop and aid threat is conditional on a US shutdown (N48). If the budget passes, the trigger evaporates, and NATO's Rutte already signals trust in Trump (N46). DFEN holds large US contractors that a shutdown would hurt directly. Its 12m return of 5.0 against VWCE's 15.3 shows that defence headlines have repeatedly failed to translate into relative gains this year. At only 1.3 above its 200d average the uptrend is fragile. The base rate of 0.68 is the strongest argument for, so I trim rather than drop.",
+   "evidence": [
+    "N48",
+    "N46",
+    "N49",
+    "N50",
+    "D01"
+   ],
+   "title_en": "A threatened US troop pullback may speed up European defence spending",
+   "title_nl": "Een dreigende Amerikaanse terugtrekking kan Europese defensie-uitgaven versnellen",
+   "nl": {
+    "trigger": "Het Pentagon bereidt zich voor op het terugtrekken van troepen uit Europa en het stoppen van steun aan Oekraïne bij een Amerikaanse overheidssluiting (N48). Estland twijfelt aan de paraatheid van de NAVO (N50).",
+    "chain": [
+     "Amerikaanse steun aan Europa wordt afhankelijk van de Amerikaanse begrotingspolitiek.",
+     "Europese regeringen vervroegen bestellingen van wapens en munitie.",
+     "Defensiebedrijven krijgen meer zicht op hun winst, wat DFEN omhoog stuwt."
+    ],
+    "priced_in": "Deels. DFEN rendeerde 5,0 over 12 maanden tegen 15,3 voor VWCE en staat slechts 1,3 boven het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De Amerikaanse begroting wordt aangenomen zonder sluiting en het gepraat over terugtrekking verdwijnt.",
+     "DFEN zakt onder het 200-daags gemiddelde terwijl VWCE stijgt.",
+     "Nieuwe Europese defensiebegrotingen blijven in het eerste kwartaal uit."
+    ],
+    "counter": "De dreiging geldt alleen bij een overheidssluiting en kan snel verdwijnen. DFEN bevat ook grote Amerikaanse defensiebedrijven die bij een sluiting juist geraakt worden. Eerdere defensiekoppen leverden dit jaar weinig extra rendement op."
+   }
+  },
+  "new:4GLD": {
+   "key": "new:4GLD",
+   "verdict": "drop",
+   "probability": 0.48,
+   "counter": "The Fed has just hiked and signalled more increases (N07, N08), which contradicts the independence story on the hard data. 4GLD is in a downtrend, 7.7 below its 200d average, with a 3m return of -7.6 and 12m return of -3.8. A single weekly bounce of 3.61 (D08) inside a downtrend is weak evidence. Goldman says Gulf oil exports are adapting to shipping attacks (N16), which erodes the geopolitical premium. The euro has already fallen to 1.088 (D12), so further currency tailwind needs more euro weakness despite the ECB hiking (N10). These points offset the 0.57 base rate.",
+   "evidence": [
+    "N07",
+    "N08",
+    "D08",
+    "N16",
+    "D12",
+    "N10",
+    "N09"
+   ],
+   "title_en": "Fed independence worries and Iran tensions may revive gold after its correction",
+   "title_nl": "Zorgen over de onafhankelijkheid van de Fed en Iran kunnen goud nieuw leven inblazen",
+   "nl": {
+    "trigger": "Goud bereikte een hoogste punt in drie weken na milde uitspraken van Fed-voorzitter Warsh (N09), terwijl het Witte Huis openlijk aandringt op renteverlagingen (N04, N05). 4GLD steeg 3,61 in een week na een daling van 8,0 over 3 maanden.",
+    "chain": [
+     "Beleggers betwijfelen of de Fed onder politieke druk blijft verkrappen.",
+     "Het slepende conflict met Iran houdt de vraag naar een veilige haven in stand.",
+     "Een zwakkere euro vergroot de winst op goud voor een belegger in euro's."
+    ],
+    "priced_in": "Nauwelijks. 4GLD staat op plaats 28 met een dalende trend en 7,7 onder het 200-daags gemiddelde.",
+    "falsified_if": [
+     "De Fed bevestigt verdere renteverhogingen en de reële rente stijgt.",
+     "De euro herstelt fors tot boven 1,1193 dollar.",
+     "Een verdrag tussen de VS en Iran neemt de geopolitieke premie weg."
+    ],
+    "counter": "De Fed verhoogde net de rente en kondigde meer verhogingen aan, wat de onafhankelijkheidszorg tegenspreekt. De trend is dalend, en een week herstel binnen een dalende trend zegt weinig. De Golfstaten passen hun olie-export aan de aanvallen aan, wat de risicopremie verkleint."
+   }
+  },
+  "new:IQQI": {
+   "key": "new:IQQI",
+   "verdict": "drop",
+   "probability": 0.42,
+   "counter": "The base rate is only 0.33 over 6m and the thesis gives no hard data that changes it. The AI power link is mostly headlines about other companies (N23, N24) and Alberta approval issues (N26), not earnings of the transport and utility holdings in IQQI. Infrastructure is a bond-proxy equity. With the Fed hiking and signalling more increases (N07) and the ECB expected to hike on December 17 and next quarter (N10), real yields can rise and de-rate it. After a 3m return of 10.0 against VWCE's 0.6, it already carries the rotation, so mean reversion is a real risk.",
+   "evidence": [
+    "N07",
+    "N10",
+    "N26",
+    "N23",
+    "N24",
+    "D11",
+    "D01"
+   ],
+   "title_en": "AI power demand may favour listed grid and infrastructure owners",
+   "title_nl": "De stroomvraag van AI kan beursgenoteerde netbeheerders en infrastructuur bevoordelen",
+   "nl": {
+    "trigger": "Toezichthouders worstelen met de stroomvraag van AI-datacenters (N26). Onsemi verwacht dat zijn AI-datacenteromzet in 2027 verdubbelt (N23). De reflatie-indeling bevoordeelt infrastructuur.",
+    "chain": [
+     "Een netaansluiting, niet de chip, wordt de bottleneck voor AI-capaciteit.",
+     "Beleggers verschuiven van overvolle chipaandelen naar de fysieke bottleneck.",
+     "Aan inflatie gekoppelde tarieven beschermen het reële rendement bij reflatie."
+    ],
+    "priced_in": "Grotendeels. IQQI rendeerde 10,0 over 3 maanden tegen 0,6 voor VWCE en staat 6,1 boven het 200-daags gemiddelde.",
+    "falsified_if": [
+     "Fed en ECB kondigen een langere reeks renteverhogingen aan, de Europese 10-jaarsrente stijgt weer boven het niveau van drie maanden geleden en IQQI blijft achter bij VWCE.",
+     "Grote clouddiensten verlagen hun investeringsplannen voor datacenters.",
+     "IQQI zakt onder het 200-daags gemiddelde."
+    ],
+    "counter": "Infrastructuur gedraagt zich als een obligatie en lijdt onder stijgende rente, en zowel de Fed als de ECB verhogen de rente. Het fonds bevat vooral transport en nutsbedrijven met weinig directe AI-omzet. Historisch versloeg het de wereldindex zelden over 6 maanden."
+   }
+  },
+  "new:VVSM": {
+   "key": "new:VVSM",
+   "verdict": "keep",
+   "probability": 0.52,
+   "counter": "VVSM is in a clear downtrend: 3m -19.2, 12.6 below its 200d average, rank 23. The momentum factor fund IS3R is also falling, so trend-followers keep selling. The Fed is still hiking and signals more (N07, N08), so the dovish hope (N09) rests on political pressure, not policy. The positive 2027 headlines come from suppliers and promotional pieces (N23, N27) rather than hyperscaler capex. China's export surge and US tariff pushback (N57) add supply-chain risk. The 0.63 base rate keeps this near a coin flip rather than below it.",
+   "evidence": [
+    "N07",
+    "N08",
+    "N09",
+    "N23",
+    "N27",
+    "N57",
+    "N22"
+   ],
+   "title_en": "Oversold semiconductors may rebound as next year's AI investment guidance firms",
+   "title_nl": "Sterk gedaalde chipaandelen kunnen herstellen als AI-investeringsplannen voor volgend jaar overeind blijven",
+   "nl": {
+    "trigger": "Onsemi verwacht dat zijn AI-datacenteromzet in 2027 verdubbelt (N23) en TrendForce ziet AI de techsector blijven hervormen (N52). VVSM daalde -19,2 in 3 maanden en staat -12,6 onder het 200-daags gemiddelde.",
+    "chain": [
+     "Verwachtingen van toeleveranciers voor 2027 weerspreken de angst dat de AI-investeringen hun piek hebben bereikt.",
+     "Een mildere Fed-voorzitter onder politieke druk beperkt een verdere stijging van de reële rente."
+    ],
+    "priced_in": "Veel slecht nieuws zit in de koers, maar het rendement over 12 maanden van 38,1 laat zien dat dit geen koopje is.",
+    "falsified_if": [
+     "De Fed verhoogt de rente en kondigt meer verhogingen aan, waardoor de Amerikaanse reële rente stijgt.",
+     "Grote clouddiensten verlagen hun investeringsplannen of geheugenproducenten verlagen hun prijsverwachtingen.",
+     "VVSM blijft nieuwe dieptepunten over 3 maanden zetten."
+    ],
+    "counter": "De trend is duidelijk dalend en de Fed blijft de rente verhogen. Het positieve nieuws komt van toeleveranciers en wervende stukken, niet van de grote kopers van chips. Handelsspanningen met China vormen een extra risico."
+   }
+  }
+ },
+ "scenarios": [
+  [
+   {
+    "name": "Synchronised tightening: the Fed has hiked and signals more, the ECB hikes on December 17 and again next quarter, and euro inflation stays high",
+    "probability": 0.45,
+    "evidence": [
+     "N07",
+     "N08",
+     "N10",
+     "N43",
+     "N38",
+     "D09",
+     "D13"
+    ]
+   },
+   {
+    "name": "Fed softens under political pressure: dovish Warsh remarks and White House demands for cuts weaken the dollar and lower yields",
+    "probability": 0.3,
+    "evidence": [
+     "N04",
+     "N05",
+     "N09",
+     "D08",
+     "D11"
+    ]
+   },
+   {
+    "name": "Growth and risk-off shock: the Iran war, oil sanctions, the Pentagon's Europe threat and China trade friction hit global equities",
+    "probability": 0.25,
+    "evidence": [
+     "N14",
+     "N44",
+     "N48",
+     "N54",
+     "N57",
+     "D01",
+     "D05"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Sticky euro-area inflation keeps the ECB and Fed hiking while the Iran conflict keeps oil supported. Reflation persists with value and banks favoured.",
+    "probability": 0.4,
+    "evidence": [
+     "N07",
+     "N08",
+     "N10",
+     "N43",
+     "N44",
+     "N15",
+     "D13",
+     "D09"
+    ]
+   },
+   {
+    "name": "Political pressure and dovish Fed messaging soften the US policy path. The dollar's rally stalls and real assets recover.",
+    "probability": 0.25,
+    "evidence": [
+     "N04",
+     "N05",
+     "N09",
+     "D08",
+     "D12"
+    ]
+   },
+   {
+    "name": "Tightening plus trade friction trigger a growth scare. Equities fall broadly and defensives and bonds lead.",
+    "probability": 0.35,
+    "evidence": [
+     "N11",
+     "N54",
+     "N57",
+     "N59",
+     "N12",
+     "D01",
+     "D02",
+     "D06"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Reflation with central banks still hiking: Fed and ECB tighten into sticky euro inflation, value and real assets lead",
+    "probability": 0.45,
+    "evidence": [
+     "N07",
+     "N08",
+     "N10",
+     "N43",
+     "D09",
+     "D13",
+     "D10"
+    ]
+   },
+   {
+    "name": "Political pressure and a dovish Fed chair cap US yields, the dollar softens and long-duration growth recovers",
+    "probability": 0.3,
+    "evidence": [
+     "N04",
+     "N05",
+     "N09",
+     "D08",
+     "D11"
+    ]
+   },
+   {
+    "name": "Risk-off growth scare from tariff pushback, a US shutdown and Middle East oil shocks",
+    "probability": 0.25,
+    "evidence": [
+     "N48",
+     "N57",
+     "N54",
+     "N44",
+     "N14",
+     "D01",
+     "D05"
+    ]
+   }
+  ]
+ ],
+ "rejected": []
+}
