@@ -10,7 +10,7 @@ every number in that commentary must already exist in the computed facts.
 
 ## The weekly cycle
 
-`.github/workflows/v2-weekly.yml` runs every **Thursday 05:00 UTC** on
+`.github/workflows/v2-weekly.yml` runs every **Wednesday 22:23 UTC** (backup Thursday 02:23 UTC) on
 **Wednesday's** closing prices (`python -m v2.run_weekly`):
 
 1. **Prices** – daily EUR closes for the universe (Yahoo) → `state/prices.csv`.
