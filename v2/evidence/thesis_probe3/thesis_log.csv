@@ -1,0 +1,10 @@
+date,event,id,fund,horizon,probability,detail
+2026-12-09,new,T001,DFEN,3m,0.6,A threatened US troop pullback may speed up European defence spending
+2026-12-09,new,T002,EXV1,3m,0.52,Renewed ECB hikes may lift European bank margins after their sharp pullback
+2026-12-09,rejected,T003,VVSM,6m,0.52,"red team: VVSM is in a clear downtrend: 3m -19.2, 12.6 below its 200d average, rank 23. The momentum factor fund IS3R is also falling, so trend-followers keep selling. The Fed is still hiking and signals more ("
+2026-12-09,rejected,T004,IS3S,3m,0.51,"red team: The rotation is largely done: IS3S's 12m return is 37.4 against VWCE's 15.3. Its 3m return of -2.8 already trails VWCE's 0.6 even with the Fed hiking (N07), so the tightening signal is not translating"
+2026-12-09,rejected,T005,4GLD,3m,0.48,"red team: The Fed has just hiked and signalled more increases (N07, N08), which contradicts the independence story on the hard data. 4GLD is in a downtrend, 7.7 below its 200d average, with a 3m return of -7.6 "
+2026-12-09,rejected,T006,EUNK,6m,0.43,"red team: The outside view is poor: EUNK beat VWCE over 6m only at a base rate of 0.37. A weaker euro (1.1637 to 1.088, D12) mechanically lifts the euro value of VWCE's large dollar holdings, which offsets most"
+2026-12-09,rejected,T007,IQQI,6m,0.42,"red team: The base rate is only 0.33 over 6m and the thesis gives no hard data that changes it. The AI power link is mostly headlines about other companies (N23, N24) and Alberta approval issues (N26), not earn"
+2026-12-09,active,T001,DFEN,3m,0.6,
+2026-12-09,active,T002,EXV1,3m,0.52,
