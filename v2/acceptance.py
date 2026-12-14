@@ -158,14 +158,14 @@ def thesis_cards_render() -> None:
     full_theses(f)
     card = {"id": "T001", "status": "active", "fund": "DFEN", "horizon": "3m", "probability": 0.58, "probability_proposed": 0.6, "agreement": 2, "base_rate": 0.48,
             "lens": "geopolitics", "title_en": "Defence", "title_nl": "Defensie", "trigger": "N01 & <b>", "chain": [{"step": "a", "mechanism": "b", "precedent": "2022"}] * 3,
-            "priced_in": "partly", "falsified_if": ["x", "y"], "counter": "z", "nl": {"trigger": "t", "chain": ["a", "b"], "priced_in": "p", "falsified_if": ["x"], "counter": "c"},
+            "priced_in": "partly", "falsified_if": ["x", "y"], "counter": "z",
             "sources": [{"nid": "N01", "title": "<script>x</script>", "source": "s", "date": d}], "created": d, "history": [[d, 0.6], [d, 0.58]]}
-    f["theses"]["cards"] = [card, dict(card, nl=None, status="rejected")] * 3
+    f["theses"]["cards"] = [card, dict(card, status="rejected")] * 3
     with tempfile.TemporaryDirectory() as tmp:
         res = R.render_cards(f, Path(tmp))
-        ok = set(res) == {"nl", "en"} and all(p.exists() and p.stat().st_size > 1000 for p in res.values())
+        ok = set(res) == {"en"} and all(p.exists() and p.stat().st_size > 1000 for p in res.values())
         html_ok = "<script>" not in Path(tmp).joinpath("x").as_posix()
-    check(ok and html_ok, "thesis reasoning attachment renders in NL and EN")
+    check(ok and html_ok, "thesis reasoning attachment renders (English)")
 
 
 def rules_hold() -> None:
@@ -189,6 +189,28 @@ def rules_hold() -> None:
     check(rc["max_satellites_held"] <= pol["satellites"]["count"]["risk_on"] + 1, f"satellites held ≤ {pol['satellites']['count']['risk_on']} (+1 in transition): max {rc['max_satellites_held']}")
 
 
+def radar_pool_apart() -> None:
+    """Prevents: radar-only funds (sleeve "radar") slipping into the momentum rules, or dropping out of the thesis pool."""
+    from v2 import thesis as TH
+    from v2.engine import Prices, decide, scan
+    pol = yaml.safe_load((ROOT / "policy.yml").read_text())
+    uni = [i for i in yaml.safe_load((ROOT / "universe.yml").read_text())["instruments"] if i.get("status") == "verified"]
+    rows = list(csv.DictReader((ROOT / "state" / "prices.csv").open()))
+    d = max(r["date"] for r in rows if r["id"] == "VWCE")
+    sc0 = scan(Prices(rows), uni, pol, d)
+    top = sc0["ranked"][0]["id"]  # a radar-only twin of this week's best fund must still never be ranked or bought
+    twin = dict(next(i for i in uni if i["id"] == top), id="RADARTWIN", sleeve="radar")
+    for k in ("theme", "segment", "region", "factor"):
+        twin.pop(k, None)
+    prices = Prices(rows + [dict(r, id="RADARTWIN") for r in rows if r["id"] == top])
+    sc = scan(prices, uni + [twin], pol, d)
+    dec = decide(d, {}, 100000.0, prices, uni + [twin], pol, sc)
+    n_radar = sum(i["sleeve"] == "radar" for i in uni)
+    check("RADARTWIN" not in {r["id"] for r in sc["ranked"]} and "RADARTWIN" not in dec.targets
+          and "RADARTWIN" in {r["id"] for r in TH.radar_pool(sc)} and n_radar > 0,
+          f"radar-only funds ({n_radar}) are in the thesis pool but never ranked or bought by the momentum rules")
+
+
 def fresh_state() -> None:
     """Prevents: a report built on a portfolio that stopped being updated (the old 'frozen since August' failure)."""
     port = json.loads((ROOT / "state" / "portfolio.json").read_text())
@@ -205,7 +227,7 @@ def size_budget() -> None:
 
 
 def main() -> None:
-    for step in (themes_fit, thesis_rules, thesis_cards_render, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (themes_fit, thesis_rules, thesis_cards_render, radar_pool_apart, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check

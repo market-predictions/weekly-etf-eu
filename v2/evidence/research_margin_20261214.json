@@ -1,0 +1,139 @@
+{
+ "design": "Faster switching: does a lower replacement margin add alpha? (fixed 2026-12-14, before any result)\n\nQuestion (owner, 2026-12-14): switch satellites faster. Today a newcomer must beat the weakest holding by 25 score\npoints, which with a top holding near 90-100 means swaps happen almost only on a trend break.\nVariants (only the switching rules change; everything else is policy.yml as merged on 2026-12-14):\n  M25        current: margin 25, a holding stays while in the top 15\n  M20, M15, M10, M5   margin 20 / 15 / 10 / 5, top 15\n  M15-top10  margin 15 and a holding stays only while in the top 10 (hold_buffer_rank_multiple 2)\nSame method as research.py: one weekly run from 2016-01-06, EUR 100k cash, 0.10% cost per trade, max 2 fund changes a week;\ndesign period 2016-2021, test period 2022-2026; alpha = return minus an IWDA/EUNH mix with the same volatility.\nDecision rule: a variant replaces M25 only if its alpha is higher than M25's in BOTH periods and its largest fall is\nat most 2 points worse in both. Among those, the one with the highest design-period alpha is chosen; the test period\nis reported for every variant, chosen or not. If none qualifies, the margin stays at 25.\nCaveat: the universe was chosen in November 2026 and many theme funds exist only since 2018-2021 (hindsight bias).\n",
+ "results": {
+  "M25": {
+   "design 2016-21": {
+    "ann": 8.66,
+    "vol": 10.12,
+    "mdd": -23.4,
+    "mix_eq": 62,
+    "mix_ann": 8.99,
+    "mix_mdd": -22.3,
+    "alpha": -0.33,
+    "changes_per_year": 29.6
+   },
+   "test 2022-26": {
+    "ann": 9.31,
+    "vol": 10.95,
+    "mdd": -15.9,
+    "mix_eq": 78,
+    "mix_ann": 7.66,
+    "mix_mdd": -17.3,
+    "alpha": 1.65,
+    "changes_per_year": 30.1
+   }
+  },
+  "M20": {
+   "design 2016-21": {
+    "ann": 8.82,
+    "vol": 10.14,
+    "mdd": -23.4,
+    "mix_eq": 63,
+    "mix_ann": 9.01,
+    "mix_mdd": -22.3,
+    "alpha": -0.19,
+    "changes_per_year": 31.9
+   },
+   "test 2022-26": {
+    "ann": 8.77,
+    "vol": 10.82,
+    "mdd": -16.7,
+    "mix_eq": 77,
+    "mix_ann": 7.47,
+    "mix_mdd": -17.0,
+    "alpha": 1.3,
+    "changes_per_year": 35.1
+   }
+  },
+  "M15": {
+   "design 2016-21": {
+    "ann": 9.25,
+    "vol": 10.16,
+    "mdd": -23.7,
+    "mix_eq": 63,
+    "mix_ann": 9.02,
+    "mix_mdd": -22.4,
+    "alpha": 0.23,
+    "changes_per_year": 35.0
+   },
+   "test 2022-26": {
+    "ann": 8.7,
+    "vol": 10.9,
+    "mdd": -17.1,
+    "mix_eq": 78,
+    "mix_ann": 7.59,
+    "mix_mdd": -17.2,
+    "alpha": 1.11,
+    "changes_per_year": 40.4
+   }
+  },
+  "M10": {
+   "design 2016-21": {
+    "ann": 9.05,
+    "vol": 10.14,
+    "mdd": -23.8,
+    "mix_eq": 63,
+    "mix_ann": 9.01,
+    "mix_mdd": -22.3,
+    "alpha": 0.04,
+    "changes_per_year": 45.3
+   },
+   "test 2022-26": {
+    "ann": 8.88,
+    "vol": 10.89,
+    "mdd": -16.8,
+    "mix_eq": 78,
+    "mix_ann": 7.57,
+    "mix_mdd": -17.1,
+    "alpha": 1.31,
+    "changes_per_year": 47.8
+   }
+  },
+  "M5": {
+   "design 2016-21": {
+    "ann": 8.82,
+    "vol": 10.19,
+    "mdd": -23.7,
+    "mix_eq": 63,
+    "mix_ann": 9.05,
+    "mix_mdd": -22.4,
+    "alpha": -0.23,
+    "changes_per_year": 54.4
+   },
+   "test 2022-26": {
+    "ann": 8.24,
+    "vol": 11.01,
+    "mdd": -16.8,
+    "mix_eq": 79,
+    "mix_ann": 7.74,
+    "mix_mdd": -17.4,
+    "alpha": 0.5,
+    "changes_per_year": 56.5
+   }
+  },
+  "M15-top10": {
+   "design 2016-21": {
+    "ann": 9.14,
+    "vol": 10.14,
+    "mdd": -23.7,
+    "mix_eq": 63,
+    "mix_ann": 9.01,
+    "mix_mdd": -22.3,
+    "alpha": 0.13,
+    "changes_per_year": 35.6
+   },
+   "test 2022-26": {
+    "ann": 8.84,
+    "vol": 10.8,
+    "mdd": -17.2,
+    "mix_eq": 77,
+    "mix_ann": 7.45,
+    "mix_mdd": -17.0,
+    "alpha": 1.39,
+    "changes_per_year": 40.8
+   }
+  }
+ },
+ "qualifying": [],
+ "chosen": "M25"
+}

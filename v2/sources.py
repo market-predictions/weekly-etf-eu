@@ -30,6 +30,7 @@ class SourceResult:
     source: str
     symbol: str
     closes: dict[str, float] = field(default_factory=dict)
+    adj: dict[str, float] = field(default_factory=dict)  # Yahoo only: dividend-adjusted closes (total return)
     currency: str | None = None
     exchange: str | None = None
     name: str | None = None
@@ -63,7 +64,7 @@ def yahoo(ticker: str, exchange: str, start: date, end: date) -> SourceResult:
     last_exc = None
     for host in ("query1", "query2"):
         try:
-            r = _get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{sym}", period1=p1, period2=p2, interval="1d")
+            r = _get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{sym}", period1=p1, period2=p2, interval="1d", events="div,split")
             if r.status_code != 200:
                 last_exc = f"http_{r.status_code}"
                 continue
@@ -84,6 +85,10 @@ def yahoo(ticker: str, exchange: str, start: date, end: date) -> SourceResult:
                     continue
                 d = datetime.fromtimestamp(t + tz_offset, tz=timezone.utc).date().isoformat()
                 res.closes[d] = float(v)
+            adj = (((c.get("indicators") or {}).get("adjclose") or [{}])[0] or {}).get("adjclose") or []
+            for t, v in zip(ts, adj):
+                if v is not None:
+                    res.adj[datetime.fromtimestamp(t + tz_offset, tz=timezone.utc).date().isoformat()] = float(v)
             # Yahoo often leaves the latest daily bar's close empty (seen 2026-11-19 on Xetra lines) while
             # meta.regularMarketPrice already holds that day's final close. Use it only once the regular
             # session of that day has ended, so an intraday price never becomes a close.

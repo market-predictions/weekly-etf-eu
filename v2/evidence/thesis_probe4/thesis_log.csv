@@ -1,0 +1,9 @@
+date,event,id,fund,horizon,probability,detail
+2026-12-09,new,T001,DFEN,6m,0.6,The threat of American troop withdrawal speeds up European defence spending.
+2026-12-09,new,T002,EXH1,3m,0.52,European oil majors gain from the Iran supply squeeze and a weak euro.
+2026-12-09,rejected,T003,4GLD,3m,0.5,"red team: The Fed actually hiked and signals more increases (N06, N08), which is a headwind for gold. 4GLD remains in a downtrend, 7.7 below its 200-day average, with score 20. The weekly bounce of 3.61 rests o"
+2026-12-09,rejected,T004,EXH5,3m,0.49,"red team: EXH5 sits 11.1 above its 200-day average and is up 20.8 over twelve months, so the rate story looks largely priced. Inflation eased from 4.0 to 3.7 (D13). The AAA 10-year yield fell from 3.5227 to 3.2"
+2026-12-09,rejected,T005,XDWI,6m,0.46,"red team: Broad industrials are cyclical, and both the Fed (N08) and the ECB (N10) are tightening into a slowdown (N12). The AI power exposure is diluted by aerospace, transport and machinery names. Electrifica"
+2026-12-09,rejected,T006,EUNK,3m,0.45,"red team: The euro slid from 1.1592 to 1.088 while the Fed hiked and signalled more increases (N08), so the rate gap is not clearly turning in the euro's favour. The energy shock weighs more on Europe (N39), an"
+2026-12-09,active,T001,DFEN,6m,0.6,
+2026-12-09,active,T002,EXH1,3m,0.52,

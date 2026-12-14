@@ -23,8 +23,8 @@ parameters:
   max_news_items: 60
   max_news_age_days: 10
 
-# What a probability means (the thing that is scored): the chance that the fund's price return beats
-# VWCE's over the thesis horizon, measured from the Wednesday close on which the thesis was made.
+# What a probability means (the thing that is scored): the chance that the fund's total return (dividends
+# included, v2/state/prices_tr.csv; owner 2026-12-14) beats VWCE's over the thesis horizon, measured from the Wednesday close on which the thesis was made.
 # Every thesis is scored at its horizon, also when it was dropped or refuted earlier (no escape from scoring).
 # Decision rule that the pilot tests (fixed in advance; applied only to the shadow portfolio until the owner decides):
 # weight of an active thesis = its edge (probability - 0.5), normalised over the active theses. If the pilot succeeds,

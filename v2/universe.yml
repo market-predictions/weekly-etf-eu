@@ -16,6 +16,8 @@
 #   satellite  = competes for 3–6 slots, max 10% each
 #   defensive  = destination of the defensive switch
 #   reference  = shown for context only; never bought (overlaps the core)
+#   radar      = only for the opportunity radar (Claude theses + shadow portfolio); never ranked or bought by
+#                the momentum rules (owner 2026-12-14, after v2/evidence/research_broaden_20261214.json)
 #
 # Policy decisions captured here:
 #   - ETCs (gold, commodities) allowed (decision 2026-11-14)
@@ -87,3 +89,37 @@ instruments:
   - {id: 4GLD, name: Xetra-Gold ETC, isin: DE000A0S9GB0, exchange: Xetra, currency: EUR, asset_class: commodity, segment: gold, instrument_type: ETC, sleeve: satellite, status: verified}
   - {id: CMOD, name: "Broad commodities UCITS ETF (instrument to select)", isin: null, exchange: null, currency: EUR, asset_class: commodity, segment: broad_commodities, sleeve: satellite, status: isin_tbd}
   - {id: IQQ6, name: iShares Developed Markets Property Yield UCITS ETF, isin: IE00B1FZS350, exchange: Xetra, currency: EUR, asset_class: real_estate, segment: global_listed_property, sleeve: satellite, status: verified}
+
+  # ── Radar only: sectors and regions Claude may use for theses (checked 2026-12-14, v2/evidence/probe_broad_20261214.json) ──
+  - {id: XDW0, name: Xtrackers MSCI World Energy UCITS ETF 1C, isin: IE00BM67HM91, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_energy, sleeve: radar, status: verified}
+  - {id: XDWM, name: Xtrackers MSCI World Materials UCITS ETF 1C, isin: IE00BM67HS53, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_materials, sleeve: radar, status: verified}
+  - {id: XDWI, name: Xtrackers MSCI World Industrials UCITS ETF 1C, isin: IE00BM67HV82, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_industrials, sleeve: radar, status: verified}
+  - {id: XDWC, name: Xtrackers MSCI World Consumer Discretionary UCITS ETF 1C, isin: IE00BM67HP23, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_discretionary, sleeve: radar, status: verified}
+  - {id: XDWS, name: Xtrackers MSCI World Consumer Staples UCITS ETF 1C, isin: IE00BM67HN09, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_staples, sleeve: radar, status: verified}
+  - {id: XDWF, name: Xtrackers MSCI World Financials UCITS ETF 1C, isin: IE00BM67HL84, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_financials, sleeve: radar, status: verified}
+  - {id: XDWT, name: Xtrackers MSCI World Information Technology UCITS ETF 1C, isin: IE00BM67HT60, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_technology, sleeve: radar, status: verified}
+  - {id: XWTS, name: Xtrackers MSCI World Communication Services UCITS ETF 1C, isin: IE00BM67HR47, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_communication, sleeve: radar, status: verified}
+  - {id: XDWU, name: Xtrackers MSCI World Utilities UCITS ETF 1C, isin: IE00BM67HQ30, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_utilities, sleeve: radar, status: verified}
+  - {id: EXH1, name: "iShares STOXX Europe 600 Oil & Gas UCITS ETF (DE)", isin: DE000A0H08M3, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_energy, sleeve: radar, status: verified}
+  - {id: EXV6, name: iShares STOXX Europe 600 Basic Resources UCITS ETF (DE), isin: DE000A0F5UK5, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_materials, sleeve: radar, status: verified}
+  - {id: EXH4, name: "iShares STOXX Europe 600 Industrial Goods & Services UCITS ETF (DE)", isin: DE000A0H08J9, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_industrials, sleeve: radar, status: verified}
+  - {id: EXV8, name: "iShares STOXX Europe 600 Construction & Materials UCITS ETF (DE)", isin: DE000A0H08F7, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_construction, sleeve: radar, status: verified}
+  - {id: EXV5, name: "iShares STOXX Europe 600 Automobiles & Parts UCITS ETF (DE)", isin: DE000A0Q4R28, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_discretionary, sleeve: radar, status: verified}
+  - {id: EXV9, name: "iShares STOXX Europe 600 Travel & Leisure UCITS ETF (DE)", isin: DE000A0H08S0, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_travel, sleeve: radar, status: verified}
+  - {id: EXH3, name: "iShares STOXX Europe 600 Food & Beverage UCITS ETF (DE)", isin: DE000A0H08H3, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_staples, sleeve: radar, status: verified}
+  - {id: EXH5, name: iShares STOXX Europe 600 Insurance UCITS ETF (DE), isin: DE000A0H08K7, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_insurance, sleeve: radar, status: verified}
+  - {id: EXV3, name: iShares STOXX Europe 600 Technology UCITS ETF (DE), isin: DE000A0H08Q4, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_technology, sleeve: radar, status: verified}
+  - {id: EXV2, name: iShares STOXX Europe 600 Telecommunications UCITS ETF (DE), isin: DE000A0H08R2, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_communication, sleeve: radar, status: verified}
+  - {id: EXH9, name: iShares STOXX Europe 600 Utilities UCITS ETF (DE), isin: DE000A0Q4R02, exchange: Xetra, currency: EUR, asset_class: equity, segment: sector_utilities, sleeve: radar, status: verified}
+  - {id: EXV4, name: iShares STOXX Europe 600 Health Care UCITS ETF (DE), isin: DE000A0Q4R36, exchange: Xetra, currency: EUR, asset_class: equity, theme: healthcare, sleeve: radar, status: verified}
+  - {id: ZPRR, name: SPDR Russell 2000 US Small Cap UCITS ETF, isin: IE00BJ38QD84, exchange: Xetra, currency: EUR, asset_class: equity, region: us_small, sleeve: radar, status: verified}
+  - {id: XDEW, name: "Xtrackers S&P 500 Equal Weight UCITS ETF 1C", isin: IE00BLNMYC90, exchange: Xetra, currency: EUR, asset_class: equity, region: us_equal_weight, sleeve: radar, status: verified}
+  - {id: SXRT, name: iShares Core EURO STOXX 50 UCITS ETF Acc, isin: IE00B53L3W79, exchange: Xetra, currency: EUR, asset_class: equity, region: eurozone, sleeve: radar, status: verified}
+  - {id: EXS1, name: iShares Core DAX UCITS ETF (DE), isin: DE0005933931, exchange: Xetra, currency: EUR, asset_class: equity, region: germany, sleeve: radar, status: verified}
+  - {id: IAEX, name: iShares AEX UCITS ETF, isin: IE00B0M62Y33, exchange: Euronext Amsterdam, currency: EUR, asset_class: equity, region: netherlands, sleeve: radar, status: verified}
+  - {id: XSMI, name: Xtrackers Switzerland UCITS ETF 1D, isin: LU0274221281, exchange: Xetra, currency: EUR, asset_class: equity, region: switzerland, sleeve: radar, status: verified}
+  - {id: XDUK, name: Xtrackers FTSE 100 UCITS ETF 1C, isin: LU0838780707, exchange: Xetra, currency: EUR, asset_class: equity, region: uk, sleeve: radar, status: verified}
+  - {id: SXR1, name: iShares Core MSCI Pacific ex Japan UCITS ETF, isin: IE00B52MJY50, exchange: Xetra, currency: EUR, asset_class: equity, region: pacific_ex_japan, sleeve: radar, status: verified}
+  - {id: DBX5, name: Xtrackers MSCI Taiwan UCITS ETF 1C, isin: LU0292109187, exchange: Xetra, currency: EUR, asset_class: equity, region: taiwan, sleeve: radar, status: verified}
+  - {id: DBX8, name: Xtrackers MSCI Korea UCITS ETF 1C, isin: LU0292100046, exchange: Xetra, currency: EUR, asset_class: equity, region: korea, sleeve: radar, status: verified}
+  - {id: IQQB, name: iShares MSCI Brazil UCITS ETF (Dist), isin: IE00B0M63516, exchange: Xetra, currency: EUR, asset_class: equity, region: brazil, sleeve: radar, status: verified}

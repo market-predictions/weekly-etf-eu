@@ -385,13 +385,13 @@ TH_T = {
     "rejected": {"en": "Rejected", "nl": "Afgewezen"},
     "since": {"en": "since {d}", "nl": "sinds {d}"},
     "base": {"en": " · beat VWCE before: {b}% of the time", "nl": " · versloeg VWCE eerder: {b}% van de tijd"},
-    "cards_note": {"en": " The full reasoning per thesis is in the attachment.", "nl": " De volledige onderbouwing per these staat in de bijlage."},
+    "cards_note": {"en": " The full reasoning per thesis is in the attachment.", "nl": " De volledige onderbouwing per these staat in de bijlage (Engels)."},
     "naive": {"en": "; trend-only forecast {x}", "nl": "; alleen-trend-voorspelling {x}"},
     "1m": {"en": "1 mo", "nl": "1 mnd"}, "3m": {"en": "3 mo", "nl": "3 mnd"}, "6m": {"en": "6 mo", "nl": "6 mnd"},
     "none": {"en": "No open theses.", "nl": "Geen open theses."},
     "no_ai": {"en": " No new theses this week: Claude was not available.", "nl": " Geen nieuwe theses deze week: Claude was niet beschikbaar."},
-    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (price returns). Scored so far: {n} theses, {h} correct{b}. Review after {w} weeks and at least {m} scored theses.",
-              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (koersrendement). Tot nu toe gescoord: {n} theses, {h} goed{b}. Evaluatie na {w} weken en minstens {m} gescoorde theses."},
+    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (total returns, dividends included). Scored so far: {n} theses, {h} correct{b}. Review after {w} weeks and at least {m} scored theses.",
+              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (totaalrendement, inclusief dividend). Tot nu toe gescoord: {n} theses, {h} goed{b}. Evaluatie na {w} weken en minstens {m} gescoorde theses."},
     "brier": {"en": ", Brier score {x} (always 50% = 0.25)", "nl": ", Brier-score {x} (altijd 50% = 0,25)"},
 }
 
@@ -440,23 +440,19 @@ CARD_T = {
 
 
 def render_cards(f: dict, out_dir: Path) -> dict:
-    """Separate PDF with the full thesis cards (the attachment). Returns {lang: path}; empty when there are no cards."""
+    """Separate PDF with the full thesis cards (the attachment), in English. Returns {"en": path}; empty when there are no cards."""
     from weasyprint import HTML
     th = f.get("theses") or {}
     cards = th.get("cards") or []
     if not cards:
         return {}
     res = {}
-    for lang in ("nl", "en"):
+    for lang in ("en",):  # owner 2026-12-14: the reasoning attachment is in English (Claude's own words); the report stays NL + EN
         ct = lambda k, **kw: CARD_T[k][lang].format(**kw)
         blocks = []
         for c in cards:
-            nl = c.get("nl") if lang == "nl" and c.get("nl") else None
-            trig = nl["trigger"] if nl else c["trigger"]
-            chain = (nl.get("chain") or []) if nl else [f'{x.get("step", "")}: {x.get("mechanism", "")}' + (f' ({x["precedent"]})' if x.get("precedent") else "") for x in c["chain"]]
-            priced = nl["priced_in"] if nl else c["priced_in"]
-            fals = (nl.get("falsified_if") or []) if nl else c["falsified_if"]
-            counter = nl.get("counter", c["counter"]) if nl else c["counter"]
+            trig, priced, fals, counter = c["trigger"], c["priced_in"], c["falsified_if"], c["counter"]
+            chain = [f'{x.get("step", "")}: {x.get("mechanism", "")}' + (f' ({x["precedent"]})' if x.get("precedent") else "") for x in c["chain"]]
             stage = {"active": TH_T["active"], "idea": TH_T["idea"]}.get(c["status"], TH_T["rejected"])[lang]
             br = f'{round(c["base_rate"] * 100)}%' if c.get("base_rate") is not None else "–"
             src = "".join(f'<li><b>{e(x.get("nid") or x.get("did"))}</b> {e(x.get("title") or x.get("what", ""))}'
