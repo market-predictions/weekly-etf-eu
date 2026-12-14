@@ -1,0 +1,130 @@
+{
+ "design": "Broader universe: do more sectors and regions add alpha? (fixed 2026-12-14, before any price was fetched)\n\nQuestion (owner, 2026-12-14): why so few funds; broaden with more sectors, themes and regions. Owner chose\n\"keep margin 25, broaden the universe with a test\".\nAdditions (BROAD_ADD below), chosen as complete sets, not picked on past returns:\n  sectors  all MSCI World sectors (Xtrackers, since 2016) except health care (CBUF already covers it), and the\n           STOXX Europe 600 supersectors (iShares DE, since 2002) not already held; one satellite per sector\n           (world and Europe line share a tag), European health care shares the health-care tag with CBUF\n  regions  the country/region trackers verified for weekly-index on 2026-12-14 that ETF EU does not have yet\nVariants (rules = policy.yml as merged; margin 25; only the universe changes):\n  U0 current universe   U1 + sectors   U2 + regions   U3 + sectors + regions\nA candidate enters only if its Xetra/Euronext line quotes in EUR on Yahoo, has more than 300 closes, and either the\nreported fund name matches or Yahoo's ISIN search maps the ISIN to that line;\nhistory before a fund existed is simply absent (it is ranked once it has 12 months).\nPrices: total return (Yahoo adjusted close) for EVERY instrument in every variant, because many added funds\ndistribute dividends; so U0 here differs slightly from the price-only margin study.\nSame method otherwise: weekly from 2016-01-06, EUR 100k cash, 0.10% cost, max 2 changes a week; design period\n2016-2021, test period 2022-2026; alpha = return minus an IWDA/EUNH mix with the same volatility.\nDecision rule: a variant replaces U0 only if its alpha is higher than U0's in BOTH periods and its largest fall is\nat most 2 points worse in both; among those, the highest design-period alpha is chosen. Every variant's test\nresult is reported, chosen or not. Funds that fail the check are listed and stay out.\nCaveats: the regions list was made in December 2026 (some hindsight); Korea/Taiwan/Brazil carry country risk; regions\noverlap the weekly-index report, which the owner can decide on separately.\n",
+ "added": [
+  "XDW0",
+  "XDWM",
+  "XDWI",
+  "XDWC",
+  "XDWS",
+  "XDWF",
+  "XDWT",
+  "XWTS",
+  "XDWU",
+  "EXH1",
+  "EXV6",
+  "EXH4",
+  "EXV8",
+  "EXV5",
+  "EXV9",
+  "EXH3",
+  "EXH5",
+  "EXV3",
+  "EXV2",
+  "EXH9",
+  "EXV4",
+  "ZPRR",
+  "XDEW",
+  "SXRT",
+  "EXS1",
+  "IAEX",
+  "XSMI",
+  "XDUK",
+  "SXR1",
+  "DBX5",
+  "DBX8",
+  "IQQB"
+ ],
+ "failed_check": [],
+ "results": {
+  "U0 current": {
+   "design 2016-21": {
+    "ann": 9.63,
+    "vol": 10.16,
+    "mdd": -23.5,
+    "mix_eq": 63,
+    "mix_ann": 9.29,
+    "mix_mdd": -22.4,
+    "alpha": 0.34,
+    "changes_per_year": 26.6
+   },
+   "test 2022-26": {
+    "ann": 9.33,
+    "vol": 11.07,
+    "mdd": -15.3,
+    "mix_eq": 77,
+    "mix_ann": 7.44,
+    "mix_mdd": -16.9,
+    "alpha": 1.88,
+    "changes_per_year": 30.5
+   }
+  },
+  "U1 +sectors": {
+   "design 2016-21": {
+    "ann": 9.43,
+    "vol": 10.12,
+    "mdd": -22.4,
+    "mix_eq": 62,
+    "mix_ann": 9.25,
+    "mix_mdd": -22.3,
+    "alpha": 0.18,
+    "changes_per_year": 35.3
+   },
+   "test 2022-26": {
+    "ann": 9.44,
+    "vol": 11.88,
+    "mdd": -15.3,
+    "mix_eq": 84,
+    "mix_ann": 8.28,
+    "mix_mdd": -18.3,
+    "alpha": 1.17,
+    "changes_per_year": 32.9
+   }
+  },
+  "U2 +regions": {
+   "design 2016-21": {
+    "ann": 9.82,
+    "vol": 10.24,
+    "mdd": -22.0,
+    "mix_eq": 63,
+    "mix_ann": 9.35,
+    "mix_mdd": -22.5,
+    "alpha": 0.47,
+    "changes_per_year": 30.6
+   },
+   "test 2022-26": {
+    "ann": 9.6,
+    "vol": 11.93,
+    "mdd": -15.5,
+    "mix_eq": 84,
+    "mix_ann": 8.32,
+    "mix_mdd": -18.4,
+    "alpha": 1.27,
+    "changes_per_year": 31.7
+   }
+  },
+  "U3 +sectors+regions": {
+   "design 2016-21": {
+    "ann": 9.09,
+    "vol": 10.23,
+    "mdd": -21.7,
+    "mix_eq": 63,
+    "mix_ann": 9.35,
+    "mix_mdd": -22.5,
+    "alpha": -0.26,
+    "changes_per_year": 37.3
+   },
+   "test 2022-26": {
+    "ann": 7.92,
+    "vol": 12.2,
+    "mdd": -15.8,
+    "mix_eq": 86,
+    "mix_ann": 8.61,
+    "mix_mdd": -18.8,
+    "alpha": -0.69,
+    "changes_per_year": 36.1
+   }
+  }
+ },
+ "qualifying": [],
+ "chosen": "U0 current"
+}
