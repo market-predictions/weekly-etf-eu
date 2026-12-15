@@ -333,13 +333,15 @@ def _sd(xs: list[float]) -> float:
     return (sum((x - m) ** 2 for x in xs) / (len(xs) - 1)) ** 0.5
 
 
-def combine_reviews(rs: list[dict], ids: set[str]) -> dict:
+def combine_reviews(rs: list[dict], ids: set[str], cited: set[str] | None = None) -> dict:
     """Several independent red-team answers on one thesis -> one: median probability, spread (sd), majority verdict,
     sources unsupported when a majority says a cited news item does not support it, refuted only by a majority citing known inputs."""
     probs = [float(r["probability"]) for r in rs if isinstance(r.get("probability"), (int, float)) and 0.05 <= r["probability"] <= 0.95]
     votes = [r.get("verdict") for r in rs]
     verdict = max(("keep", "drop", "refuted"), key=lambda v: (votes.count(v), v == "drop"))  # tie -> drop
-    unsup = sum(1 for r in rs if any(str(v).lower() == "no" for v in (r.get("support") or {}).values()))
+    # Only the news items the thesis itself cites count; data points (D..) are numbers, not claims to support.
+    news_cited = lambda k: str(k).startswith("N") and (cited is None or k in cited)
+    unsup = sum(1 for r in rs if any(news_cited(k) and str(v).lower() == "no" for k, v in (r.get("support") or {}).items()))
     refuted = sum(1 for r in rs if r.get("verdict") == "refuted" and any(x in ids for x in r.get("evidence") or []))
     first = next((r for r in rs if r.get("verdict") == verdict), rs[0] if rs else {})
     support: dict[str, list[str]] = {}
@@ -645,7 +647,8 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
                 with ThreadPoolExecutor(max_workers=n_rev) as ex:
                     outs = list(ex.map(lambda _k: call_claude(REVIEW, dict(payload, review=review_in), cfg)[0], range(n_rev)))
                 runs = [{r.get("key"): r for r in (o.get("reviews") or []) if isinstance(r, dict)} for o in outs]
-            reviews = {key: combine_reviews([rn[key] for rn in runs if key in rn], ids) for key in {k for rn in runs for k in rn}}
+            cited = {c["key"]: set(c.get("evidence") or []) for c in cands} | {t["id"]: set(t.get("evidence") or []) for t in open_}
+            reviews = {key: combine_reviews([rn[key] for rn in runs if key in rn], ids, cited.get(key)) for key in {k for rn in runs for k in rn}}
             # Open theses: refuted only by a majority of red-team runs, each citing a known input.
             for t in open_:
                 r = reviews.get(t["id"])
@@ -673,6 +676,7 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
                 noisy = spread > p.get("max_spread_vs_edge", 1.0) * max(0.0, claude_p - 0.5)
                 why_not = ("red team: sources do not support the trigger" if r.get("unsupported") else
                            "red team: drop" if r.get("verdict") != "keep" else
+                           "red team expects it to lag VWCE" if rt is not None and rt < p.get("min_redteam", 0.5) else
                            f"final chance below {round(p['min_probability'] * 100)}%" if fp < p["min_probability"] else
                            "red team runs disagree more than the edge" if noisy else
                            "no valid title" if not titles_ok else "")

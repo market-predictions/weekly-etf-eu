@@ -22,6 +22,8 @@ parameters:
   record_shrink_k: 10        # the record is shrunk to 0.5: weight = n_eff / (n_eff + k), n_eff = years of data / horizon
   blend_record: 0.5          # final = (1 - w) x Claude + w x shrunk record; Claude = mean(analyst, red-team median)
   min_probability: 0.52      # final probability needed for a thesis (owner 2026-12-14, before the start)
+  min_redteam: 0.5          # the red team's median must not expect the fund to lag (added 2026-12-14 after probe 2, before the start:
+                             # otherwise the record alone could lift a thesis the red team scores below 50% over the bar)
   max_spread_vs_edge: 1.0    # a thesis passes only if the red team's spread (sd) is at most its edge (Claude - 0.5)
   max_open: 5                # open theses (idea + active)
   max_new_per_week: 2

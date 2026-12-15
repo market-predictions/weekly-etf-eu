@@ -168,9 +168,10 @@ def thesis_pilot3() -> None:
           "pilot 3: no model fallback; second model present but off (owner 2026-12-14)")
     rec = TH.combine_reviews([{"verdict": "keep", "probability": 0.6, "support": {"N01": "yes"}}, {"verdict": "drop", "probability": 0.5, "support": {"N01": "no"}},
                               {"verdict": "keep", "probability": 0.56, "support": {"N01": "no"}}], {"N01"})
+    data_only = TH.combine_reviews([{"verdict": "keep", "probability": 0.6, "support": {"N01": "yes", "D09": "no"}}] * 3, {"N01"}, {"N01", "D09"})
     tie = TH.combine_reviews([{"verdict": "keep", "probability": 0.6}, {"verdict": "drop", "probability": 0.5}], set())
-    check(rec["probability"] == 0.56 and rec["verdict"] == "keep" and rec["unsupported"] and rec["spread"] > 0.04 and tie["verdict"] == "drop",
-          "red-team runs combine to the median, a majority verdict (tie = drop), a spread, and a majority source check")
+    check(rec["probability"] == 0.56 and rec["verdict"] == "keep" and rec["unsupported"] and rec["spread"] > 0.04 and tie["verdict"] == "drop" and not data_only["unsupported"],
+          "red-team runs combine to the median, a majority verdict (tie = drop), a spread, and a majority source check on cited news (not data)")
 
     # A full weekly step offline, with Claude replaced by a stub that records what it was shown.
     rows = list(csv.DictReader((ROOT / "state" / "prices.csv").open()))
