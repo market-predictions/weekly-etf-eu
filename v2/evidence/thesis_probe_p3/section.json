@@ -1,0 +1,1011 @@
+{
+ "available": true,
+ "source": "ai:claude-opus",
+ "min_probability_pct": 52,
+ "problems": [],
+ "regime": {
+  "key": "growth_up_inflation_up",
+  "label_en": "Reflation",
+  "label_nl": "Reflatie"
+ },
+ "open": [
+  {
+   "id": "T001",
+   "fund": "DFEN",
+   "title_en": "European rearmament urgency keeps defence shares ahead of the world index",
+   "title_nl": "Europese herbewapening houdt defensieaandelen voor op de wereldindex",
+   "probability_pct": 55,
+   "horizon": "6m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 72,
+   "record_pct": 58,
+   "review": "2027-06-09"
+  },
+  {
+   "id": "T002",
+   "fund": "EXV1",
+   "title_en": "European banks recover because the ECB keeps raising rates against inflation",
+   "title_nl": "Europese banken herstellen omdat de ECB de rente blijft verhogen tegen inflatie",
+   "probability_pct": 52,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 59,
+   "record_pct": 55,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T003",
+   "fund": "IS3S",
+   "title_en": "Value shares beat the AI heavy world index while central banks keep hiking",
+   "title_nl": "Waardeaandelen verslaan de AI-zware wereldindex terwijl centrale banken de rente verhogen",
+   "probability_pct": 51,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 53,
+   "record_pct": 52,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T004",
+   "fund": "EUNK",
+   "title_en": "European shares beat world shares as US rate hikes and AI doubts weigh",
+   "title_nl": "Europese aandelen doen het beter dan wereldwijd door Amerikaanse renteverhogingen en AI-twijfels",
+   "probability_pct": 48,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 38,
+   "record_pct": 43,
+   "review": "2027-03-10"
+  },
+  {
+   "id": "T005",
+   "fund": "IQQI",
+   "title_en": "Cooling AI spending pushes money into global infrastructure and grid operators",
+   "title_nl": "Afkoelende AI-investeringen sturen geld naar wereldwijde infrastructuur en netbeheerders",
+   "probability_pct": 47,
+   "horizon": "3m",
+   "stage": "rejected",
+   "created": "2026-12-09",
+   "base_rate_pct": 32,
+   "record_pct": 40,
+   "review": "2027-03-10"
+  }
+ ],
+ "new_this_week": 0,
+ "rejected_this_week": 5,
+ "no_room_this_week": 0,
+ "rejected_scored": {
+  "closed": 0,
+  "hits": 0
+ },
+ "no_room_scored": {
+  "closed": 0,
+  "hits": 0
+ },
+ "brier_parts": {
+  "brier_analyst": null,
+  "brier_redteam": null,
+  "brier_record": null,
+  "brier": null,
+  "brier_naive": null
+ },
+ "mean_excess_pts": null,
+ "blind": {
+  "weeks_logged": 1,
+  "this_week": [
+   {
+    "fund": "DFEN",
+    "probability": 0.55,
+    "spread": 0.006
+   },
+   {
+    "fund": "IQQ0",
+    "probability": 0.54,
+    "spread": 0.006
+   },
+   {
+    "fund": "EXV1",
+    "probability": 0.53,
+    "spread": 0.006
+   },
+   {
+    "fund": "CBUF",
+    "probability": 0.52,
+    "spread": 0.006
+   },
+   {
+    "fund": "IQQI",
+    "probability": 0.52,
+    "spread": 0.012
+   },
+   {
+    "fund": "IS3S",
+    "probability": 0.52,
+    "spread": 0.0
+   },
+   {
+    "fund": "IS3Q",
+    "probability": 0.5,
+    "spread": 0.0
+   },
+   {
+    "fund": "IQQQ",
+    "probability": 0.49,
+    "spread": 0.006
+   },
+   {
+    "fund": "ISAE",
+    "probability": 0.49,
+    "spread": 0.0
+   },
+   {
+    "fund": "SXRV",
+    "probability": 0.49,
+    "spread": 0.01
+   },
+   {
+    "fund": "XMLC",
+    "probability": 0.48,
+    "spread": 0.006
+   },
+   {
+    "fund": "VVSM",
+    "probability": 0.48,
+    "spread": 0.01
+   },
+   {
+    "fund": "IS3R",
+    "probability": 0.48,
+    "spread": 0.006
+   },
+   {
+    "fund": "L0CK",
+    "probability": 0.47,
+    "spread": 0.015
+   },
+   {
+    "fund": "2B70",
+    "probability": 0.47,
+    "spread": 0.006
+   },
+   {
+    "fund": "EUNK",
+    "probability": 0.47,
+    "spread": 0.012
+   },
+   {
+    "fund": "IJPA",
+    "probability": 0.47,
+    "spread": 0.015
+   },
+   {
+    "fund": "XAIX",
+    "probability": 0.47,
+    "spread": 0.012
+   },
+   {
+    "fund": "2B76",
+    "probability": 0.46,
+    "spread": 0.01
+   },
+   {
+    "fund": "ICGA",
+    "probability": 0.46,
+    "spread": 0.006
+   },
+   {
+    "fund": "NUKL",
+    "probability": 0.46,
+    "spread": 0.006
+   },
+   {
+    "fund": "VVMX",
+    "probability": 0.46,
+    "spread": 0.006
+   },
+   {
+    "fund": "QDV5",
+    "probability": 0.45,
+    "spread": 0.006
+   },
+   {
+    "fund": "IUSN",
+    "probability": 0.44,
+    "spread": 0.006
+   },
+   {
+    "fund": "EMIM",
+    "probability": 0.44,
+    "spread": 0.0
+   },
+   {
+    "fund": "4GLD",
+    "probability": 0.44,
+    "spread": 0.006
+   },
+   {
+    "fund": "IQQH",
+    "probability": 0.43,
+    "spread": 0.0
+   },
+   {
+    "fund": "IQQ6",
+    "probability": 0.42,
+    "spread": 0.0
+   },
+   {
+    "fund": "IBCI",
+    "probability": 0.42,
+    "spread": 0.017
+   },
+   {
+    "fund": "EUNW",
+    "probability": 0.42,
+    "spread": 0.01
+   },
+   {
+    "fund": "EUN5",
+    "probability": 0.4,
+    "spread": 0.017
+   },
+   {
+    "fund": "EUNH",
+    "probability": 0.4,
+    "spread": 0.017
+   }
+  ],
+  "horizons": {
+   "primary": {
+    "weeks": 4,
+    "closed_weeks": 0,
+    "claude_coef_pts": null,
+    "claude_t": null,
+    "ic": {
+     "claude": null,
+     "momentum": null,
+     "record": null
+    }
+   },
+   "secondary": {
+    "weeks": 13,
+    "closed_weeks": 0,
+    "claude_coef_pts": null,
+    "claude_t": null,
+    "ic": {
+     "claude": null,
+     "momentum": null,
+     "record": null
+    }
+   }
+  },
+  "mean_spread": 0.008
+ },
+ "pilot": 3,
+ "score": {
+  "closed": 0,
+  "hits": 0,
+  "brier": null,
+  "brier_naive": null,
+  "evaluation_start": "2026-12-16",
+  "review_after_weeks": 26,
+  "verdict_after_weeks": 52,
+  "min_closed": 30
+ },
+ "shadow": {
+  "since": "2026-12-09",
+  "shadow_pct": 0.0,
+  "radar_pct": 0.0,
+  "vwce_pct": 0.0,
+  "n_active": 0,
+  "weights": ""
+ },
+ "cards": [
+  {
+   "id": "T001",
+   "status": "rejected",
+   "fund": "DFEN",
+   "horizon": "6m",
+   "probability": 0.548,
+   "probability_proposed": 0.555,
+   "agreement": 2,
+   "base_rate": 0.72,
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "probability_redteam": 0.47,
+   "redteam_spread": 0.006,
+   "redteam_runs": [
+    0.47,
+    0.46,
+    0.47
+   ],
+   "probability_claude": 0.512,
+   "record_raw": 0.72,
+   "record_shrunk": 0.584,
+   "record_n_eff": 6.2,
+   "why_not": "red team: sources do not support the trigger",
+   "noisy": false,
+   "support": {
+    "N16": "yes",
+    "N56": "yes",
+    "N67": "partly",
+    "N31": "partly",
+    "N77": "partly",
+    "D09": "no",
+    "D13": "no"
+   },
+   "title_en": "European rearmament urgency keeps defence shares ahead of the world index",
+   "title_nl": "Europese herbewapening houdt defensieaandelen voor op de wereldindex",
+   "trigger": "The EU defence commissioner warns Russia could attack Europe soon, says the bloc lags far behind on missiles and drones, and calls for defence spending not to be cut (N16, N56). MEPs are debating rearmament (N67), and defence suppliers are positioning for expanding US and European budgets (N31).",
+   "chain": [
+    {
+     "step": "Public threat warnings from the EU's own defence chief raise the political cost of trimming defence budgets during fiscal strain",
+     "mechanism": "Budget negotiations for the coming year ring-fence defence lines even as other public spending is squeezed by higher rates",
+     "precedent": "After 2022 European defence budgets were protected and raised despite energy-crisis fiscal pressure"
+    },
+    {
+     "step": "The identified gaps in missiles and drones translate into multi-year procurement orders",
+     "mechanism": "Order backlogs at listed primes and munitions makers lengthen, which gives earnings visibility independent of the economic cycle",
+     "precedent": "Munitions framework contracts after 2022 drove multi-year rerating of European defence names"
+    },
+    {
+     "step": "In a hiking, AI-wobble market, investors pay for earnings visibility that is not tied to the consumer or AI capex",
+     "mechanism": "Defence earnings are government-funded and less rate-sensitive than the long-duration tech that leads VWCE",
+     "precedent": "Defence outperformed broad indices during the 2022 tightening cycle"
+    }
+   ],
+   "priced_in": "Only partially. DFEN ranks 14 with a score of 57, a 3m return of 7.3 and 12m of 5.0, and trades just 1.3 above its 200-day average, so the theme has cooled a lot from earlier enthusiasm. The renewed threat narrative is not reflected in a stretched price.",
+   "falsified_if": [
+    "A credible ceasefire or peace framework for Ukraine materially reduces perceived threat",
+    "EU budget talks cut or defer defence lines",
+    "DFEN breaks below its 200-day average and the trend turns down"
+   ],
+   "counter": "Threat headlines like N16 and N56 have been a constant backdrop, yet DFEN returned only 5.0 over 12m against 15.3 for VWCE. That suggests the budget story is priced and multiples are not re-rating on more rhetoric. N67 is a debate, not a decision. N31 is about Israeli suppliers, and N77 is about start-ups not held by the fund. D09 and D13 say nothing about defence. The fund is heavily weighted to US primes, so Brussels urgency transmits weakly. A Ukraine peace framework is a binary downside over a 6m horizon. DFEN sits only 1.3 above its 200-day average, close to breaking its trend.",
+   "sources": [
+    {
+     "title": "EU Defense Chief Warns Russia Could Attack Europe Soon, Says Bloc Lags Far Behind on Missiles, Drones - Kyiv Post",
+     "source": "Kyiv Post",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMaV9TU09QV0x3Rk5tQjdXVmxxUXgyMW5WRkZUNWt0M2JNbHhZa3pQbm52cnR3X0NfNjV3NFQ2SFVRMkF6VVZyTmo5Zw?oc=5",
+     "feed": "News - defence",
+     "nid": "N16"
+    },
+    {
+     "title": "Israeli defense tech looks west as US and European defense budgets keep expanding - The Jerusalem Post",
+     "source": "The Jerusalem Post",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4S1c3RklGWTRRUUJVeEs2Zkc0NV9DZHRCNmhReG1fWnJqS256emZTNUluT3FHbEVsY1hiTXJGc2l4aHVVeW9tV3hIVEhyZmVUcnB2SHNrelNScnc4M1dQYzdubw?oc=5",
+     "feed": "News - defence",
+     "nid": "N31"
+    },
+    {
+     "title": "Kubilius has called for EU defence spending not to be cut: Russia may launch war against EU ’quite soon’ - Цензор.НЕТ",
+     "source": "Цензор.НЕТ",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSlBSMTRaT01MRDh2Y3BiQ0w4am13NzhUcXg3OEtSVkRQTHdURW5qRnhkVXpLZkFueGpLWVlKVUkxc2hzNzhkUkFLOTViM1RxNS1rQUJLUS1VcWE4UzVGT2tIM1ItekpvbHh6LWg4OGhwMFJIVTdwVlJaVVQ3VnI1MWFZaFl1X0RfSk5hRGhybE5hTjV1WE9nQ3hXLWtuMlRCTlRqaEpJb21xb3I5aE0wY3I3aUtNem1WUmo3a043VWN",
+     "feed": "News - defence",
+     "nid": "N56"
+    },
+    {
+     "title": "Should Europe rearm no matter the cost? MEPs debate on The Ring - Euronews.com",
+     "source": "Euronews.com",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWWY4SlVPd1N1cjFfaDJPV0ktcGphSnFWWFdTN3N6Nk82cVdoX2ZiX3owczJzaV8tZURPVVdmRzBnaW9oQkVXblNnV1J1UjU1MjJYRHFpU2c3U1NRd1o2WGNmbGo1RVBBX01COXduVDhDSUwxdmxTVGlfNG8wSFFrS0NrNmFyajFmX3l1T0h6RUQ3N3lTeXVYMUIyMU5LZjVCdGxMdFNMWTVaQQ?oc=5",
+     "feed": "News - defence",
+     "nid": "N67"
+    },
+    {
+     "title": "'It used to be against my morals': The young defence entrepreneurs",
+     "source": "BBC business",
+     "date": "2026-12-03",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+     "feed": "BBC business",
+     "summary": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+     "nid": "N77"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-09",
+     "value": 2.5,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.25,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.548
+    ]
+   ]
+  },
+  {
+   "id": "T002",
+   "status": "rejected",
+   "fund": "EXV1",
+   "horizon": "3m",
+   "probability": 0.515,
+   "probability_proposed": 0.53,
+   "agreement": 1,
+   "base_rate": 0.59,
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "probability_redteam": 0.43,
+   "redteam_spread": 0.01,
+   "redteam_runs": [
+    0.44,
+    0.42,
+    0.43
+   ],
+   "probability_claude": 0.48,
+   "record_raw": 0.59,
+   "record_shrunk": 0.55,
+   "record_n_eff": 12.3,
+   "why_not": "red team: sources do not support the trigger",
+   "noisy": true,
+   "support": {
+    "N06": "yes",
+    "N48": "partly",
+    "N69": "no",
+    "D09": "yes",
+    "D13": "yes",
+    "D11": "partly",
+    "N79": "no"
+   },
+   "title_en": "European banks recover because the ECB keeps raising rates against inflation",
+   "title_nl": "Europese banken herstellen omdat de ECB de rente blijft verhogen tegen inflatie",
+   "trigger": "Economists expect an ECB hike on December 17 and again next quarter (N06) with euro area inflation at 3.7 versus 2.1 a year ago (D13), while the bank ETF fell 10.9 over three months.",
+   "chain": [
+    {
+     "step": "ECB deposit rate rises further from 2.5 (D09)",
+     "mechanism": "Higher deposit rate lifts net interest income on reserves and floating-rate loans faster than deposit costs reprice",
+     "precedent": "European bank earnings surged during the 2022-2023 ECB hiking cycle"
+    },
+    {
+     "step": "Sell-off over three months reflected risk-off and curve flattening, not earnings",
+     "mechanism": "Falling 10y yield (D11 from 3.5227 to 3.2302) hurt sentiment; continued short-rate hikes restore NII guidance into results season",
+     "precedent": "Banks rebounded in 2023 once NII guidance was raised despite curve inversion"
+    },
+    {
+     "step": "Reflation regime favours european_banks tag",
+     "mechanism": "Nominal growth plus higher policy rates support loan margins and payout capacity",
+     "precedent": "Value and banks led in the 2021-2022 reflation phase"
+    }
+   ],
+   "priced_in": "Largely not in price: EXV1 ranks 24 with score 35, 3m return of -10.9 and trend down, though 12m is 14.6. Vujcic says the December hike is already priced (N48), so the edge rests on the next-quarter hike and NII guidance.",
+   "falsified_if": [
+    "ECB signals a pause after December",
+    "Euro area 10y yield keeps falling while credit spreads widen, signalling recession rather than reflation",
+    "EXV1 makes new three-month lows after the December 17 meeting"
+   ],
+   "counter": "Vujcic says the December hike is already priced in (N48), so the trigger adds little new information. Bank earnings depend on the curve as much as the deposit rate. The euro AAA 10y fell from 3.5227 to 3.2302 over three months (D11) while short rates rose, which flattens the curve and squeezes margins. EXV1 is down 10.9 over 3m with a down trend, and that momentum tends to persist over a 3m horizon. A Fed hiking into cooling US housing (N45, N17) raises risk-off odds, and banks are high-beta to that. Two cited items do not support the claim: N69 is a Lane interview with no stated content, and N79 is about macroprudential policy, not bank profits.",
+   "sources": [
+    {
+     "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+     "feed": "News - euro area",
+     "nid": "N06"
+    },
+    {
+     "title": "ECB’s Vujcic Says Inflation Still Double Target as December Hike Is Priced In - JournalArta",
+     "source": "JournalArta",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5vLXlOM1lRby1LRXVjdldrLWUxUHVma25nd3kyemNWTGh6QTgtc0I5enZ5ZndHUkZSX1FqdEV4VVliVFBnRnhGN0VLcWdIMVk0aXVabVZsOURVOGp2Vl9LYktiQU1TZXFXQm9hcFlNakN6UFMtT2k3RTMwYW5TdFlxaW5oSW52elZSendPVjg5SFdTcnI2eWh2RnRPMVZ0a3FqVGh6eC1YRGUzek5Tb1hXd3ZIUQ?oc=5",
+     "feed": "News - euro area",
+     "nid": "N48"
+    },
+    {
+     "title": "Philip R. Lane: Interview with Le Monde",
+     "source": "ECB press",
+     "date": "2026-12-08",
+     "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+     "feed": "ECB press",
+     "nid": "N69"
+    },
+    {
+     "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+     "source": "ECB press",
+     "date": "2026-12-02",
+     "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+     "feed": "ECB press",
+     "nid": "N79"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-09",
+     "value": 2.5,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.25,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-09",
+     "value": 3.2302,
+     "value_1m_ago": 3.272,
+     "value_3m_ago": 3.5227,
+     "value_1y_ago": 2.9324,
+     "did": "D11"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.515
+    ]
+   ]
+  },
+  {
+   "id": "T003",
+   "status": "rejected",
+   "fund": "IS3S",
+   "horizon": "3m",
+   "probability": 0.514,
+   "probability_proposed": 0.54,
+   "agreement": 1,
+   "base_rate": 0.53,
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "probability_redteam": 0.48,
+   "redteam_spread": 0.006,
+   "redteam_runs": [
+    0.48,
+    0.49,
+    0.48
+   ],
+   "probability_claude": 0.51,
+   "record_raw": 0.53,
+   "record_shrunk": 0.517,
+   "record_n_eff": 12.3,
+   "why_not": "final chance below 52%",
+   "noisy": false,
+   "support": {
+    "N60": "yes",
+    "N06": "yes",
+    "N58": "partly",
+    "N48": "partly",
+    "N43": "partly",
+    "N62": "partly",
+    "N38": "partly",
+    "D13": "yes",
+    "D09": "yes",
+    "D10": "partly"
+   },
+   "title_en": "Value shares beat the AI heavy world index while central banks keep hiking",
+   "title_nl": "Waardeaandelen verslaan de AI-zware wereldindex terwijl centrale banken de rente verhogen",
+   "trigger": "Both the Fed and ECB are hiking or about to hike (N60, N06, N58), with euro area HICP at 3.7 (D13). At the same time AI and chip stocks show cracks (N43, N62, N65) and markets are discussing life beyond the AI whiplash (N38).",
+   "chain": [
+    {
+     "step": "Higher policy rates raise the discount rate on long-duration growth earnings",
+     "mechanism": "Long-duration tech multiples compress more than those of cash-generative value companies",
+     "precedent": "Value strongly outperformed growth in 2022 as the Fed and ECB hiked"
+    },
+    {
+     "step": "Reflation supports nominal earnings of financials, energy and industrials that dominate value",
+     "mechanism": "Higher rates widen bank margins and inflation lifts nominal revenues",
+     "precedent": "The 2021-2022 reflation period"
+    },
+    {
+     "step": "Value is underweight the AI megacaps that drive VWCE",
+     "mechanism": "Relative performance gains when AI names correct",
+     "precedent": "Value's relative gains during the 2022 tech drawdown"
+    }
+   ],
+   "priced_in": "Mostly not in the short term. IS3S ranks 13 with a score of 61 and a 12m return of 37.4, but its 3m return is -2.8 and it is only 4.6 above its 200-day average. The recent pause means fresh rotation is not stretched.",
+   "falsified_if": [
+    "US CPI surprises sharply lower and markets price rapid cuts, reviving growth leadership",
+    "European banks keep falling as rate hikes trigger credit concerns",
+    "IS3S loses its up trend relative to VWCE over the next weeks"
+   ],
+   "counter": "Momentum has turned against value. IS3S returned -2.8 over 3m against 0.6 for VWCE, despite the same hiking backdrop already being visible. Its key sector, banks, is falling (EXV1 3m -10.9), and oil is slipping (N40). The 2022 precedent relied on an energy shock that is absent now. A Fed hiking into weak US housing (N45) risks a growth scare, and cyclical value is hurt most by that. AI earnings remain strong (N10). The euro's fall (D12) mechanically flatters dollar-heavy VWCE. D10 shows the effective fed funds rate at 3.89, the same as a year ago, so the tightening is less dramatic than the thesis implies.",
+   "sources": [
+    {
+     "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+     "feed": "News - euro area",
+     "nid": "N06"
+    },
+    {
+     "title": "Three portfolio plays for investors looking beyond the AI whiplash - The Globe and Mail",
+     "source": "The Globe and Mail",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON19RRWNuVFVoWGR3QlVUQllyRTJCSXdqN09IYnBUMjZIam9Jc3RlZ1pneFhPNGR3cURvT0hhQUJvR1ptRzBzdnFvQVdKeWZQNHFLMW50bTIxbEsyWUFSeEtxWTRjQU9sWFJMeGczUHl4clJVT2RHa1JxcDF3b1VmYzF3STk1ZHlkaUozdUZfU0tEQ3NvU1VUWWZWWXBldWR3Q05lWFhYb1FKMjRIU0FSRnU2bWFlMnZE?oc=5",
+     "feed": "News - emerging markets",
+     "nid": "N38"
+    },
+    {
+     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjlLLWtiYWVNd0J5djlyUzhSWkxaTTZYVkJsS1R3ZU52dFVJc0h5V19nRXdDcnotYk1odFozTzFvQ1c5c2NhRV8wQlFsOTkzcGQtaXFaMC1yLVpUZzZuMUdTZ3RYTWNOakN3V3NtekIzOHNyR1JIekY1eXBBNUpGZjBfLXBlaFZWS1N6NndoeEI?oc=5",
+     "feed": "News - technology",
+     "nid": "N43"
+    },
+    {
+     "title": "ECB’s Vujcic Says Inflation Still Double Target as December Hike Is Priced In - JournalArta",
+     "source": "JournalArta",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLU5vLXlOM1lRby1LRXVjdldrLWUxUHVma25nd3kyemNWTGh6QTgtc0I5enZ5ZndHUkZSX1FqdEV4VVliVFBnRnhGN0VLcWdIMVk0aXVabVZsOURVOGp2Vl9LYktiQU1TZXFXQm9hcFlNakN6UFMtT2k3RTMwYW5TdFlxaW5oSW52elZSendPVjg5SFdTcnI2eWh2RnRPMVZ0a3FqVGh6eC1YRGUzek5Tb1hXd3ZIUQ?oc=5",
+     "feed": "News - euro area",
+     "nid": "N48"
+    },
+    {
+     "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+     "source": "CNBC economy",
+     "date": "2026-12-09",
+     "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+     "feed": "CNBC economy",
+     "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+     "nid": "N58"
+    },
+    {
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+     "source": "BBC",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+     "feed": "News - United States",
+     "nid": "N60"
+    },
+    {
+     "title": "Emerging Asian stocks slip on AI fears; firm dollar weighs on FX ahead of Fed rate hike - The Edge Malaysia",
+     "source": "The Edge Malaysia",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01WDZtVlQyQ1RRMmFtYzlVS1NGcW8xTjVEVTVfbzNPNDVWNFMzbUh2UlF6SS0wZWY4LU1wMkRVZGYwSnZ1RGdwLUthZkl5V3o2?oc=5",
+     "feed": "News - emerging markets",
+     "nid": "N62"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-09",
+     "value": 2.5,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.25,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-09",
+     "value": 3.89,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.63,
+     "value_1y_ago": 3.89,
+     "did": "D10"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.514
+    ]
+   ]
+  },
+  {
+   "id": "T004",
+   "status": "rejected",
+   "fund": "EUNK",
+   "horizon": "3m",
+   "probability": 0.48,
+   "probability_proposed": 0.55,
+   "agreement": 1,
+   "base_rate": 0.38,
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "probability_redteam": 0.5,
+   "redteam_spread": 0.0,
+   "redteam_runs": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "probability_claude": 0.525,
+   "record_raw": 0.38,
+   "record_shrunk": 0.434,
+   "record_n_eff": 12.3,
+   "why_not": "final chance below 52%",
+   "noisy": false,
+   "support": {
+    "N60": "yes",
+    "N04": "yes",
+    "N58": "partly",
+    "N43": "partly",
+    "N62": "yes",
+    "N66": "partly",
+    "N28": "partly",
+    "D12": "no",
+    "D01": "yes",
+    "D02": "yes",
+    "D03": "yes"
+   },
+   "title_en": "European shares beat world shares as US rate hikes and AI doubts weigh",
+   "title_nl": "Europese aandelen doen het beter dan wereldwijd door Amerikaanse renteverhogingen en AI-twijfels",
+   "trigger": "The Fed raised rates again and signalled more hikes in 2027 (N60, N04, N58), while AI chip names wobble (N43, N62, N66) and EUR/USD fell from 1.1592 to 1.088 in three months (D12).",
+   "chain": [
+    {
+     "step": "Fed hikes into a cooling US housing and consumer picture",
+     "mechanism": "Higher real rates compress multiples of long-duration growth stocks that dominate VWCE's US weight",
+     "precedent": "In 2022 Fed tightening drove a de-rating of US mega-cap tech while European value-heavy indices held up better"
+    },
+    {
+     "step": "AI capex doubts rotate leadership to rate-sensitive and value sectors",
+     "mechanism": "Investors trim crowded AI exposure and rotate to cheaper, less concentrated markets",
+     "precedent": "The 2000-2002 tech unwind saw Europe ex-tech and value outperform US growth"
+    },
+    {
+     "step": "Weaker euro supports European exporters' earnings",
+     "mechanism": "Translation gains on dollar revenues lift euro-reported profits of European multinationals",
+     "precedent": "Euro weakness in 2014-2015 coincided with European earnings upgrades"
+    }
+   ],
+   "priced_in": "Partly. EUNK ranks 10 with score 65 and a 3m return of 3.2 vs VWCE 0.6 (D01), so the rotation has started; but this week EUNK was flat while VWCE fell 1.68, suggesting the relative move is early rather than exhausted.",
+   "falsified_if": [
+    "EUR/USD rebounds sharply toward its level of a year ago, wiping out the currency tailwind and lifting VWCE's dollar share in relative terms",
+    "AI and semiconductor stocks resume leadership after strong guidance such as N10",
+    "EUNK underperforms VWCE over the next month despite further Fed hawkishness"
+   ],
+   "counter": "The currency leg works against the thesis. For a euro investor, EUR/USD falling from 1.1592 to 1.088 (D12) gives VWCE's dollar-heavy holdings a direct translation gain. That is likely worth more than any second-order export-earnings lift for EUNK. The AI-wobble evidence is thin: one small-cap chip name (N43), an EM Asia move (N62) and a China-flows piece (N66). Against that, Broadcom reports AI chip sales up 245% with strong guidance (N10) and AI and chip stocks are gaining (N55). EUNK's 3m lead of 3.2 vs 0.6 for VWCE is modest. In a hawkish risk-off, a cyclical European index does not reliably beat a defensive mega-cap-heavy world index. Fed hikes also historically strengthen the dollar, which again helps VWCE in euro terms. I see no clear edge.",
+   "sources": [
+    {
+     "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+     "source": "CNBC economy",
+     "date": "2026-12-09",
+     "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+     "feed": "CNBC economy",
+     "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+     "nid": "N04"
+    },
+    {
+     "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+     "feed": "News - sectors",
+     "nid": "N28"
+    },
+    {
+     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjlLLWtiYWVNd0J5djlyUzhSWkxaTTZYVkJsS1R3ZU52dFVJc0h5V19nRXdDcnotYk1odFozTzFvQ1c5c2NhRV8wQlFsOTkzcGQtaXFaMC1yLVpUZzZuMUdTZ3RYTWNOakN3V3NtekIzOHNyR1JIekY1eXBBNUpGZjBfLXBlaFZWS1N6NndoeEI?oc=5",
+     "feed": "News - technology",
+     "nid": "N43"
+    },
+    {
+     "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+     "source": "CNBC economy",
+     "date": "2026-12-09",
+     "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+     "feed": "CNBC economy",
+     "summary": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+     "nid": "N58"
+    },
+    {
+     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+     "source": "BBC",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+     "feed": "News - United States",
+     "nid": "N60"
+    },
+    {
+     "title": "Emerging Asian stocks slip on AI fears; firm dollar weighs on FX ahead of Fed rate hike - The Edge Malaysia",
+     "source": "The Edge Malaysia",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01WDZtVlQyQ1RRMmFtYzlVS1NGcW8xTjVEVTVfbzNPNDVWNFMzbUh2UlF6SS0wZWY4LU1wMkRVZGYwSnZ1RGdwLUthZkl5V3o2?oc=5",
+     "feed": "News - emerging markets",
+     "nid": "N62"
+    },
+    {
+     "title": "US AI cracks: why foreign investors are warming to China’s tech sector again - South China Morning Post",
+     "source": "South China Morning Post",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSm9mWWNFUUtpYU5jZ1k0UjVDaV85Y29IejNKbkdibk91Y3NaOFQyZE1ubXByU1YzcmdJeEJ4V3lDM1RLZUJyZ2RaUGVqaEFhOXQzNDdCcTludUJuNFdkWkFQMHdpYmRtMDVqaldoVmx2ekI3TmpUS3p2X1JhODBJSDBkWk9wZXAyb1JYZU5VM3RpeW1JNjR6MXVCRExoMnVkUkNZenY1VzRKTDJGSXlfempwZ2diQWhUVVJCYmlGUFJ",
+     "feed": "News - technology",
+     "nid": "N66"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -1.68,
+     "return_3m_pct": 0.6,
+     "return_12m_pct": 15.3,
+     "did": "D01"
+    },
+    {
+     "what": "US equity (S&P 500) (SXR8)",
+     "week_pct": -2.2,
+     "return_3m_pct": 1.9,
+     "return_12m_pct": 14.2,
+     "did": "D02"
+    },
+    {
+     "what": "European equity (EUNK)",
+     "week_pct": -0.04,
+     "return_3m_pct": 3.0,
+     "return_12m_pct": 16.7,
+     "did": "D03"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-09",
+     "value": 1.088,
+     "value_1m_ago": 1.1193,
+     "value_3m_ago": 1.1592,
+     "value_1y_ago": 1.1637,
+     "did": "D12"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.48
+    ]
+   ]
+  },
+  {
+   "id": "T005",
+   "status": "rejected",
+   "fund": "IQQI",
+   "horizon": "3m",
+   "probability": 0.471,
+   "probability_proposed": 0.55,
+   "agreement": 3,
+   "base_rate": 0.32,
+   "lens": "technology, industry and long structural trends (AI, electrification, demographics, defence)",
+   "lens_nl": "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)",
+   "probability_redteam": 0.53,
+   "redteam_spread": 0.035,
+   "redteam_runs": [
+    0.47,
+    0.53,
+    0.53
+   ],
+   "probability_claude": 0.54,
+   "record_raw": 0.32,
+   "record_shrunk": 0.401,
+   "record_n_eff": 12.3,
+   "why_not": "red team: sources do not support the trigger",
+   "noisy": false,
+   "support": {
+    "N28": "partly",
+    "N41": "partly",
+    "N43": "partly",
+    "N62": "partly",
+    "N65": "no",
+    "D11": "yes",
+    "D01": "yes"
+   },
+   "title_en": "Cooling AI spending pushes money into global infrastructure and grid operators",
+   "title_nl": "Afkoelende AI-investeringen sturen geld naar wereldwijde infrastructuur en netbeheerders",
+   "trigger": "Goldman Sachs says leadership may shift to rate-sensitive sectors once AI capex cools (N28), and Iberdrola is cited as a winner in the rotation out of AI and tech (N41). Meanwhile AI chips are sliding (N43, N62).",
+   "chain": [
+    {
+     "step": "AI hardware sentiment cracks despite strong individual earnings",
+     "mechanism": "Crowded positioning de-risks on any doubt about capex durability. Credo falls sharply and emerging Asia slips on AI fears, while the semiconductor fund trades -12.6 below its 200-day average.",
+     "precedent": "In the 2000 telecom capex peak, capital rotated toward utilities and real-asset owners."
+    },
+    {
+     "step": "Capital rotates to cash-flow assets that still benefit from data-centre power demand",
+     "mechanism": "Grid, transmission and utility operators earn regulated returns on rising load. They keep the electrification second-order benefit of AI without the capex-cycle beta.",
+     "precedent": "Utilities with grid exposure outperformed during the AI capex digestion phases of 2024."
+    },
+    {
+     "step": "Falling euro long yields cushion rate sensitivity",
+     "mechanism": "The euro AAA 10y has eased from 3.5227 three months ago to 3.2302, which supports the valuation of long-duration regulated assets despite ECB hikes.",
+     "precedent": "Infrastructure has tended to re-rate when long yields peak even while policy rates rise."
+    }
+   ],
+   "priced_in": "Partly priced in. IQQI ranks 5 with a score of 77, and its 3m return of 10.0 versus VWCE's 0.6 shows the rotation is already under way. However, it sits only 6.1 above its 200-day average, so it is not stretched.",
+   "falsified_if": [
+    "Euro and US long yields rise decisively as the Fed signals more hikes (N60)",
+    "AI semis rebound strongly on the back of Broadcom-type guidance and VWCE leadership returns to tech",
+    "IQQI underperforms VWCE over the next month"
+   ],
+   "counter": "The trigger rests on soft items. N28 is conditional ('once AI capex cools'), N41 is an opinion piece on a single stock, and N65 is just an ETF launch. Capex shows no sign of cooling: Broadcom AI chip sales are up 245% (N10) and AI and chip stocks are gaining (N55). IQQI has already returned 10.0 over 3m against 0.6 for VWCE, so much of the rotation is in the price. Listed infrastructure is rate-sensitive. The Fed is hiking and signalling more (N60) and the ECB is expected to hike again (N06), so any back-up in long yields from 3.2302 would hit it.",
+   "sources": [
+    {
+     "title": "Goldman Sachs: Once AI Capex Cools, US Stock Market Leadership May Shift to Rate-Sensitive Sectors - BigGo Finance",
+     "source": "BigGo Finance",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1taHVkZGtSdXVjeFI5ZlYtM2VJeUxoZFZnWmNnZUxaQnd6Sk9PZkYxMEU4RGladVNKNndGUzktb3k3Tldpc2ZKamhqZkZJNHZfSTQtbWxrbmx1WHg5Y0RScWhFYVcwTEFEcDE3TDJ1Ml9zVF9oemc?oc=5",
+     "feed": "News - sectors",
+     "nid": "N28"
+    },
+    {
+     "title": "Iberdrola: A Winner In The Rotation Out Of AI And Tech (OTCMKTS:IBDRY) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXlrZ0VLV19XUnJ1a2tNT0pqZGxFOWdlTGs3MkJDeHBaWjJjRE5Yc0RwUjRkUGhNR1VyMktHZEwwVExMN0pLLVg1cVIxYVVnMG81UXJPeXgxVFppU2dyN2RfeXFBY1hkUjc4YmY2am9TTm5FVTRFd20ySFBxS2RUMEZVWF94RDJSd0hJNzlIbzdZSWsyNjM4VDZ3?oc=5",
+     "feed": "News - sectors",
+     "nid": "N41"
+    },
+    {
+     "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy? - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZjlLLWtiYWVNd0J5djlyUzhSWkxaTTZYVkJsS1R3ZU52dFVJc0h5V19nRXdDcnotYk1odFozTzFvQ1c5c2NhRV8wQlFsOTkzcGQtaXFaMC1yLVpUZzZuMUdTZ3RYTWNOakN3V3NtekIzOHNyR1JIekY1eXBBNUpGZjBfLXBlaFZWS1N6NndoeEI?oc=5",
+     "feed": "News - technology",
+     "nid": "N43"
+    },
+    {
+     "title": "Emerging Asian stocks slip on AI fears; firm dollar weighs on FX ahead of Fed rate hike - The Edge Malaysia",
+     "source": "The Edge Malaysia",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01WDZtVlQyQ1RRMmFtYzlVS1NGcW8xTjVEVTVfbzNPNDVWNFMzbUh2UlF6SS0wZWY4LU1wMkRVZGYwSnZ1RGdwLUthZkl5V3o2?oc=5",
+     "feed": "News - emerging markets",
+     "nid": "N62"
+    },
+    {
+     "title": "New AI ETFs Bet On Momentum, With a Bear-Market Escape Plan - AlphaDroid NextGen Defensive Momentum ETF - Benzinga",
+     "source": "Benzinga",
+     "date": "2026-12-09",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTE5NUEpxb3drWU1oc0o5UnJMalc1NUVHdHVINzdXbUw3YWdhOEJrZHptTXZSMUdSS09Wc0p5M2ZleWU2V3laUFZvdE9EdDZfWlVyTldnQTNvaUZnVGxBRFUzRGdPRE5nR3Y1OUZqVkI1M1E4VEJzQ3FhbWJCejQxejM5em16SjBzem42a0ZCcE9CS2tEdVo0QzBWU2h5My1NVkRoS2xrblNqcV9nS2pveUtESjhVR1JHMHNQV2JqbjF",
+     "feed": "News - sectors",
+     "nid": "N65"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -1.68,
+     "return_3m_pct": 0.6,
+     "return_12m_pct": 15.3,
+     "did": "D01"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-09",
+     "value": 3.2302,
+     "value_1m_ago": 3.272,
+     "value_3m_ago": 3.5227,
+     "value_1y_ago": 2.9324,
+     "did": "D11"
+    }
+   ],
+   "created": "2026-12-09",
+   "history": [
+    [
+     "2026-12-09",
+     0.471
+    ]
+   ]
+  }
+ ]
+}
