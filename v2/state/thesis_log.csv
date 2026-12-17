@@ -1,0 +1,9 @@
+date,event,id,fund,horizon,probability,detail
+2026-12-16,new,T001,DFEN,6m,0.6,European rearmament pressure lifts defence shares against world equities next year.
+2026-12-16,new,T002,EXH9,6m,0.54,European utilities beat world equities as long euro yields fall during the slowdown.
+2026-12-16,rejected,T003,IQQI,3m,0.44,"red team: The base rate is 0.34. IQQI is a global fund with large US exposure, where the Fed is hiking (4.14 from 3.88) and Treasury yields are rising (N05). That matters more than the fall in euro long yields "
+2026-12-16,rejected,T004,XDEW,3m,0.42,"red team: The base rate is only 0.32. The AI-doubt headlines are weak: the Warren data-centre tax is a proposal (N07), and efficiency claims (N15) historically expand total compute demand. Sell-side outlooks st"
+2026-12-16,rejected,T005,EXH3,3m,0.38,red team: The base rate is only 0.28. The defensive rotation is crowded: EXH3 is up 14.3 over three months and sits 8.3 above its 200-day average. The weak-euro argument cuts both ways. VWCE holds mostly dollar
+2026-12-16,rejected,T006,EUNH,3m,0.33,"red team: The outside view is weak: EUNH beat VWCE only 0.2 of the time over three months. HICP at 3.7 is still far above the 2.1 of a year ago, and the G7 hiking sweep (N41) plus a Fed that plans more hikes (N"
+2026-12-16,active,T001,DFEN,6m,0.6,
+2026-12-16,active,T002,EXH9,6m,0.54,

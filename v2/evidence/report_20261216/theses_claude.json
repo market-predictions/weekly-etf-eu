@@ -1,0 +1,680 @@
+{
+ "proposals": [
+  {
+   "scenarios": [
+    {
+     "name": "Central banks keep hiking into a slowing economy; stagflation persists and equities stay under pressure",
+     "probability": 0.45,
+     "evidence": [
+      "N37",
+      "N41",
+      "N03",
+      "N04",
+      "N53",
+      "D10",
+      "D13",
+      "N42",
+      "N48"
+     ]
+    },
+    {
+     "name": "Inflation peaks and hikes stop early; growth stabilises on improving orders and risk assets rebound",
+     "probability": 0.3,
+     "evidence": [
+      "N03",
+      "D13",
+      "N56",
+      "N57",
+      "D11"
+     ]
+    },
+    {
+     "name": "Strong dollar and tighter policy trigger an EM, credit or currency accident and a sharper growth scare",
+     "probability": 0.25,
+     "evidence": [
+      "N01",
+      "N24",
+      "D12",
+      "D05",
+      "N48"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "Euro government bonds outperform world equities as hikes deepen the eurozone slowdown",
+     "fund": "EUNH",
+     "horizon": "3m",
+     "probability": 0.56,
+     "trigger": "The ECB, BoE and BoJ are expected to hike (N41, N23) while eurozone PMI growth slowed to a six-month low (N03, N04, N53). Euro area HICP eased from 4.0 to 3.7 (D13), and the 10y AAA yield already fell from 3.5298 to 3.1589 over three months (D11).",
+     "evidence": [
+      "N41",
+      "N23",
+      "N03",
+      "N04",
+      "N53",
+      "D11",
+      "D13",
+      "D06",
+      "D01",
+      "N42",
+      "N48"
+     ],
+     "chain": [
+      {
+       "step": "Hiking into a soft patch tightens financial conditions further",
+       "mechanism": "Higher short rates plus weak activity lower expected future growth and the terminal-rate path, so long yields fall while short rates rise (bull flattening)",
+       "precedent": "ECB hikes in 2011 into a slowdown were reversed within months as long Bund yields fell"
+      },
+      {
+       "step": "Inflation decelerating from its peak removes the main bond headwind",
+       "mechanism": "With headline HICP rolling over, markets price later cuts, lifting duration assets",
+       "precedent": "In 2023, euro bonds rallied once HICP peaked, even before the ECB stopped hiking"
+      },
+      {
+       "step": "Equity drawdown with falling breadth favours bonds over VWCE",
+       "mechanism": "Negative stock-bond correlation returns when the growth shock dominates the inflation shock; dip buyers are retreating",
+       "precedent": "Late 2018: Fed tightening into slowing growth produced an equity drawdown while core government bonds gained"
+      }
+     ],
+     "priced_in": "Partly. EUNH is rank 19 with score 46 and up 2.6 over three months against VWCE at -2.8 (D01), so some of the rally has happened, but 12m return is still -2.3 and price sits only 0.2 above its 200-day average, so the slowdown is far from fully priced. The portfolio's IBGS is short-dated; EUNH adds the duration that actually benefits from falling long yields.",
+     "falsified_if": [
+      "Euro area 10y AAA yield rises back above its three-month-ago level",
+      "Next HICP print re-accelerates above the prior 4.0",
+      "ECB signals a sustained hiking cycle and PMIs reaccelerate together with VWCE recovering"
+     ],
+     "counter": "The ECB may signal several more hikes against sticky 3.7 inflation, pushing up the whole curve; a China trade truce (N56) and better new orders (N03) could spark an equity rebound that leaves bonds behind."
+    },
+    {
+     "title": "European food and beverage stocks gain from a weak euro and defensive demand",
+     "fund": "EXH3",
+     "horizon": "3m",
+     "probability": 0.56,
+     "trigger": "EUR/USD fell from 1.146 to 1.0704 in three months (D12) as the dollar sits near a 21-month high (N24) and the Fed raised rates again with more planned (N37, D10), while the eurozone slows (N03, N04).",
+     "evidence": [
+      "D12",
+      "N24",
+      "N37",
+      "D10",
+      "N03",
+      "N04",
+      "N42",
+      "N48"
+     ],
+     "chain": [
+      {
+       "step": "Policy divergence keeps the dollar strong",
+       "mechanism": "Fed effective rate up from 3.88 to 4.14 while the ECB deposit rate held at 2.5 widens the rate gap and supports USD",
+       "precedent": "2014-2015 Fed-ECB divergence drove a large euro decline"
+      },
+      {
+       "step": "Weak euro inflates reported earnings of European staples",
+       "mechanism": "Large European food and beverage groups earn a big share of revenue in dollars and EM; translation into euros lifts EPS guidance at the next reporting round",
+       "precedent": "In 2015, euro weakness produced positive currency effects for Nestlé-type multinationals' reported sales"
+      },
+      {
+       "step": "Defensive rotation in a stagflationary, falling-breadth market",
+       "mechanism": "Staples have pricing power and low cyclicality while VWCE carries heavy tech and cyclical exposure",
+       "precedent": "2022 stagflation: staples beat world equity indices"
+      }
+     ],
+     "priced_in": "Substantially. EXH3 (radar only) is up 14.3 over three months and 8.3 above its 200-day average, so the defensive rotation is visible. The currency translation boost mostly shows up in reported earnings in the coming results season, which has not yet happened, so a smaller residual edge remains.",
+     "falsified_if": [
+      "EUR/USD rebounds above its one-month-ago level of 1.1014",
+      "VWCE recovers strongly in a risk-on rally led by tech",
+      "Results season shows margin squeeze from input costs outweighing currency gains"
+     ],
+     "counter": "The defensive trade is crowded after a sharp move, and if the ECB hikes hawkishly the euro could rebound, reversing the translation effect while a relief rally favours cyclicals."
+    },
+    {
+     "title": "European utilities beat world equities as long euro yields fall during the slowdown",
+     "fund": "EXH9",
+     "horizon": "6m",
+     "probability": 0.55,
+     "trigger": "Euro area long yields fell over three months (D11) despite ECB hike expectations (N41), activity is slowing (N03, N53), and world equities are in a downtrend with dip buyers retreating (N48, D01).",
+     "evidence": [
+      "D11",
+      "N41",
+      "N03",
+      "N53",
+      "N48",
+      "D01",
+      "N14",
+      "N07"
+     ],
+     "chain": [
+      {
+       "step": "Falling long yields lower discount rates for regulated, bond-like cash flows",
+       "mechanism": "Utility valuations are long-duration and move inversely with long yields, not the policy rate",
+       "precedent": "2019: European utilities outperformed as Bund yields fell during the manufacturing slowdown"
+      },
+      {
+       "step": "Stagflation favours earnings with inflation-indexed regulated returns",
+       "mechanism": "Many European grid assets have inflation-linked allowed returns, protecting real earnings as growth slows",
+       "precedent": "In 2022, regulated networks held up better than the broad market"
+      },
+      {
+       "step": "Electricity demand from data centres adds a growth leg without US policy risk",
+       "mechanism": "AI power demand (N14) supports grid capex, while a proposed US data-centre power tax (N07) is a risk mainly for US names, not European utilities",
+       "precedent": "2024: European utilities rerated on grid-investment plans"
+      }
+     ],
+     "priced_in": "Moderately. EXH9 (radar only) is up 7.2 over three months and 3.5 above its 200-day average, a clear but not extreme move relative to staples and healthcare; a six-month horizon leaves room for further rerating if yields keep falling.",
+     "falsified_if": [
+      "Euro area 10y AAA yield moves back above its one-month-ago level of 3.4116",
+      "EU-level windfall taxes or price caps return",
+      "VWCE resumes an uptrend with breadth above 50"
+     ],
+     "counter": "A hawkish ECB plus sticky inflation could push long yields higher, hurting rate-sensitive utilities, and high energy-price politics could bring intervention risk."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Stagflationary grind: G7 central banks keep hiking into slowing growth, the dollar stays strong and equities drift lower with narrow breadth",
+     "probability": 0.45,
+     "evidence": [
+      "N41",
+      "N37",
+      "N24",
+      "N42",
+      "N48",
+      "D10",
+      "D12",
+      "D13"
+     ]
+    },
+    {
+     "name": "Soft patch that stabilises: euro area new orders and confidence improve, inflation eases from its peak and long yields keep falling, so risk appetite returns gradually",
+     "probability": 0.35,
+     "evidence": [
+      "N03",
+      "N53",
+      "N56",
+      "D11",
+      "D13"
+     ]
+    },
+    {
+     "name": "Risk-off shock: dollar strength and Fed hikes trigger EM currency stress, or Russian pressure on NATO escalates, driving a sharper equity drawdown",
+     "probability": 0.2,
+     "evidence": [
+      "N01",
+      "N24",
+      "N28",
+      "N51",
+      "D05",
+      "D12"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "European rearmament pressure into next year should lift defence shares against world equities",
+     "fund": "DFEN",
+     "horizon": "6m",
+     "probability": 0.57,
+     "trigger": "The UK Chief of Defence Staff warns of Russian pressure on Ukraine and NATO in 2027 (N28). Barclays sees a stronger defence outlook for 2027 while warning of further equity downside (N42). The US is pushing allies to spend more (N26, N29).",
+     "evidence": [
+      "N28",
+      "N42",
+      "N26",
+      "N29",
+      "N13",
+      "N43",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "Explicit military warnings about 2027 and US pressure turn budget pledges into procurement urgency",
+       "mechanism": "Governments front-load orders for munitions, air defence and armour when a threat window is named. That gives multi-year visibility on order books.",
+       "precedent": "After February 2022, European defence order backlogs and sector multiples rose while broad equities fell."
+      },
+      {
+       "step": "A falling equity market with growth worries favours earnings that are funded by governments rather than by the economic cycle",
+       "mechanism": "Defence revenue depends on budgets, not on PMIs. Relative performance improves when cyclical earnings are being cut, as Barclays expects.",
+       "precedent": "In 2022 defence outperformed world equities during a stagflationary drawdown."
+      },
+      {
+       "step": "DFEN has lagged after a strong prior run, so news flow lands on positioning that has reset",
+       "mechanism": "Underperformance and a price just below the 200-day average leave room for re-rating when contract news arrives early in the year.",
+       "precedent": "Defence pullbacks in 2023 resolved upward once new framework contracts were announced."
+      }
+     ],
+     "priced_in": "Little is priced in. DFEN ranks 11 with a score of 60 and a down trend, and sits -0.6% below its 200-day average. Its 12m return of 6.6% trails VWCE at 13.5%. Its 3m return of 2.5% beats VWCE at -2.8% (D01), so some relative strength is already visible.",
+     "falsified_if": [
+      "NATO accepts broader UK-style accounting of defence spending and other allies follow, so headline targets are met without new equipment orders",
+      "A credible Russia-Ukraine ceasefire framework emerges in the next three months",
+      "DFEN still trails VWCE after three months despite negative world equity breadth"
+     ],
+     "counter": "The UK's push to broaden what counts as defence spending (N27, N30) suggests budget creativity rather than new hardware money. Bruegel questions what past spending actually bought (N43). The fund is also concentrated in US primes that could suffer from US budget politics."
+    },
+    {
+     "title": "Falling euro long yields and slowing growth favour European utilities over world equities",
+     "fund": "EXH9",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "The euro area AAA ten-year yield fell from 3.5298 to 3.1589 over three months (D11). Euro zone growth slowed to a six-month low (N03, N04). Grid strain from AI data centre power demand keeps tightening power markets (N55, N14).",
+     "evidence": [
+      "D11",
+      "N03",
+      "N04",
+      "N53",
+      "N55",
+      "N14",
+      "N42",
+      "D13"
+     ],
+     "chain": [
+      {
+       "step": "A soft patch in the euro area pulls long yields down even as the ECB stays hawkish at the short end",
+       "mechanism": "Curve flattening on growth fears lowers the discount rate for long-duration regulated cash flows.",
+       "precedent": "European utilities outperformed in late-cycle slowdowns such as 2019 as Bund yields fell."
+      },
+      {
+       "step": "Inflation near 3.7% passes into regulated asset bases and power prices",
+       "mechanism": "Many European grid and network regimes index allowed returns or asset values to inflation, so nominal earnings keep growing in stagflation.",
+       "precedent": "Network-heavy utilities held up through the 2022 inflation spike better than cyclical sectors."
+      },
+      {
+       "step": "Structural power demand from data centres and electrification supports volumes and capex-driven rate-base growth",
+       "mechanism": "Grid congestion forces regulators to approve higher investment, which expands earnings for networks.",
+       "precedent": "In 2024 utilities re-rated globally on data centre demand narratives."
+      }
+     ],
+     "priced_in": "Partly priced in. As a radar-only fund EXH9 has no rank or score. It is up 7.2% over three months versus VWCE at -2.8% and sits 3.5% above its 200-day average, so the first leg of the defensive rotation is visible. The yield decline is not fully reflected.",
+     "falsified_if": [
+      "The euro AAA ten-year yield moves back above its level of three months ago",
+      "Euro area governments announce new windfall taxes or price caps on power generators",
+      "The euro keeps sliding against the dollar enough that VWCE's dollar exposure dominates relative returns"
+     ],
+     "counter": "A further euro decline (D12) mechanically lifts VWCE in euro terms versus a euro-denominated sector fund. An ECB hike (N41) could push yields up across the curve. Political backlash against data centre power use, such as the proposed US tax (N07), shows energy-cost populism could spread to European utilities."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Stagflation persists: synchronized G7 hikes into slowing growth, strong dollar, equities choppy",
+     "probability": 0.45,
+     "evidence": [
+      "N41",
+      "N37",
+      "N02",
+      "N24",
+      "D10",
+      "D12",
+      "D13",
+      "N48"
+     ]
+    },
+    {
+     "name": "AI-led growth scare: doubts on AI capex and power economics hit mega-cap tech while yields fall",
+     "probability": 0.3,
+     "evidence": [
+      "N59",
+      "N07",
+      "N15",
+      "N55",
+      "D11",
+      "N42"
+     ]
+    },
+    {
+     "name": "Soft patch passes: new orders recover and the US-China truce lifts cyclicals and broad equity",
+     "probability": 0.25,
+     "evidence": [
+      "N03",
+      "N53",
+      "N56",
+      "N46",
+      "N31"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "Doubts on AI power economics favour equal weight over cap weighted US equity",
+     "fund": "XDEW",
+     "horizon": "3m",
+     "probability": 0.57,
+     "trigger": "A proposed per-kWh tax on AI data centres (N07), claims that inference capacity can double without new power plants (N15) and Malaysia cracking down on phantom data-centre demand (N55) undermine the volume story behind AI capex, while outlooks frame 2027 as make-or-break for AI (N59). Semiconductors (VVSM) and global tech (XDWT) are already in downtrends.",
+     "evidence": [
+      "N07",
+      "N15",
+      "N55",
+      "N59",
+      "N33",
+      "D01",
+      "D02"
+     ],
+     "chain": [
+      {
+       "step": "Policy and efficiency news cap the expected growth of AI power and compute demand",
+       "mechanism": "A data-centre power tax raises the marginal cost of AI capacity, and efficiency gains reduce how much hardware is needed per unit of inference. Both lower the expected spend on chips and infrastructure.",
+       "precedent": "The 2025 DeepSeek efficiency scare briefly repriced AI hardware names lower."
+      },
+      {
+       "step": "Cap-weighted indices carry heavy exposure to AI mega-caps",
+       "mechanism": "Lower expected AI capex compresses multiples of the largest index weights. VWCE and SXR8 carry that concentration.",
+       "precedent": "In 2022, during rate hikes, the equal-weight S&P beat cap weight as mega-cap tech de-rated."
+      },
+      {
+       "step": "Equal weight diversifies away from that concentration",
+       "mechanism": "XDEW has more weight in staples, healthcare, utilities and industrials, which are favoured in a stagflation regime.",
+       "precedent": "Equal weight outperformed in the 2000-2002 tech unwind."
+      }
+     ],
+     "priced_in": "Partly priced in. XDEW is up 5.3 over three months against VWCE at -2.8 and sits 5.7 above its 200-day average, so the rotation has started. It is a radar fund with no momentum score. The 12-month return of 20.4 vs 13.5 shows it is not stretched relative to its history.",
+     "falsified_if": [
+      "VVSM and XDWT reclaim uptrends within the horizon",
+      "Major hyperscalers raise capex guidance in January earnings and mega-caps lead the market again",
+      "The data-centre tax proposal gains no traction and efficiency claims are dismissed"
+     ],
+     "counter": "The Warren tax is a proposal with low odds of passing. Efficiency gains historically raise total compute demand (Jevons effect). A sharp AI-led rebound would leave equal weight lagging."
+    },
+    {
+     "title": "European rearmament momentum should lift defence stocks after a pause",
+     "fund": "DFEN",
+     "horizon": "6m",
+     "probability": 0.58,
+     "trigger": "Barclays flags a strengthening defence outlook for 2027 even as it warns on broader equity (N42). The UK Chief of Defence Staff warns of Russian pressure on Ukraine and NATO in 2027 (N28). Analysts call for a more European NATO and the next phase of rearmament (N13, N26), and the US is pushing allies for higher spending (N29).",
+     "evidence": [
+      "N42",
+      "N28",
+      "N13",
+      "N26",
+      "N29",
+      "N27",
+      "N30",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "Threat warnings and US pressure keep budget commitments rising into 2027",
+       "mechanism": "Year-start budget cycles turn political commitments into procurement contracts and order backlogs.",
+       "precedent": "After 2022, European defence stocks re-rated as budgets were lifted."
+      },
+      {
+       "step": "Orders give contractors growth that is uncorrelated with the slowing economy",
+       "mechanism": "Government demand is insensitive to the PMI slowdown (N03, N04), so defence earnings revisions diverge from the market in a stagflation regime.",
+       "precedent": "Defence outperformed broad equity during the 2022 drawdown."
+      },
+      {
+       "step": "The consolidated price leaves room for a re-rating",
+       "mechanism": "Defence names have stalled near their 200-day average, so new contract flow can restart relative strength.",
+       "precedent": "Defence names typically pause between budget cycles, then resume on contract news."
+      }
+     ],
+     "priced_in": "Little priced in recently. DFEN ranks 11 with a score of 60, is up only 2.5 over three months and 6.6 over twelve months, and sits -0.6 below its 200-day average with a down trend. The structural story is well known, but recent returns do not reflect fresh optimism.",
+     "falsified_if": [
+      "A Ukraine ceasefire deal sharply reduces the perceived threat",
+      "NATO accepts broad accounting changes that let members meet targets without new procurement (N27, N30)",
+      "DFEN falls further below its 200-day average over the next three months while VWCE rises"
+     ],
+     "counter": "The UK effort to widen what counts as defence spending (N27, N30) hints at creative accounting rather than new orders. Bruegel questions what past spending has bought (N43). Valuations of the sector were already rich before the pause."
+    },
+    {
+     "title": "Falling euro yields and defensive demand support listed infrastructure in a stagflation slowdown",
+     "fund": "IQQI",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "The euro area 10y AAA yield has fallen to 3.1589 from 3.5298 three months ago (D11) while growth slows to a six-month low (N03, N04, N53). Grid strain from data-centre load is still a policy topic (N55, N44). The owner's grid theme points here.",
+     "evidence": [
+      "D11",
+      "N03",
+      "N04",
+      "N53",
+      "N55",
+      "N44",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "A growth slowdown pulls long yields lower even as central banks hike at the front end",
+       "mechanism": "Expected weaker growth lowers term premia and long rates, which supports the valuations of long-duration regulated assets.",
+       "precedent": "In 2019, falling long yields during a growth scare lifted utilities and infrastructure."
+      },
+      {
+       "step": "Regulated, inflation-linked cash flows hold up in stagflation",
+       "mechanism": "Many infrastructure tariffs index to inflation (HICP at 3.7, D13), protecting real earnings while cyclicals see downgrades.",
+       "precedent": "Infrastructure held up relatively well in 2022 compared with growth equity."
+      },
+      {
+       "step": "Grid investment needs add a structural tailwind",
+       "mechanism": "Power demand from data centres and electrification expands regulated asset bases, even if AI demand is partly overstated (N55).",
+       "precedent": "Utility rate-base growth in 2024 to 2025 was tied to data-centre load."
+      }
+     ],
+     "priced_in": "Moderately priced in. IQQI ranks 5 with a score of 78 and is up 7.5 over three months, but it is only 3.3 above its 200-day average, so it is not stretched. Its 12-month return of 17.1 is in line with the defensive bid.",
+     "falsified_if": [
+      "The euro 10y AAA yield rises back above its level of three months ago",
+      "Hawkish ECB guidance on Dec 17 (N23) pushes long yields up sharply",
+      "A cyclical rally driven by better PMI new orders leaves defensives lagging"
+     ],
+     "counter": "The Fed is hiking and US yields are rising (N05, D10), which hurts rate-sensitive assets. If the growth scare fades, money rotates back to cyclicals, and infrastructure's lower beta would trail VWCE."
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "new:EUNH": {
+   "key": "new:EUNH",
+   "verdict": "drop",
+   "probability": 0.33,
+   "counter": "The outside view is weak: EUNH beat VWCE only 0.2 of the time over three months. HICP at 3.7 is still far above the 2.1 of a year ago, and the G7 hiking sweep (N41) plus a Fed that plans more hikes (N37) argue against a durable duration rally. Much of the move is already done: the 10y AAA yield fell from 3.5298 to 3.1589 and EUNH is up 2.6 over three months. PMI new orders and confidence are improving (N03), and the China truce extension (N56) could trigger an equity relief rally. A weaker euro (EUR/USD 1.0704 vs 1.146) also lifts VWCE's euro return directly, which hurts relative performance.",
+   "evidence": [
+    "D06",
+    "D11",
+    "D13",
+    "D12",
+    "N41",
+    "N37",
+    "N03",
+    "N56"
+   ],
+   "title_en": "Euro government bonds beat world equities as rate hikes deepen the eurozone slowdown.",
+   "title_nl": "Euro-staatsobligaties doen het beter dan wereldaandelen doordat renteverhogingen de eurozone afremmen."
+  },
+  "new:EXH3": {
+   "key": "new:EXH3",
+   "verdict": "drop",
+   "probability": 0.38,
+   "counter": "The base rate is only 0.28. The defensive rotation is crowded: EXH3 is up 14.3 over three months and sits 8.3 above its 200-day average. The weak-euro argument cuts both ways. VWCE holds mostly dollar assets, so EUR/USD falling from 1.146 to 1.0704 already boosts its euro return mechanically, while staples suffer from input-cost inflation with HICP at 3.7. A hawkish ECB on Dec 17 (N23) could lift the euro and reverse the translation effect.",
+   "evidence": [
+    "D12",
+    "D13",
+    "N23",
+    "N24",
+    "D01"
+   ],
+   "title_en": "European food and beverage shares gain from a weak euro and defensive demand.",
+   "title_nl": "Europese voedings- en drankenaandelen profiteren van een zwakke euro en defensieve vraag."
+  },
+  "new:EXH9": {
+   "key": "new:EXH9",
+   "verdict": "keep",
+   "probability": 0.54,
+   "counter": "With a base rate of 0.56 there is little edge beyond the outside view. Utilities are rate-sensitive, and the ECB, BoE and BoJ are all expected to hike (N41). US yields are rising after strong data (N05), and the Fed effective rate rose to 4.14 from 3.88, which could pull euro long yields back above 3.4116. High energy prices with HICP at 3.7 raise the risk of political intervention. Part of the move is already visible: EXH9 is up 7.2 over three months.",
+   "evidence": [
+    "D11",
+    "D10",
+    "D13",
+    "N41",
+    "N05",
+    "N48"
+   ],
+   "title_en": "European utilities beat world equities as long euro yields fall during the slowdown.",
+   "title_nl": "Europese nutsbedrijven verslaan wereldaandelen doordat de lange eurorente daalt tijdens de vertraging."
+  },
+  "new:DFEN": {
+   "key": "new:DFEN",
+   "verdict": "keep",
+   "probability": 0.6,
+   "counter": "The strong base rate of 0.72 reflects the post-2022 rearmament wave, which may be fading: DFEN is in a down trend, 0.6 below its 200-day average, and its 12m return of 6.6 trails VWCE at 13.5. The UK is seeking broader accounting of defence spending (N27, N30), which signals budget creativity rather than new orders. Bruegel questions what past spending bought (N43), and the fund carries US prime concentration exposed to US budget politics.",
+   "evidence": [
+    "N27",
+    "N30",
+    "N43",
+    "N42",
+    "N28",
+    "D01"
+   ],
+   "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+   "title_nl": "Druk om Europa te herbewapenen tilt defensieaandelen boven wereldaandelen uit volgend jaar."
+  },
+  "new:XDEW": {
+   "key": "new:XDEW",
+   "verdict": "drop",
+   "probability": 0.42,
+   "counter": "The base rate is only 0.32. The AI-doubt headlines are weak: the Warren data-centre tax is a proposal (N07), and efficiency claims (N15) historically expand total compute demand. Sell-side outlooks still call this the time to buy AI (N33). The rotation has largely played out, with XDEW up 5.3 vs VWCE at -2.8 over three months. Semiconductors are deeply oversold (VVSM -18.8 over three months, 12.3 below its 200-day average), which raises snap-back risk that would favour cap weight.",
+   "evidence": [
+    "N07",
+    "N15",
+    "N33",
+    "N59",
+    "D01",
+    "D02"
+   ],
+   "title_en": "Doubts about AI power economics favour equal weight over cap weighted US shares.",
+   "title_nl": "Twijfel over de stroomkosten van AI bevoordeelt gelijk gewogen boven marktgewogen Amerikaanse aandelen."
+  },
+  "new:IQQI": {
+   "key": "new:IQQI",
+   "verdict": "drop",
+   "probability": 0.44,
+   "counter": "The base rate is 0.34. IQQI is a global fund with large US exposure, where the Fed is hiking (4.14 from 3.88) and Treasury yields are rising (N05). That matters more than the fall in euro long yields to 3.1589. If PMI new orders keep improving (N03) or the China truce (N56) sparks risk-on, a lower-beta infrastructure fund would trail VWCE. Its 7.5 gain over three months already reflects the defensive bid.",
+   "evidence": [
+    "D10",
+    "N05",
+    "D11",
+    "N03",
+    "N56",
+    "D01"
+   ],
+   "title_en": "Falling euro yields and defensive demand support listed infrastructure during a stagflation slowdown.",
+   "title_nl": "Dalende eurorente en defensieve vraag steunen beursgenoteerde infrastructuur tijdens stagflatie."
+  }
+ },
+ "scenarios": [
+  [
+   {
+    "name": "Central banks keep hiking into a slowing economy; stagflation persists and equities stay under pressure",
+    "probability": 0.45,
+    "evidence": [
+     "N37",
+     "N41",
+     "N03",
+     "N04",
+     "N53",
+     "D10",
+     "D13",
+     "N42",
+     "N48"
+    ]
+   },
+   {
+    "name": "Inflation peaks and hikes stop early; growth stabilises on improving orders and risk assets rebound",
+    "probability": 0.3,
+    "evidence": [
+     "N03",
+     "D13",
+     "N56",
+     "N57",
+     "D11"
+    ]
+   },
+   {
+    "name": "Strong dollar and tighter policy trigger an EM, credit or currency accident and a sharper growth scare",
+    "probability": 0.25,
+    "evidence": [
+     "N01",
+     "N24",
+     "D12",
+     "D05",
+     "N48"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Stagflationary grind: G7 central banks keep hiking into slowing growth, the dollar stays strong and equities drift lower with narrow breadth",
+    "probability": 0.45,
+    "evidence": [
+     "N41",
+     "N37",
+     "N24",
+     "N42",
+     "N48",
+     "D10",
+     "D12",
+     "D13"
+    ]
+   },
+   {
+    "name": "Soft patch that stabilises: euro area new orders and confidence improve, inflation eases from its peak and long yields keep falling, so risk appetite returns gradually",
+    "probability": 0.35,
+    "evidence": [
+     "N03",
+     "N53",
+     "N56",
+     "D11",
+     "D13"
+    ]
+   },
+   {
+    "name": "Risk-off shock: dollar strength and Fed hikes trigger EM currency stress, or Russian pressure on NATO escalates, driving a sharper equity drawdown",
+    "probability": 0.2,
+    "evidence": [
+     "N01",
+     "N24",
+     "N28",
+     "N51",
+     "D05",
+     "D12"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Stagflation persists: synchronized G7 hikes into slowing growth, strong dollar, equities choppy",
+    "probability": 0.45,
+    "evidence": [
+     "N41",
+     "N37",
+     "N02",
+     "N24",
+     "D10",
+     "D12",
+     "D13",
+     "N48"
+    ]
+   },
+   {
+    "name": "AI-led growth scare: doubts on AI capex and power economics hit mega-cap tech while yields fall",
+    "probability": 0.3,
+    "evidence": [
+     "N59",
+     "N07",
+     "N15",
+     "N55",
+     "D11",
+     "N42"
+    ]
+   },
+   {
+    "name": "Soft patch passes: new orders recover and the US-China truce lifts cyclicals and broad equity",
+    "probability": 0.25,
+    "evidence": [
+     "N03",
+     "N53",
+     "N56",
+     "N46",
+     "N31"
+    ]
+   }
+  ]
+ ],
+ "rejected": []
+}

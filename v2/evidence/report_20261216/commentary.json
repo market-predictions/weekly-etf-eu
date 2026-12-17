@@ -1,0 +1,70 @@
+{
+ "source": {
+  "en": "ai:claude-sonnet:attempt1",
+  "nl": "ai:claude-sonnet:attempt1"
+ },
+ "problems": {
+  "en": [],
+  "nl": []
+ },
+ "en": {
+  "headline": "Portfolio fell 3.63% since start, trailing its benchmark by 0.95 points.",
+  "what_happened": "The portfolio fell 2.07% this week, against a 2.16% fall for the benchmark (70% VWCE, 30% EUNA). Since the start on 2026-08-14 it is down 3.63%, versus 2.68% for the benchmark.",
+  "why": "Since the start, VanEck Defense (DFEN) cost 2.05 points: it fell 8.89% from a 12.1% start weight. iShares Digital Security (L0CK) offset 1.30 points, rising 12.29% from a 10.4% start weight.",
+  "what_we_do": "The rules made four buys. Cash of 11.8% was above the 5% ceiling, so two funds were topped up. Two satellites at 3.3% were resized toward their 8.0% target. Buys were scaled to 67% of target by the cash limit. Nothing was deferred.",
+  "trades": [
+   {
+    "id": "2B70",
+    "text": "Bought 4 shares for 40 euros: cash of 11.8% was above the 5% ceiling, so the fund was topped up toward its 8.0% target."
+   },
+   {
+    "id": "CBUF",
+    "text": "Bought 381 shares for 3060 euros: weight of 3.3% was below the 8.0% target by more than the 2-point band."
+   },
+   {
+    "id": "IQQ0",
+    "text": "Bought 42 shares for 3031 euros: weight of 3.3% was below the 8.0% target by more than the 2-point band."
+   },
+   {
+    "id": "VWCE",
+    "text": "Bought 3 shares for 485 euros: cash of 11.8% was above the 5% ceiling, so the fund was topped up toward its 39.9% target."
+   }
+  ],
+  "markets": "World equity fell 3.29% this week, with European equity down 4.07% and US equity down 3.07%. Euro government bonds rose 0.25%, while gold fell 2.77%. The ECB deposit rate stayed at 2.5%. Euro area inflation was 3.7% in November, down from 4.0% a month earlier. EUR/USD stood at 1.0704.",
+  "watch": [
+   "Market breadth is 43.8% against a 40% threshold, and the world equity trend is down.",
+   "Held funds L0CK, 2B70, CBUF and IQQ0 hold ranks 1 to 4; their rank is monitored.",
+   "Radar fund IQQI (rank 5, score 78) is information only, against an entry threshold of 93."
+  ]
+ },
+ "nl": {
+  "headline": "Portefeuille daalde sinds de start 3,63%, meer dan de benchmark met 2,68%.",
+  "what_happened": "Deze week daalde de portefeuille 2,07%, de benchmark 2,16%. Sinds de start op 2026-08-14 daalde de portefeuille 3,63% tegen 2,68% voor de benchmark: een achterstand van 0,95 procentpunt.",
+  "why": "VanEck Defense (DFEN) kostte 2,05 punt: het fonds daalde 8,89% bij een startgewicht van 12,1%. iShares Digital Security (L0CK) leverde 1,30 punt op, met 12,29% rendement bij 10,4% startgewicht.",
+  "what_we_do": "De kasquote van 11,8% lag boven het plafond van 5%, dus de regels kopen bij. Twee satellietfondsen zaten ver onder hun doelgewicht van 8,0% en zijn aangevuld. De aankopen zijn teruggebracht tot 67% van het doel. Uitgestelde wijzigingen zijn er niet.",
+  "trades": [
+   {
+    "id": "2B70",
+    "text": "Koop 4 aandelen à 10,01 (40 euro): kas 11,8% boven het plafond van 5%, dus bijkopen richting doelgewicht 8,0%."
+   },
+   {
+    "id": "CBUF",
+    "text": "Koop 381 aandelen à 8,03 (3060 euro): gewicht 3,3% tegen doel 8,0%, buiten de bandbreedte van 2 punt."
+   },
+   {
+    "id": "IQQ0",
+    "text": "Koop 42 aandelen à 72,17 (3031 euro): gewicht 3,3% tegen doel 8,0%, buiten de bandbreedte van 2 punt."
+   },
+   {
+    "id": "VWCE",
+    "text": "Koop 3 aandelen à 161,68 (485 euro): kas 11,8% boven het plafond van 5%, dus bijkopen richting doelgewicht 39,9%."
+   }
+  ],
+  "markets": "Alle aandelenmarkten daalden: wereldwijd 3,29%, Europa 4,07%, de VS 3,07%. Euro-staatsobligaties stegen 0,25%, goud daalde 2,77%. De ECB-depositorente bleef 2,5%, de inflatie in de eurozone was 3,7% (4,0% een maand eerder) en de Amerikaanse federal funds-rente 4,14%.",
+  "watch": [
+   "De marktbreedte is 43,8%, dicht bij de drempel van 40%; de wereldwijde trend staat op neer.",
+   "De koers van iShares Global Water (IQQQ) is nog niet geverifieerd.",
+   "De radar heeft geen kandidaten; de instapdrempel is score 93. Alleen ter informatie."
+  ]
+ }
+}

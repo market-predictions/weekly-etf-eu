@@ -1,0 +1,766 @@
+{
+ "next_id": 7,
+ "theses": [
+  {
+   "id": "T001",
+   "created": "2026-12-16",
+   "status": "active",
+   "fund": "DFEN",
+   "horizon": "6m",
+   "probability": 0.6,
+   "probability_proposed": 0.575,
+   "agreement": 2,
+   "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+   "title_nl": "Druk om Europa te herbewapenen tilt defensieaandelen boven wereldaandelen uit volgend jaar.",
+   "trigger": "The UK Chief of Defence Staff warns of Russian pressure on Ukraine and NATO in 2027 (N28). Barclays sees a stronger defence outlook for 2027 while warning of further equity downside (N42). The US is pushing allies to spend more (N26, N29).",
+   "evidence": [
+    "N28",
+    "N42",
+    "N26",
+    "N29",
+    "N13",
+    "N43",
+    "D01"
+   ],
+   "chain": [
+    {
+     "step": "Explicit military warnings about 2027 and US pressure turn budget pledges into procurement urgency",
+     "mechanism": "Governments front-load orders for munitions, air defence and armour when a threat window is named. That gives multi-year visibility on order books.",
+     "precedent": "After February 2022, European defence order backlogs and sector multiples rose while broad equities fell."
+    },
+    {
+     "step": "A falling equity market with growth worries favours earnings that are funded by governments rather than by the economic cycle",
+     "mechanism": "Defence revenue depends on budgets, not on PMIs. Relative performance improves when cyclical earnings are being cut, as Barclays expects.",
+     "precedent": "In 2022 defence outperformed world equities during a stagflationary drawdown."
+    },
+    {
+     "step": "DFEN has lagged after a strong prior run, so news flow lands on positioning that has reset",
+     "mechanism": "Underperformance and a price just below the 200-day average leave room for re-rating when contract news arrives early in the year.",
+     "precedent": "Defence pullbacks in 2023 resolved upward once new framework contracts were announced."
+    }
+   ],
+   "priced_in": "Little is priced in. DFEN ranks 11 with a score of 60 and a down trend, and sits -0.6% below its 200-day average. Its 12m return of 6.6% trails VWCE at 13.5%. Its 3m return of 2.5% beats VWCE at -2.8% (D01), so some relative strength is already visible.",
+   "falsified_if": [
+    "NATO accepts broader UK-style accounting of defence spending and other allies follow, so headline targets are met without new equipment orders",
+    "A credible Russia-Ukraine ceasefire framework emerges in the next three months",
+    "DFEN still trails VWCE after three months despite negative world equity breadth"
+   ],
+   "counter": "The strong base rate of 0.72 reflects the post-2022 rearmament wave, which may be fading: DFEN is in a down trend, 0.6 below its 200-day average, and its 12m return of 6.6 trails VWCE at 13.5. The UK is seeking broader accounting of defence spending (N27, N30), which signals budget creativity rather than new orders. Bruegel questions what past spending bought (N43), and the fund carries US prime concentration exposed to US budget politics.",
+   "verdict": "keep",
+   "model": "opus",
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "base_rate": 0.72,
+   "trend_up_at_entry": false,
+   "history": [
+    [
+     "2026-12-16",
+     0.6
+    ]
+   ],
+   "entry_close": 53.52,
+   "entry_vwce": 161.68,
+   "sources": [
+    {
+     "title": "NATO Must Become More European To Remain Transatlantic - Atlantik-Brücke e.V.",
+     "source": "Atlantik-Brücke e.V.",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkVkU1F3YmFFNXBQWlV5c2J4NkZFV29UeEtPMTdIdFJDUFRJQndYN3owdFZNMXJINXRjcC1RUEVLSzJSQk9pYjJXRkhkaEM3MVhTUkp0XzZtRmZ1d3E4cXBKbXQ2NnMzd1lpcEEtYXZnYmF2Q0xRaGxUQ2gzOTI3WS1GWFcwWTZlX3JmQzhZVjFxUQ?oc=5",
+     "feed": "News - defence",
+     "nid": "N13"
+    },
+    {
+     "title": "U.S. Strategy and the Next Phase of European Rearmament - Institute for National Strategic Studies (INSS)",
+     "source": "Institute for National Strategic Studies (INSS)",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMWpOd0FVT25iMDFHNUJvMk1hSVpJaUtqUjcxOWpUR2JsMFk5bVpXVjlsSnVTcEhfSlFkRW1DLTFmYmE2Z214ZTBOOTNKZzMzUm5US2FzSEJqVWZPbHNYR0tOZG4zREFrbEZJbE5SMnNrNUY3QjFoR2RmclZVeUJrZ2M5QjkydWtHcVFqQ1QtcUU5SmhiaS1ITUV6dTgwZFpLSjgtX2I2X1ZNLTVpWkItT1MybHJtLW5TSGFaU0M0VVh",
+     "feed": "News - defence",
+     "nid": "N26"
+    },
+    {
+     "title": "CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture - Royal United Services Institute (RUSI)",
+     "source": "Royal United Services Institute (RUSI)",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU01RUZlb1hCWl9YRXJCOHZPcURwRVM1VEFfRkhPa2FVb2o3ejc2OGdveThLY0V5c2lpN1BIWXAwRDExQWFrUjN2UTZMZ3B2RTlxNGdhWFlHVVVxekJobjhLMEI2b2pYNWtfcGJTLW5ET3pZeS1RbElkNnEzUEM5MVJjY1dPd21sbkFRQnNTSWh4bml5NW9MOGhiRFQ1U1VOMTVLOWp0M0ExX29jb2c?oc=5",
+     "feed": "News - defence",
+     "nid": "N28"
+    },
+    {
+     "title": "U.S. Leverages NATO Rearmament to Expand Security Influence, Presses Asia and Latin America for Higher Defense Spending - economy.ac",
+     "source": "economy.ac",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dEl1Mnk3VW1qOS1FMGRpR2ZHUU5qSzA5d3E4S0pSLVMzcDZCRm9KOXU0U2pQN3U0WTFTUzBzUHdUM21hRm9xX3lldk1BalJjU1ZNQUhrS1dIZw?oc=5",
+     "feed": "News - defence",
+     "nid": "N29"
+    },
+    {
+     "title": "Barclays Warns of Further Equity Market Downside as Defence Sector Outlook Strengthens for 2027 - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVk5ubXU3QWFhdDJMVXZkNGZIYnNHU0J3N3dQanR1V0kwUUV3bkVHempvOWhqbklPZXVJWlFEN2N5aXVQekhBQ092UjhsRUhUNkV2NDFoZk4zalBFYlNtSlNsczVpY3p0UUZKZ3VDQ1BZb01yZGM3MGFtU1VBTmMxWE9fOUR2SzZUWUhIeEFVU0VyR1JWdHpfWWxQUm56cHlTYjNJ?oc=5",
+     "feed": "News - markets",
+     "nid": "N42"
+    },
+    {
+     "title": "What has Europe’s post-2014 defence spending increase bought? - Bruegel",
+     "source": "Bruegel",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzNqVnJmU21PX0ZzdklWRDZuaUxtcnJ5UFFPaVYwRTExLW9fM201X3psYmczYTF2V1dJczVSZGpqMTVSdXh1dE5iYUJMOGJ3b0gxMFVySGtqd052YVJpRWRSYWJIZWtyTDBLemhyQUJhbUN0RWtpVWxETjY5dUdQVVZyTDBrV285SHVRNU5feXpPVE1zbTV3?oc=5",
+     "feed": "News - defence",
+     "nid": "N43"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -3.29,
+     "return_3m_pct": -2.8,
+     "return_12m_pct": 13.5,
+     "did": "D01"
+    }
+   ]
+  },
+  {
+   "id": "T002",
+   "created": "2026-12-16",
+   "status": "active",
+   "fund": "EXH9",
+   "horizon": "6m",
+   "probability": 0.54,
+   "probability_proposed": 0.55,
+   "agreement": 2,
+   "title_en": "European utilities beat world equities as long euro yields fall during the slowdown.",
+   "title_nl": "Europese nutsbedrijven verslaan wereldaandelen doordat de lange eurorente daalt tijdens de vertraging.",
+   "trigger": "Euro area long yields fell over three months (D11) despite ECB hike expectations (N41), activity is slowing (N03, N53), and world equities are in a downtrend with dip buyers retreating (N48, D01).",
+   "evidence": [
+    "D11",
+    "N41",
+    "N03",
+    "N53",
+    "N48",
+    "D01",
+    "N14",
+    "N07"
+   ],
+   "chain": [
+    {
+     "step": "Falling long yields lower discount rates for regulated, bond-like cash flows",
+     "mechanism": "Utility valuations are long-duration and move inversely with long yields, not the policy rate",
+     "precedent": "2019: European utilities outperformed as Bund yields fell during the manufacturing slowdown"
+    },
+    {
+     "step": "Stagflation favours earnings with inflation-indexed regulated returns",
+     "mechanism": "Many European grid assets have inflation-linked allowed returns, protecting real earnings as growth slows",
+     "precedent": "In 2022, regulated networks held up better than the broad market"
+    },
+    {
+     "step": "Electricity demand from data centres adds a growth leg without US policy risk",
+     "mechanism": "AI power demand (N14) supports grid capex, while a proposed US data-centre power tax (N07) is a risk mainly for US names, not European utilities",
+     "precedent": "2024: European utilities rerated on grid-investment plans"
+    }
+   ],
+   "priced_in": "Moderately. EXH9 (radar only) is up 7.2 over three months and 3.5 above its 200-day average, a clear but not extreme move relative to staples and healthcare; a six-month horizon leaves room for further rerating if yields keep falling.",
+   "falsified_if": [
+    "Euro area 10y AAA yield moves back above its one-month-ago level of 3.4116",
+    "EU-level windfall taxes or price caps return",
+    "VWCE resumes an uptrend with breadth above 50"
+   ],
+   "counter": "With a base rate of 0.56 there is little edge beyond the outside view. Utilities are rate-sensitive, and the ECB, BoE and BoJ are all expected to hike (N41). US yields are rising after strong data (N05), and the Fed effective rate rose to 4.14 from 3.88, which could pull euro long yields back above 3.4116. High energy prices with HICP at 3.7 raise the risk of political intervention. Part of the move is already visible: EXH9 is up 7.2 over three months.",
+   "verdict": "keep",
+   "model": "opus",
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "base_rate": 0.56,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-16",
+     0.54
+    ]
+   ],
+   "entry_close": 59.38,
+   "entry_vwce": 161.68,
+   "sources": [
+    {
+     "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEtBMW5sNHhDTDh5dGE4SDU1N1lHZXRaLTJ0MzR5a2FVbjJ2OElwdWpyZ1JVTFhxNFBSaXA4Qmkxd3ZleDJNeGhDekxidXkxek52LU85dUpfVlhteHoyTTBMcjVkcEdPaDJqbkV4Qnh3UmxiUFVUUzNpQmkyd0hnTW0wTkM0VnNESUxNSXh4bUlfek9GTkVkRmFzUTAzWDd2NV80dE1TaDRmMVJ5a19pNHJoVWp4TUEzbDdpU3ZNMW9",
+     "feed": "News - inflation",
+     "nid": "N03"
+    },
+    {
+     "title": "Warren’s AI Data Center Tax: 10 to 20 Cents per kWh - shattered.io",
+     "source": "shattered.io",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY1EzVURnYUxMaERmdnY5aG5BeHBfN0VWd3I3MFVKaHZtUnhvdURGWHNYZXVtcWc2cERkUWRKbTVFN0ZUeGgxOHh4aTRKUUZ5TW1RRjNpd19WOWpOQTdwME0zYXFLbTdUZk0zZWN3MTIwSHRhdWhBd0xVc2IxVGlueXA5dV9xQQ?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N07"
+    },
+    {
+     "title": "3 Stocks Retail Investors Are Watching for AI Data Center Power Demand - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1ZBc3N5bDdVeVlhNVlZT1QtOHFPWEZtWnJVdVpoR1E1YmwxaWZIbUM0b01pR2t5bWlFVEpyWkJyUGZYVDc4THF3emJJS1puVXJ2bHgwWEwxQ0hpU3c2YUI3VS1pTFdMS1FQaF9ud0g2b3RoMzNzTDJzYXp3dTFrUHUxWXpHLWFMaUwwdUtlU21fMWM1Y1U2MHMxaUp6b1dL?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N14"
+    },
+    {
+     "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+     "feed": "News - central banks",
+     "nid": "N41"
+    },
+    {
+     "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRUwzV1dFa1dpb1hLbVNaZmNPNThrOUZucENyeEZ0MkJHdEtQMXFVdDUtX1hCbHl5UFFkdFBnOG8?oc=5",
+     "feed": "News - markets",
+     "nid": "N48"
+    },
+    {
+     "title": "The eurozone economy has entered a soft patch - ING Think",
+     "source": "ING Think",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWhBbEwyZjVkV2tSdE5GcnVmSnRTRlZFY0pWVm1fTTRXY3NXd0NITWxMS1RNYzczYXlRbDZkNjVmUjNHLVB5MmNqaHIwU2I5XzNKaFhqSmdBSDZBOGxlWU41NERFLUZsZHN6bWZhY2VjTWgxbmh1alJBX1M4TmdpOVQzUWZkamhSMkVwbg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N53"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -3.29,
+     "return_3m_pct": -2.8,
+     "return_12m_pct": 13.5,
+     "did": "D01"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-15",
+     "value": 3.1589,
+     "value_1m_ago": 3.4116,
+     "value_3m_ago": 3.5298,
+     "value_1y_ago": 2.9238,
+     "did": "D11"
+    }
+   ]
+  },
+  {
+   "id": "T003",
+   "created": "2026-12-16",
+   "status": "rejected",
+   "fund": "IQQI",
+   "horizon": "3m",
+   "probability": 0.44,
+   "probability_proposed": 0.55,
+   "agreement": 1,
+   "title_en": "Falling euro yields and defensive demand support listed infrastructure during a stagflation slowdown.",
+   "title_nl": "Dalende eurorente en defensieve vraag steunen beursgenoteerde infrastructuur tijdens stagflatie.",
+   "trigger": "The euro area 10y AAA yield has fallen to 3.1589 from 3.5298 three months ago (D11) while growth slows to a six-month low (N03, N04, N53). Grid strain from data-centre load is still a policy topic (N55, N44). The owner's grid theme points here.",
+   "evidence": [
+    "D11",
+    "N03",
+    "N04",
+    "N53",
+    "N55",
+    "N44",
+    "D01"
+   ],
+   "chain": [
+    {
+     "step": "A growth slowdown pulls long yields lower even as central banks hike at the front end",
+     "mechanism": "Expected weaker growth lowers term premia and long rates, which supports the valuations of long-duration regulated assets.",
+     "precedent": "In 2019, falling long yields during a growth scare lifted utilities and infrastructure."
+    },
+    {
+     "step": "Regulated, inflation-linked cash flows hold up in stagflation",
+     "mechanism": "Many infrastructure tariffs index to inflation (HICP at 3.7, D13), protecting real earnings while cyclicals see downgrades.",
+     "precedent": "Infrastructure held up relatively well in 2022 compared with growth equity."
+    },
+    {
+     "step": "Grid investment needs add a structural tailwind",
+     "mechanism": "Power demand from data centres and electrification expands regulated asset bases, even if AI demand is partly overstated (N55).",
+     "precedent": "Utility rate-base growth in 2024 to 2025 was tied to data-centre load."
+    }
+   ],
+   "priced_in": "Moderately priced in. IQQI ranks 5 with a score of 78 and is up 7.5 over three months, but it is only 3.3 above its 200-day average, so it is not stretched. Its 12-month return of 17.1 is in line with the defensive bid.",
+   "falsified_if": [
+    "The euro 10y AAA yield rises back above its level of three months ago",
+    "Hawkish ECB guidance on Dec 17 (N23) pushes long yields up sharply",
+    "A cyclical rally driven by better PMI new orders leaves defensives lagging"
+   ],
+   "counter": "The base rate is 0.34. IQQI is a global fund with large US exposure, where the Fed is hiking (4.14 from 3.88) and Treasury yields are rising (N05). That matters more than the fall in euro long yields to 3.1589. If PMI new orders keep improving (N03) or the China truce (N56) sparks risk-on, a lower-beta infrastructure fund would trail VWCE. Its 7.5 gain over three months already reflects the defensive bid.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "technology, industry and long structural trends (AI, electrification, demographics, defence)",
+   "lens_nl": "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)",
+   "base_rate": 0.34,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-16",
+     0.44
+    ]
+   ],
+   "entry_close": 35.13,
+   "entry_vwce": 161.68,
+   "sources": [
+    {
+     "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEtBMW5sNHhDTDh5dGE4SDU1N1lHZXRaLTJ0MzR5a2FVbjJ2OElwdWpyZ1JVTFhxNFBSaXA4Qmkxd3ZleDJNeGhDekxidXkxek52LU85dUpfVlhteHoyTTBMcjVkcEdPaDJqbkV4Qnh3UmxiUFVUUzNpQmkyd0hnTW0wTkM0VnNESUxNSXh4bUlfek9GTkVkRmFzUTAzWDd2NV80dE1TaDRmMVJ5a19pNHJoVWp4TUEzbDdpU3ZNMW9",
+     "feed": "News - inflation",
+     "nid": "N03"
+    },
+    {
+     "title": "Eurozone Business Activity Slows as Top Economies Disappoint - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUJxYlFaZFJSZ2ppNmQ3eUVOR0U5SXZQVE1GMXppSy0wQ2FmY29Fc3V1Um9WbU5yUDd3NjBPQ2lKZWlVVkZzQkdveDRJTVY5YTZSWUgxMTVyZm9QeVRWMmNTN29wN2tlSmMtMExrT2hnTHk0MG00VkJmNW1Lb2lHLXdVMm1Nak1wYkdRcmFmQTdqRFF6T200aWlONkk2MUk3QUpwV05lS0F4Njg5QmFOSg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N04"
+    },
+    {
+     "title": "Power and Allies: Keeping America Ahead in the AI Race with China - Advancing American Freedom",
+     "source": "Advancing American Freedom",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWdnamZQdlUxNkxiRDFaM0pSSWRaYTlRLXF3SXpLWGRiUEFKZlpnR2N0RjNSSDdlNF9vRVpwNUxxTnNObU5Ea3lMMzFiYndIRWo1RDd1LTdwOHEtcnVVOXhjOEoxUGtSOWlhbkhXTHhKNUJjY2RSdDRyVWhDZ1MxUFJvdm81T1hGekctV1JaOGtqdXhvZFJ4TDB4NFpTUnVVbmQwUGl5VFVkUUE?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N44"
+    },
+    {
+     "title": "The eurozone economy has entered a soft patch - ING Think",
+     "source": "ING Think",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWhBbEwyZjVkV2tSdE5GcnVmSnRTRlZFY0pWVm1fTTRXY3NXd0NITWxMS1RNYzczYXlRbDZkNjVmUjNHLVB5MmNqaHIwU2I5XzNKaFhqSmdBSDZBOGxlWU41NERFLUZsZHN6bWZhY2VjTWgxbmh1alJBX1M4TmdpOVQzUWZkamhSMkVwbg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N53"
+    },
+    {
+     "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTVsTnc4eUxDU1ozTUlJcWRvd0lQNmoySmlma1JJNXlZSEpnUUE5WXRLbU03SEl4LXJNdzllZjB6Wkt2Mzdva0xwUjJCTWhRX2tEZTVxV1c4eTlpZE0weW1rMFRuMDIyZ3RkMVFMejhOVk1DaXdRazM0cjJKdlR6WXdRTzNUVWU3LWRnZk45bVNiWi0wTC1mQ3dUVmFwZEN3Sm9vOEIyN1piRV9TYjdhbzU2am9EMXppVHRjTEdzWQ?",
+     "feed": "News - AI and power",
+     "nid": "N55"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -3.29,
+     "return_3m_pct": -2.8,
+     "return_12m_pct": 13.5,
+     "did": "D01"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-15",
+     "value": 3.1589,
+     "value_1m_ago": 3.4116,
+     "value_3m_ago": 3.5298,
+     "value_1y_ago": 2.9238,
+     "did": "D11"
+    }
+   ]
+  },
+  {
+   "id": "T004",
+   "created": "2026-12-16",
+   "status": "rejected",
+   "fund": "XDEW",
+   "horizon": "3m",
+   "probability": 0.42,
+   "probability_proposed": 0.57,
+   "agreement": 1,
+   "title_en": "Doubts about AI power economics favour equal weight over cap weighted US shares.",
+   "title_nl": "Twijfel over de stroomkosten van AI bevoordeelt gelijk gewogen boven marktgewogen Amerikaanse aandelen.",
+   "trigger": "A proposed per-kWh tax on AI data centres (N07), claims that inference capacity can double without new power plants (N15) and Malaysia cracking down on phantom data-centre demand (N55) undermine the volume story behind AI capex, while outlooks frame 2027 as make-or-break for AI (N59). Semiconductors (VVSM) and global tech (XDWT) are already in downtrends.",
+   "evidence": [
+    "N07",
+    "N15",
+    "N55",
+    "N59",
+    "N33",
+    "D01",
+    "D02"
+   ],
+   "chain": [
+    {
+     "step": "Policy and efficiency news cap the expected growth of AI power and compute demand",
+     "mechanism": "A data-centre power tax raises the marginal cost of AI capacity, and efficiency gains reduce how much hardware is needed per unit of inference. Both lower the expected spend on chips and infrastructure.",
+     "precedent": "The 2025 DeepSeek efficiency scare briefly repriced AI hardware names lower."
+    },
+    {
+     "step": "Cap-weighted indices carry heavy exposure to AI mega-caps",
+     "mechanism": "Lower expected AI capex compresses multiples of the largest index weights. VWCE and SXR8 carry that concentration.",
+     "precedent": "In 2022, during rate hikes, the equal-weight S&P beat cap weight as mega-cap tech de-rated."
+    },
+    {
+     "step": "Equal weight diversifies away from that concentration",
+     "mechanism": "XDEW has more weight in staples, healthcare, utilities and industrials, which are favoured in a stagflation regime.",
+     "precedent": "Equal weight outperformed in the 2000-2002 tech unwind."
+    }
+   ],
+   "priced_in": "Partly priced in. XDEW is up 5.3 over three months against VWCE at -2.8 and sits 5.7 above its 200-day average, so the rotation has started. It is a radar fund with no momentum score. The 12-month return of 20.4 vs 13.5 shows it is not stretched relative to its history.",
+   "falsified_if": [
+    "VVSM and XDWT reclaim uptrends within the horizon",
+    "Major hyperscalers raise capex guidance in January earnings and mega-caps lead the market again",
+    "The data-centre tax proposal gains no traction and efficiency claims are dismissed"
+   ],
+   "counter": "The base rate is only 0.32. The AI-doubt headlines are weak: the Warren data-centre tax is a proposal (N07), and efficiency claims (N15) historically expand total compute demand. Sell-side outlooks still call this the time to buy AI (N33). The rotation has largely played out, with XDEW up 5.3 vs VWCE at -2.8 over three months. Semiconductors are deeply oversold (VVSM -18.8 over three months, 12.3 below its 200-day average), which raises snap-back risk that would favour cap weight.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "technology, industry and long structural trends (AI, electrification, demographics, defence)",
+   "lens_nl": "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)",
+   "base_rate": 0.32,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-16",
+     0.42
+    ]
+   ],
+   "entry_close": 108.56,
+   "entry_vwce": 161.68,
+   "sources": [
+    {
+     "title": "Warren’s AI Data Center Tax: 10 to 20 Cents per kWh - shattered.io",
+     "source": "shattered.io",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY1EzVURnYUxMaERmdnY5aG5BeHBfN0VWd3I3MFVKaHZtUnhvdURGWHNYZXVtcWc2cERkUWRKbTVFN0ZUeGgxOHh4aTRKUUZ5TW1RRjNpd19WOWpOQTdwME0zYXFLbTdUZk0zZWN3MTIwSHRhdWhBd0xVc2IxVGlueXA5dV9xQQ?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N07"
+    },
+    {
+     "title": "Exclusive: Neuralwatt says it can double inference capacity without new power plants — here’s how - TechCrunch",
+     "source": "TechCrunch",
+     "date": "2026-12-15",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUk1xQUwwMFZYUnpNTUdNSmVuRGxoNEtvajk2YXBleW1hWFNHMHgtaVBkRUJhUDE2cThzMVhQd1gxcHZnTGdUWFVuVDRVT0pFRWVQVDJuM2F0WlRZNGhuUWNDTEw0bzNPN3FsdTBfb1A2SDE4WExISERKaENjNWdpendmR3NRVmtZUGZKRXJ5ZURzWHFvcWVFRWw0ckxzd2J6RmZGV2lMZnVMTmJseENqbGt6X3BvaFNZRXc?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N15"
+    },
+    {
+     "title": "2027 Tech Sector Outlook: This Is The Time To Buy AI (NASDAQ:SMH) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWlZYXzFjQjFCOUxhZ3RmUThWX3pZel96T1FOclEwTjdfX2lPMksxY2J4WUhOUWpocGZBY3VEdFdmZmNidkpqa09mNUNzNUtBWEtheE9XNUdqTFFhc1VTVmx0ckNmNnVGdWZ2akhVNFpUSzRFX3A3RlV4N1JpbG45WUdfMjdxR2d3ckdhODR6SmU4dHhWOEtR?oc=5",
+     "feed": "News - markets",
+     "nid": "N33"
+    },
+    {
+     "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTVsTnc4eUxDU1ozTUlJcWRvd0lQNmoySmlma1JJNXlZSEpnUUE5WXRLbU03SEl4LXJNdzllZjB6Wkt2Mzdva0xwUjJCTWhRX2tEZTVxV1c4eTlpZE0weW1rMFRuMDIyZ3RkMVFMejhOVk1DaXdRazM0cjJKdlR6WXdRTzNUVWU3LWRnZk45bVNiWi0wTC1mQ3dUVmFwZEN3Sm9vOEIyN1piRV9TYjdhbzU2am9EMXppVHRjTEdzWQ?",
+     "feed": "News - AI and power",
+     "nid": "N55"
+    },
+    {
+     "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
+     "source": "Morningstar",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjFDUVNnUktSUXpINmwzZUdGb0pCSjJJN0VBanAyUFpjUUcxT2hyUEdSN1dxSW9WSW1hZG1YQUp4T3NrLVY2UXQzS2ZlX2Q4bWROejNSbm1zVzMwWTZPZ05vbEdUWkk0NDFPWGo5UWF1bjVUeENrQXgxVk11Ym5iUnlhT3RYbXR6a2I3M3lCQU9DMmhqdHpUeW94d2g0cVpEbUo2VWx3?oc=5",
+     "feed": "News - markets",
+     "nid": "N59"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -3.29,
+     "return_3m_pct": -2.8,
+     "return_12m_pct": 13.5,
+     "did": "D01"
+    },
+    {
+     "what": "US equity (S&P 500) (SXR8)",
+     "week_pct": -3.07,
+     "return_3m_pct": -1.8,
+     "return_12m_pct": 13.2,
+     "did": "D02"
+    }
+   ]
+  },
+  {
+   "id": "T005",
+   "created": "2026-12-16",
+   "status": "rejected",
+   "fund": "EXH3",
+   "horizon": "3m",
+   "probability": 0.38,
+   "probability_proposed": 0.56,
+   "agreement": 1,
+   "title_en": "European food and beverage shares gain from a weak euro and defensive demand.",
+   "title_nl": "Europese voedings- en drankenaandelen profiteren van een zwakke euro en defensieve vraag.",
+   "trigger": "EUR/USD fell from 1.146 to 1.0704 in three months (D12) as the dollar sits near a 21-month high (N24) and the Fed raised rates again with more planned (N37, D10), while the eurozone slows (N03, N04).",
+   "evidence": [
+    "D12",
+    "N24",
+    "N37",
+    "D10",
+    "N03",
+    "N04",
+    "N42",
+    "N48"
+   ],
+   "chain": [
+    {
+     "step": "Policy divergence keeps the dollar strong",
+     "mechanism": "Fed effective rate up from 3.88 to 4.14 while the ECB deposit rate held at 2.5 widens the rate gap and supports USD",
+     "precedent": "2014-2015 Fed-ECB divergence drove a large euro decline"
+    },
+    {
+     "step": "Weak euro inflates reported earnings of European staples",
+     "mechanism": "Large European food and beverage groups earn a big share of revenue in dollars and EM; translation into euros lifts EPS guidance at the next reporting round",
+     "precedent": "In 2015, euro weakness produced positive currency effects for Nestlé-type multinationals' reported sales"
+    },
+    {
+     "step": "Defensive rotation in a stagflationary, falling-breadth market",
+     "mechanism": "Staples have pricing power and low cyclicality while VWCE carries heavy tech and cyclical exposure",
+     "precedent": "2022 stagflation: staples beat world equity indices"
+    }
+   ],
+   "priced_in": "Substantially. EXH3 (radar only) is up 14.3 over three months and 8.3 above its 200-day average, so the defensive rotation is visible. The currency translation boost mostly shows up in reported earnings in the coming results season, which has not yet happened, so a smaller residual edge remains.",
+   "falsified_if": [
+    "EUR/USD rebounds above its one-month-ago level of 1.1014",
+    "VWCE recovers strongly in a risk-on rally led by tech",
+    "Results season shows margin squeeze from input costs outweighing currency gains"
+   ],
+   "counter": "The base rate is only 0.28. The defensive rotation is crowded: EXH3 is up 14.3 over three months and sits 8.3 above its 200-day average. The weak-euro argument cuts both ways. VWCE holds mostly dollar assets, so EUR/USD falling from 1.146 to 1.0704 already boosts its euro return mechanically, while staples suffer from input-cost inflation with HICP at 3.7. A hawkish ECB on Dec 17 (N23) could lift the euro and reverse the translation effect.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "base_rate": 0.28,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-16",
+     0.38
+    ]
+   ],
+   "entry_close": 70.41,
+   "entry_vwce": 161.68,
+   "sources": [
+    {
+     "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEtBMW5sNHhDTDh5dGE4SDU1N1lHZXRaLTJ0MzR5a2FVbjJ2OElwdWpyZ1JVTFhxNFBSaXA4Qmkxd3ZleDJNeGhDekxidXkxek52LU85dUpfVlhteHoyTTBMcjVkcEdPaDJqbkV4Qnh3UmxiUFVUUzNpQmkyd0hnTW0wTkM0VnNESUxNSXh4bUlfek9GTkVkRmFzUTAzWDd2NV80dE1TaDRmMVJ5a19pNHJoVWp4TUEzbDdpU3ZNMW9",
+     "feed": "News - inflation",
+     "nid": "N03"
+    },
+    {
+     "title": "Eurozone Business Activity Slows as Top Economies Disappoint - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUJxYlFaZFJSZ2ppNmQ3eUVOR0U5SXZQVE1GMXppSy0wQ2FmY29Fc3V1Um9WbU5yUDd3NjBPQ2lKZWlVVkZzQkdveDRJTVY5YTZSWUgxMTVyZm9QeVRWMmNTN29wN2tlSmMtMExrT2hnTHk0MG00VkJmNW1Lb2lHLXdVMm1Nak1wYkdRcmFmQTdqRFF6T200aWlONkk2MUk3QUpwV05lS0F4Njg5QmFOSg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N04"
+    },
+    {
+     "title": "Dollar holds near 21-month high as central bank decisions loom - The Journal Record",
+     "source": "The Journal Record",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenlwR0NzZHZReTJQNVV0d3pjRUc2RDcyS0dacGNjeDh1S1c0a1d2dFpTSmV3RE1Paml0YnpZMzNlSnpraF9yUS1WQzNkYnRnQkoyMFlJWGxKUkMtaU1rNVNPNEo1dndwVGlQUjBsWU9pQ3lyQ0pTejMyaGtpUzBBbS1qRkhFSkVQeERfS3VUeWxXaGM?oc=5",
+     "feed": "News - central banks",
+     "nid": "N24"
+    },
+    {
+     "title": "Fed Raises Rates Again and Plans for More - The New York Times",
+     "source": "The New York Times",
+     "date": "2026-12-13",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5",
+     "feed": "News - central banks",
+     "nid": "N37"
+    },
+    {
+     "title": "Barclays Warns of Further Equity Market Downside as Defence Sector Outlook Strengthens for 2027 - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVk5ubXU3QWFhdDJMVXZkNGZIYnNHU0J3N3dQanR1V0kwUUV3bkVHempvOWhqbklPZXVJWlFEN2N5aXVQekhBQ092UjhsRUhUNkV2NDFoZk4zalBFYlNtSlNsczVpY3p0UUZKZ3VDQ1BZb01yZGM3MGFtU1VBTmMxWE9fOUR2SzZUWUhIeEFVU0VyR1JWdHpfWWxQUm56cHlTYjNJ?oc=5",
+     "feed": "News - markets",
+     "nid": "N42"
+    },
+    {
+     "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRUwzV1dFa1dpb1hLbVNaZmNPNThrOUZucENyeEZ0MkJHdEtQMXFVdDUtX1hCbHl5UFFkdFBnOG8?oc=5",
+     "feed": "News - markets",
+     "nid": "N48"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-15",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D10"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-16",
+     "value": 1.0704,
+     "value_1m_ago": 1.1014,
+     "value_3m_ago": 1.146,
+     "value_1y_ago": 1.1776,
+     "did": "D12"
+    }
+   ]
+  },
+  {
+   "id": "T006",
+   "created": "2026-12-16",
+   "status": "rejected",
+   "fund": "EUNH",
+   "horizon": "3m",
+   "probability": 0.33,
+   "probability_proposed": 0.56,
+   "agreement": 1,
+   "title_en": "Euro government bonds beat world equities as rate hikes deepen the eurozone slowdown.",
+   "title_nl": "Euro-staatsobligaties doen het beter dan wereldaandelen doordat renteverhogingen de eurozone afremmen.",
+   "trigger": "The ECB, BoE and BoJ are expected to hike (N41, N23) while eurozone PMI growth slowed to a six-month low (N03, N04, N53). Euro area HICP eased from 4.0 to 3.7 (D13), and the 10y AAA yield already fell from 3.5298 to 3.1589 over three months (D11).",
+   "evidence": [
+    "N41",
+    "N23",
+    "N03",
+    "N04",
+    "N53",
+    "D11",
+    "D13",
+    "D06",
+    "D01",
+    "N42",
+    "N48"
+   ],
+   "chain": [
+    {
+     "step": "Hiking into a soft patch tightens financial conditions further",
+     "mechanism": "Higher short rates plus weak activity lower expected future growth and the terminal-rate path, so long yields fall while short rates rise (bull flattening)",
+     "precedent": "ECB hikes in 2011 into a slowdown were reversed within months as long Bund yields fell"
+    },
+    {
+     "step": "Inflation decelerating from its peak removes the main bond headwind",
+     "mechanism": "With headline HICP rolling over, markets price later cuts, lifting duration assets",
+     "precedent": "In 2023, euro bonds rallied once HICP peaked, even before the ECB stopped hiking"
+    },
+    {
+     "step": "Equity drawdown with falling breadth favours bonds over VWCE",
+     "mechanism": "Negative stock-bond correlation returns when the growth shock dominates the inflation shock; dip buyers are retreating",
+     "precedent": "Late 2018: Fed tightening into slowing growth produced an equity drawdown while core government bonds gained"
+    }
+   ],
+   "priced_in": "Partly. EUNH is rank 19 with score 46 and up 2.6 over three months against VWCE at -2.8 (D01), so some of the rally has happened, but 12m return is still -2.3 and price sits only 0.2 above its 200-day average, so the slowdown is far from fully priced. The portfolio's IBGS is short-dated; EUNH adds the duration that actually benefits from falling long yields.",
+   "falsified_if": [
+    "Euro area 10y AAA yield rises back above its three-month-ago level",
+    "Next HICP print re-accelerates above the prior 4.0",
+    "ECB signals a sustained hiking cycle and PMIs reaccelerate together with VWCE recovering"
+   ],
+   "counter": "The outside view is weak: EUNH beat VWCE only 0.2 of the time over three months. HICP at 3.7 is still far above the 2.1 of a year ago, and the G7 hiking sweep (N41) plus a Fed that plans more hikes (N37) argue against a durable duration rally. Much of the move is already done: the 10y AAA yield fell from 3.5298 to 3.1589 and EUNH is up 2.6 over three months. PMI new orders and confidence are improving (N03), and the China truce extension (N56) could trigger an equity relief rally. A weaker euro (EUR/USD 1.0704 vs 1.146) also lifts VWCE's euro return directly, which hurts relative performance.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "base_rate": 0.2,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-16",
+     0.33
+    ]
+   ],
+   "entry_close": 107.66,
+   "entry_vwce": 161.68,
+   "sources": [
+    {
+     "title": "Euro zone growth slows to six-month low in December but new orders and confidence improve, PMI shows - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNEtBMW5sNHhDTDh5dGE4SDU1N1lHZXRaLTJ0MzR5a2FVbjJ2OElwdWpyZ1JVTFhxNFBSaXA4Qmkxd3ZleDJNeGhDekxidXkxek52LU85dUpfVlhteHoyTTBMcjVkcEdPaDJqbkV4Qnh3UmxiUFVUUzNpQmkyd0hnTW0wTkM0VnNESUxNSXh4bUlfek9GTkVkRmFzUTAzWDd2NV80dE1TaDRmMVJ5a19pNHJoVWp4TUEzbDdpU3ZNMW9",
+     "feed": "News - inflation",
+     "nid": "N03"
+    },
+    {
+     "title": "Eurozone Business Activity Slows as Top Economies Disappoint - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-16",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUJxYlFaZFJSZ2ppNmQ3eUVOR0U5SXZQVE1GMXppSy0wQ2FmY29Fc3V1Um9WbU5yUDd3NjBPQ2lKZWlVVkZzQkdveDRJTVY5YTZSWUgxMTVyZm9QeVRWMmNTN29wN2tlSmMtMExrT2hnTHk0MG00VkJmNW1Lb2lHLXdVMm1Nak1wYkdRcmFmQTdqRFF6T200aWlONkk2MUk3QUpwV05lS0F4Njg5QmFOSg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N04"
+    },
+    {
+     "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
+     "source": "Morningstar",
+     "date": "2026-12-14",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
+     "feed": "News - central banks",
+     "nid": "N23"
+    },
+    {
+     "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+     "feed": "News - central banks",
+     "nid": "N41"
+    },
+    {
+     "title": "Barclays Warns of Further Equity Market Downside as Defence Sector Outlook Strengthens for 2027 - Yahoo Finance",
+     "source": "Yahoo Finance",
+     "date": "2026-12-12",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVk5ubXU3QWFhdDJMVXZkNGZIYnNHU0J3N3dQanR1V0kwUUV3bkVHempvOWhqbklPZXVJWlFEN2N5aXVQekhBQ092UjhsRUhUNkV2NDFoZk4zalBFYlNtSlNsczVpY3p0UUZKZ3VDQ1BZb01yZGM3MGFtU1VBTmMxWE9fOUR2SzZUWUhIeEFVU0VyR1JWdHpfWWxQUm56cHlTYjNJ?oc=5",
+     "feed": "News - markets",
+     "nid": "N42"
+    },
+    {
+     "title": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg",
+     "source": "Bloomberg",
+     "date": "2026-12-11",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRUwzV1dFa1dpb1hLbVNaZmNPNThrOUZucENyeEZ0MkJHdEtQMXFVdDUtX1hCbHl5UFFkdFBnOG8?oc=5",
+     "feed": "News - markets",
+     "nid": "N48"
+    },
+    {
+     "title": "The eurozone economy has entered a soft patch - ING Think",
+     "source": "ING Think",
+     "date": "2026-12-10",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUWhBbEwyZjVkV2tSdE5GcnVmSnRTRlZFY0pWVm1fTTRXY3NXd0NITWxMS1RNYzczYXlRbDZkNjVmUjNHLVB5MmNqaHIwU2I5XzNKaFhqSmdBSDZBOGxlWU41NERFLUZsZHN6bWZhY2VjTWgxbmh1alJBX1M4TmdpOVQzUWZkamhSMkVwbg?oc=5",
+     "feed": "News - inflation",
+     "nid": "N53"
+    },
+    {
+     "what": "World equity (VWCE)",
+     "week_pct": -3.29,
+     "return_3m_pct": -2.8,
+     "return_12m_pct": 13.5,
+     "did": "D01"
+    },
+    {
+     "what": "Euro government bonds (EUNH)",
+     "week_pct": 0.25,
+     "return_3m_pct": 2.3,
+     "return_12m_pct": -2.5,
+     "did": "D06"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-15",
+     "value": 3.1589,
+     "value_1m_ago": 3.4116,
+     "value_3m_ago": 3.5298,
+     "value_1y_ago": 2.9238,
+     "did": "D11"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ]
+  }
+ ]
+}

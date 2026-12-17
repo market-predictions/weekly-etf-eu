@@ -24,3 +24,7 @@ date,type,id,isin,shares,price_eur,amount_eur,reason
 2026-12-09,buy,IQQ0,IE00B8FHGS14,45,73.89,3325.05,"selected: rank 4 of 32, score 82, uptrend"
 2026-12-09,buy,2B70,IE00BYXG2H39,1,10.266,10.27,deploy_cash: cash 18.4% above 5% ceiling; topping up toward target 8.0%
 2026-12-09,buy,VWCE,IE00BK5BQT80,1,167.18,167.18,deploy_cash: cash 18.4% above 5% ceiling; topping up toward target 39.9%
+2026-12-16,buy,2B70,IE00BYXG2H39,4,10.008,40.03,deploy_cash: cash 11.8% above 5% ceiling; topping up toward target 8.0%
+2026-12-16,buy,CBUF,IE00BJ5JNZ06,381,8.032,3060.19,resize: weight 3.3% vs target 8.0% (band 2%)
+2026-12-16,buy,IQQ0,IE00B8FHGS14,42,72.17,3031.14,resize: weight 3.3% vs target 8.0% (band 2%)
+2026-12-16,buy,VWCE,IE00BK5BQT80,3,161.68,485.04,deploy_cash: cash 11.8% above 5% ceiling; topping up toward target 39.9%
