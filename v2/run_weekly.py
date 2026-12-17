@@ -208,10 +208,13 @@ def main() -> None:
     (out / "commentary.json").write_text(json.dumps(commentary, indent=1, ensure_ascii=False))
     rendered = R.render(facts, commentary, out)
     problems = [p for r in rendered.values() for p in r["problems"]]
+    warnings = [f"{k.upper()}: {w}" for k, r in rendered.items() for w in r.get("warnings", [])]  # e.g. too long: sent anyway, with a warning
+    if warnings:
+        print("REPORT_WARNING (sent anyway): " + "; ".join(warnings))
     if facts["portfolio"]["value_eur"] != nav:
         problems.append(f"facts value {facts['portfolio']['value_eur']} != saved nav {nav}")
     checks = {"report_date": d, "commentary_source": commentary["source"], "commentary_problems": commentary["problems"],
-              "render": {k: {"pages": v["pages"], "problems": v["problems"]} for k, v in rendered.items()}, "price_checks": status,
+              "render": {k: {"pages": v["pages"], "problems": v["problems"], "warnings": v.get("warnings", [])} for k, v in rendered.items()}, "price_checks": status,
               "macro": {k: {"available": v.get("available"), "date": v.get("date"), "stale": v.get("stale")} for k, v in facts["macro"].items()}}
     (out / "checks.json").write_text(json.dumps(checks, indent=1, ensure_ascii=False))
     if problems:
@@ -224,7 +227,7 @@ def main() -> None:
         cards = {}
         print(f"THESIS_CARDS_FAILED {type(exc).__name__}: {exc}")
     delivery = mailer.deliver(facts, commentary, {k: Path(v["pdf"]) for k, v in rendered.items()}, dry_run=dry,
-                              label="REHEARSAL" if rehearsal else "TRIAL", extras=cards)
+                              label="REHEARSAL" if rehearsal else "TRIAL", warnings=warnings, extras=cards)
     (out / "delivery.json").write_text(json.dumps(delivery, indent=1))
     print(f"RUN_OK {d}")
 
