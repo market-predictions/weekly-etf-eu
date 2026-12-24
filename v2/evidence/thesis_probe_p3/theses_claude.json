@@ -1,0 +1,1141 @@
+{
+ "proposals": [
+  {
+   "scenarios": [
+    {
+     "name": "Hawkish reflation: Fed and ECB keep hiking, euro stays weak, leadership rotates away from AI-heavy US megacaps toward Europe, value and real assets",
+     "probability": 0.45,
+     "evidence": [
+      "N04",
+      "N06",
+      "N48",
+      "N60",
+      "N28",
+      "N43",
+      "D12",
+      "D13",
+      "D03",
+      "D01"
+     ]
+    },
+    {
+     "name": "Overtightening risk-off: US housing and consumer crack under higher rates, broad equity drawdown, defensives and duration lead",
+     "probability": 0.3,
+     "evidence": [
+      "N17",
+      "N45",
+      "N07",
+      "N58",
+      "D11",
+      "D06",
+      "D02"
+     ]
+    },
+    {
+     "name": "AI capex reaccelerates on strong chip guidance, US growth leadership resumes despite hikes",
+     "probability": 0.25,
+     "evidence": [
+      "N10",
+      "N39",
+      "N55",
+      "D02"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "European equities should beat world equity as hikes and AI wobbles hit US leadership",
+     "fund": "EUNK",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "The Fed raised rates again and signalled more hikes in 2027 (N60, N04, N58), while AI chip names wobble (N43, N62, N66) and EUR/USD fell from 1.1592 to 1.088 in three months (D12).",
+     "evidence": [
+      "N60",
+      "N04",
+      "N58",
+      "N43",
+      "N62",
+      "N66",
+      "N28",
+      "D12",
+      "D01",
+      "D02",
+      "D03"
+     ],
+     "chain": [
+      {
+       "step": "Fed hikes into a cooling US housing and consumer picture",
+       "mechanism": "Higher real rates compress multiples of long-duration growth stocks that dominate VWCE's US weight",
+       "precedent": "In 2022 Fed tightening drove a de-rating of US mega-cap tech while European value-heavy indices held up better"
+      },
+      {
+       "step": "AI capex doubts rotate leadership to rate-sensitive and value sectors",
+       "mechanism": "Investors trim crowded AI exposure and rotate to cheaper, less concentrated markets",
+       "precedent": "The 2000-2002 tech unwind saw Europe ex-tech and value outperform US growth"
+      },
+      {
+       "step": "Weaker euro supports European exporters' earnings",
+       "mechanism": "Translation gains on dollar revenues lift euro-reported profits of European multinationals",
+       "precedent": "Euro weakness in 2014-2015 coincided with European earnings upgrades"
+      }
+     ],
+     "priced_in": "Partly. EUNK ranks 10 with score 65 and a 3m return of 3.2 vs VWCE 0.6 (D01), so the rotation has started; but this week EUNK was flat while VWCE fell 1.68, suggesting the relative move is early rather than exhausted.",
+     "falsified_if": [
+      "EUR/USD rebounds sharply toward its level of a year ago, wiping out the currency tailwind and lifting VWCE's dollar share in relative terms",
+      "AI and semiconductor stocks resume leadership after strong guidance such as N10",
+      "EUNK underperforms VWCE over the next month despite further Fed hawkishness"
+     ],
+     "counter": "A falling euro mechanically boosts VWCE's dollar-heavy holdings in euro terms, and Broadcom's strong guidance (N10) shows the AI earnings engine is still running."
+    },
+    {
+     "title": "European banks should recover as the ECB keeps hiking against sticky inflation",
+     "fund": "EXV1",
+     "horizon": "3m",
+     "probability": 0.53,
+     "trigger": "Economists expect an ECB hike on December 17 and again next quarter (N06) with euro area inflation at 3.7 versus 2.1 a year ago (D13), while the bank ETF fell 10.9 over three months.",
+     "evidence": [
+      "N06",
+      "N48",
+      "N69",
+      "D09",
+      "D13",
+      "D11",
+      "N79"
+     ],
+     "chain": [
+      {
+       "step": "ECB deposit rate rises further from 2.5 (D09)",
+       "mechanism": "Higher deposit rate lifts net interest income on reserves and floating-rate loans faster than deposit costs reprice",
+       "precedent": "European bank earnings surged during the 2022-2023 ECB hiking cycle"
+      },
+      {
+       "step": "Sell-off over three months reflected risk-off and curve flattening, not earnings",
+       "mechanism": "Falling 10y yield (D11 from 3.5227 to 3.2302) hurt sentiment; continued short-rate hikes restore NII guidance into results season",
+       "precedent": "Banks rebounded in 2023 once NII guidance was raised despite curve inversion"
+      },
+      {
+       "step": "Reflation regime favours european_banks tag",
+       "mechanism": "Nominal growth plus higher policy rates support loan margins and payout capacity",
+       "precedent": "Value and banks led in the 2021-2022 reflation phase"
+      }
+     ],
+     "priced_in": "Largely not in price: EXV1 ranks 24 with score 35, 3m return of -10.9 and trend down, though 12m is 14.6. Vujcic says the December hike is already priced (N48), so the edge rests on the next-quarter hike and NII guidance.",
+     "falsified_if": [
+      "ECB signals a pause after December",
+      "Euro area 10y yield keeps falling while credit spreads widen, signalling recession rather than reflation",
+      "EXV1 makes new three-month lows after the December 17 meeting"
+     ],
+     "counter": "A flattening curve and a hawkish Fed tipping the world into risk-off would hit cyclical banks harder than VWCE; downtrend momentum can persist."
+    },
+    {
+     "title": "Global infrastructure should hold up as AI capex cools and leadership rotates",
+     "fund": "IQQI",
+     "horizon": "6m",
+     "probability": 0.54,
+     "trigger": "Goldman sees leadership shifting to rate-sensitive sectors once AI capex cools (N28), utilities such as Iberdrola cited as rotation winners (N41), while euro area long yields fall despite hikes (D11).",
+     "evidence": [
+      "N28",
+      "N41",
+      "N43",
+      "D11",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "AI capex momentum slows and chip stocks slide",
+       "mechanism": "Capital leaves crowded growth names for cash-flow-stable regulated assets",
+       "precedent": "Utilities and infrastructure outperformed during the 2022 growth de-rating"
+      },
+      {
+       "step": "Long-end yields decline as markets price eventual growth slowdown",
+       "mechanism": "Lower discount rates support bond-proxy valuations even as policy rates rise",
+       "precedent": "Late-cycle flattening in 2019 coincided with utility outperformance"
+      },
+      {
+       "step": "Inflation-linked tariffs protect real returns",
+       "mechanism": "Regulated and concession revenues often index to inflation, fitting a reflation regime",
+       "precedent": "Infrastructure indexed revenues held real value in the 2022 inflation spike"
+      }
+     ],
+     "priced_in": "Substantially: IQQI ranks 5 with score 77, a 3m return of 10.0 vs VWCE 0.6, so much of the rotation is already in the price; edge is modest.",
+     "falsified_if": [
+      "Euro area 10y yield rises back above its level three months ago",
+      "AI stocks regain leadership and VWCE outruns defensives",
+      "Fed signals faster hikes that push long yields up globally"
+     ],
+     "counter": "Further Fed hikes (N60) raise discount rates for bond proxies, and after a strong run defensive infrastructure may lag any risk-on rebound."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Hawkish hold-the-line: Fed and ECB keep hiking into sticky inflation while AI leadership cracks, so rotation into value, defence and real assets continues",
+     "probability": 0.45,
+     "evidence": [
+      "N02",
+      "N04",
+      "N06",
+      "N48",
+      "N58",
+      "N60",
+      "N28",
+      "N43",
+      "N62",
+      "D13",
+      "D09",
+      "D10"
+     ]
+    },
+    {
+     "name": "Soft landing: US CPI cools, rate-hike fears fade and AI and semiconductor leadership resumes on strong earnings",
+     "probability": 0.3,
+     "evidence": [
+      "N19",
+      "N10",
+      "N39",
+      "N55",
+      "D11"
+     ]
+    },
+    {
+     "name": "Growth scare: rate hikes bite on housing and consumers, broad equity drawdown in which defensives hold up best",
+     "probability": 0.25,
+     "evidence": [
+      "N07",
+      "N17",
+      "N45",
+      "N35",
+      "D01",
+      "D02",
+      "D05"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "European rearmament urgency keeps defence equities ahead of the world index",
+     "fund": "DFEN",
+     "horizon": "6m",
+     "probability": 0.55,
+     "trigger": "The EU defence commissioner warns Russia could attack Europe soon, says the bloc lags far behind on missiles and drones, and calls for defence spending not to be cut (N16, N56). MEPs are debating rearmament (N67), and defence suppliers are positioning for expanding US and European budgets (N31).",
+     "evidence": [
+      "N16",
+      "N56",
+      "N67",
+      "N31",
+      "N77",
+      "D09",
+      "D13"
+     ],
+     "chain": [
+      {
+       "step": "Public threat warnings from the EU's own defence chief raise the political cost of trimming defence budgets during fiscal strain",
+       "mechanism": "Budget negotiations for the coming year ring-fence defence lines even as other public spending is squeezed by higher rates",
+       "precedent": "After 2022 European defence budgets were protected and raised despite energy-crisis fiscal pressure"
+      },
+      {
+       "step": "The identified gaps in missiles and drones translate into multi-year procurement orders",
+       "mechanism": "Order backlogs at listed primes and munitions makers lengthen, which gives earnings visibility independent of the economic cycle",
+       "precedent": "Munitions framework contracts after 2022 drove multi-year rerating of European defence names"
+      },
+      {
+       "step": "In a hiking, AI-wobble market, investors pay for earnings visibility that is not tied to the consumer or AI capex",
+       "mechanism": "Defence earnings are government-funded and less rate-sensitive than the long-duration tech that leads VWCE",
+       "precedent": "Defence outperformed broad indices during the 2022 tightening cycle"
+      }
+     ],
+     "priced_in": "Only partially. DFEN ranks 14 with a score of 57, a 3m return of 7.3 and 12m of 5.0, and trades just 1.3 above its 200-day average, so the theme has cooled a lot from earlier enthusiasm. The renewed threat narrative is not reflected in a stretched price.",
+     "falsified_if": [
+      "A credible ceasefire or peace framework for Ukraine materially reduces perceived threat",
+      "EU budget talks cut or defer defence lines",
+      "DFEN breaks below its 200-day average and the trend turns down"
+     ],
+     "counter": "DFEN is heavily weighted to US primes whose budgets are driven by Washington, not Brussels. A peace deal could compress multiples quickly. Rising rates and a stronger dollar may also affect funding of European programmes."
+    },
+    {
+     "title": "Capital rotates from cracking AI leaders into global infrastructure and utilities",
+     "fund": "IQQI",
+     "horizon": "3m",
+     "probability": 0.56,
+     "trigger": "Goldman expects US leadership to shift to rate-sensitive sectors once AI capex cools (N28). Utilities such as Iberdrola are cited as rotation winners (N41). AI and chip names are sliding (N43, N62), while the euro area AAA long yield has eased (D11).",
+     "evidence": [
+      "N28",
+      "N41",
+      "N43",
+      "N62",
+      "N65",
+      "D11",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "Doubts on AI returns drive money out of semis and AI momentum",
+       "mechanism": "Crowded momentum positions unwind and VVSM-style exposure falls while broad VWCE suffers from its tech weight",
+       "precedent": "The 2000-2001 rotation from TMT into utilities and infrastructure after the capex peak"
+      },
+      {
+       "step": "Proceeds seek earnings that are regulated or contracted and still linked to electrification demand",
+       "mechanism": "Grid and utility capex is driven by data centres and electrification already committed, so it survives a cooling of AI capex",
+       "precedent": "Utilities outperformed in the 2022 drawdown of growth stocks"
+      },
+      {
+       "step": "Infrastructure revenues are often inflation-indexed, which helps in a reflation regime",
+       "mechanism": "Regulated returns and tolls reprice with inflation, offsetting part of the rate headwind",
+       "precedent": "Listed infrastructure held up relative to equities in high-inflation years such as 2022"
+      }
+     ],
+     "priced_in": "Partly. IQQI already ranks 5 with a score of 77, a 3m return of 10.0 and 12m of 18.4, and sits 6.1 above its 200-day average, so the early part of the rotation is visible. However, the trend is not stretched compared with leaders, and VWCE's 3m return is only 0.6.",
+     "falsified_if": [
+      "Long yields rise sharply again as the Fed signals more hikes in 2027 than markets expect",
+      "AI and semiconductor stocks resume clear leadership after strong earnings such as Broadcom's",
+      "IQQI falls back below its 200-day average"
+     ],
+     "counter": "The Fed raised rates and signals more hikes (N60), which is a direct headwind for bond-proxy sectors. Strong Broadcom guidance (N10) shows AI demand is not dead, so the rotation may stall."
+    },
+    {
+     "title": "Value outperforms the AI heavy world index while central banks keep hiking",
+     "fund": "IS3S",
+     "horizon": "3m",
+     "probability": 0.54,
+     "trigger": "Both the Fed and ECB are hiking or about to hike (N60, N06, N58), with euro area HICP at 3.7 (D13). At the same time AI and chip stocks show cracks (N43, N62, N65) and markets are discussing life beyond the AI whiplash (N38).",
+     "evidence": [
+      "N60",
+      "N06",
+      "N58",
+      "N48",
+      "N43",
+      "N62",
+      "N38",
+      "D13",
+      "D09",
+      "D10"
+     ],
+     "chain": [
+      {
+       "step": "Higher policy rates raise the discount rate on long-duration growth earnings",
+       "mechanism": "Long-duration tech multiples compress more than those of cash-generative value companies",
+       "precedent": "Value strongly outperformed growth in 2022 as the Fed and ECB hiked"
+      },
+      {
+       "step": "Reflation supports nominal earnings of financials, energy and industrials that dominate value",
+       "mechanism": "Higher rates widen bank margins and inflation lifts nominal revenues",
+       "precedent": "The 2021-2022 reflation period"
+      },
+      {
+       "step": "Value is underweight the AI megacaps that drive VWCE",
+       "mechanism": "Relative performance gains when AI names correct",
+       "precedent": "Value's relative gains during the 2022 tech drawdown"
+      }
+     ],
+     "priced_in": "Mostly not in the short term. IS3S ranks 13 with a score of 61 and a 12m return of 37.4, but its 3m return is -2.8 and it is only 4.6 above its 200-day average. The recent pause means fresh rotation is not stretched.",
+     "falsified_if": [
+      "US CPI surprises sharply lower and markets price rapid cuts, reviving growth leadership",
+      "European banks keep falling as rate hikes trigger credit concerns",
+      "IS3S loses its up trend relative to VWCE over the next weeks"
+     ],
+     "counter": "A growth scare would hurt cyclical value via banks and energy. Oil is slipping (N40), which weighs on energy, and European banks are already in a downtrend (EXV1 3m -10.9). A weak euro also flatters USD-heavy VWCE in euro terms."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Hawkish central banks on both sides of the Atlantic cool AI capex, and leadership rotates to defensive real assets",
+     "probability": 0.45,
+     "evidence": [
+      "N04",
+      "N60",
+      "N06",
+      "N48",
+      "N28",
+      "N41",
+      "N43",
+      "N62",
+      "D10",
+      "D09"
+     ]
+    },
+    {
+     "name": "AI earnings strength revives tech and reflation broadens",
+     "probability": 0.3,
+     "evidence": [
+      "N10",
+      "N39",
+      "N55",
+      "N47",
+      "D13"
+     ]
+    },
+    {
+     "name": "Rate hikes trigger a US growth scare and broad risk-off",
+     "probability": 0.25,
+     "evidence": [
+      "N07",
+      "N17",
+      "N45",
+      "N19",
+      "D01",
+      "D02"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "European rearmament urgency keeps defence orders flowing while tech leadership wobbles",
+     "fund": "DFEN",
+     "horizon": "6m",
+     "probability": 0.56,
+     "trigger": "The EU defence chief warns Russia could attack Europe soon and says the bloc lags far behind on missiles and drones (N16). Kubilius calls for EU defence spending not to be cut (N56), and MEPs are debating rearmament cost (N67). Israeli suppliers are pivoting west because US and European budgets keep expanding (N31).",
+     "evidence": [
+      "N16",
+      "N56",
+      "N67",
+      "N31",
+      "N77",
+      "D12",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "Public threat warnings from EU officials harden budget commitments against fiscal pushback",
+       "mechanism": "Explicit capability gaps in missiles and drones make cuts politically costly. Budget lines move toward multi-year procurement for munitions, air defence and drones.",
+       "precedent": "After 2022, European governments locked in multi-year munitions frameworks despite fiscal strain."
+      },
+      {
+       "step": "Procurement converts into order backlogs and earnings upgrades for listed primes",
+       "mechanism": "Defence revenue is backlog-driven and largely insensitive to the rate cycle, unlike long-duration AI growth names that are de-rating.",
+       "precedent": "Defence stocks outperformed broad equities through the rate-hiking cycle of 2022."
+      },
+      {
+       "step": "Weaker euro adds a translation tailwind for a euro investor",
+       "mechanism": "A large part of the fund's holdings is US-listed. EUR/USD falling from 1.1637 a year ago to 1.088 lifts euro-denominated returns, partly offsetting index weakness.",
+       "precedent": "Euro weakness in 2022 boosted euro returns on USD defence holdings."
+      }
+     ],
+     "priced_in": "Little is priced in. The fund ranks 14 with a score of 57. Its 12m return of 5.0 lags VWCE's 15.3, and it trades only 1.3 above its 200-day average, so the theme has consolidated rather than run.",
+     "falsified_if": [
+      "A credible ceasefire or peace framework in Ukraine materially lowers the perceived threat",
+      "EU budget negotiations cut or delay defence spending lines",
+      "DFEN falls back below its 200-day average while VWCE rises"
+     ],
+     "counter": "The headlines are rhetoric rather than new money, and the fund's weak 12m return shows markets already doubt the pace of conversion. A peace deal could hit the sector hard, and a US-heavy portfolio may not capture European procurement."
+    },
+    {
+     "title": "Cooling AI capex rotates money into global infrastructure and grid utilities",
+     "fund": "IQQI",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "Goldman Sachs says leadership may shift to rate-sensitive sectors once AI capex cools (N28), and Iberdrola is cited as a winner in the rotation out of AI and tech (N41). Meanwhile AI chips are sliding (N43, N62).",
+     "evidence": [
+      "N28",
+      "N41",
+      "N43",
+      "N62",
+      "N65",
+      "D11",
+      "D01"
+     ],
+     "chain": [
+      {
+       "step": "AI hardware sentiment cracks despite strong individual earnings",
+       "mechanism": "Crowded positioning de-risks on any doubt about capex durability. Credo falls sharply and emerging Asia slips on AI fears, while the semiconductor fund trades -12.6 below its 200-day average.",
+       "precedent": "In the 2000 telecom capex peak, capital rotated toward utilities and real-asset owners."
+      },
+      {
+       "step": "Capital rotates to cash-flow assets that still benefit from data-centre power demand",
+       "mechanism": "Grid, transmission and utility operators earn regulated returns on rising load. They keep the electrification second-order benefit of AI without the capex-cycle beta.",
+       "precedent": "Utilities with grid exposure outperformed during the AI capex digestion phases of 2024."
+      },
+      {
+       "step": "Falling euro long yields cushion rate sensitivity",
+       "mechanism": "The euro AAA 10y has eased from 3.5227 three months ago to 3.2302, which supports the valuation of long-duration regulated assets despite ECB hikes.",
+       "precedent": "Infrastructure has tended to re-rate when long yields peak even while policy rates rise."
+      }
+     ],
+     "priced_in": "Partly priced in. IQQI ranks 5 with a score of 77, and its 3m return of 10.0 versus VWCE's 0.6 shows the rotation is already under way. However, it sits only 6.1 above its 200-day average, so it is not stretched.",
+     "falsified_if": [
+      "Euro and US long yields rise decisively as the Fed signals more hikes (N60)",
+      "AI semis rebound strongly on the back of Broadcom-type guidance and VWCE leadership returns to tech",
+      "IQQI underperforms VWCE over the next month"
+     ],
+     "counter": "Fed and ECB hikes (N60, N06) raise the discount rate for utilities. Strong Broadcom AI chip sales (N10) suggest capex is not cooling yet, which could reverse the rotation."
+    }
+   ]
+  }
+ ],
+ "review_runs": [
+  {
+   "new:EUNK": {
+    "key": "new:EUNK",
+    "verdict": "keep",
+    "probability": 0.5,
+    "counter": "The currency leg works against the thesis. For a euro investor, EUR/USD falling from 1.1592 to 1.088 (D12) gives VWCE's dollar-heavy holdings a direct translation gain. That is likely worth more than any second-order export-earnings lift for EUNK. The AI-wobble evidence is thin: one small-cap chip name (N43), an EM Asia move (N62) and a China-flows piece (N66). Against that, Broadcom reports AI chip sales up 245% with strong guidance (N10) and AI and chip stocks are gaining (N55). EUNK's 3m lead of 3.2 vs 0.6 for VWCE is modest. In a hawkish risk-off, a cyclical European index does not reliably beat a defensive mega-cap-heavy world index. Fed hikes also historically strengthen the dollar, which again helps VWCE in euro terms. I see no clear edge.",
+    "evidence": [
+     "D12",
+     "N10",
+     "N55",
+     "D01",
+     "D03",
+     "N60"
+    ],
+    "support": {
+     "N60": "yes",
+     "N04": "yes",
+     "N58": "partly",
+     "N43": "partly",
+     "N62": "partly",
+     "N66": "partly",
+     "N28": "partly",
+     "D12": "no",
+     "D01": "yes",
+     "D02": "yes",
+     "D03": "yes"
+    },
+    "title_en": "European shares beat world shares as US rate hikes and AI doubts weigh",
+    "title_nl": "Europese aandelen doen het beter dan wereldwijd door Amerikaanse renteverhogingen en AI-twijfels"
+   },
+   "new:EXV1": {
+    "key": "new:EXV1",
+    "verdict": "keep",
+    "probability": 0.44,
+    "counter": "Vujcic says the December hike is already priced in (N48), so the trigger adds little new information. Bank earnings depend on the curve as much as the deposit rate. The euro AAA 10y fell from 3.5227 to 3.2302 over three months (D11) while short rates rose, which flattens the curve and squeezes margins. EXV1 is down 10.9 over 3m with a down trend, and that momentum tends to persist over a 3m horizon. A Fed hiking into cooling US housing (N45, N17) raises risk-off odds, and banks are high-beta to that. Two cited items do not support the claim: N69 is a Lane interview with no stated content, and N79 is about macroprudential policy, not bank profits.",
+    "evidence": [
+     "N48",
+     "D11",
+     "N45",
+     "N17"
+    ],
+    "support": {
+     "N06": "yes",
+     "N48": "partly",
+     "N69": "no",
+     "D09": "partly",
+     "D13": "yes",
+     "D11": "partly",
+     "N79": "no"
+    },
+    "title_en": "European banks recover because the ECB keeps raising rates against inflation",
+    "title_nl": "Europese banken herstellen omdat de ECB de rente blijft verhogen tegen inflatie"
+   },
+   "new:IQQI": {
+    "key": "new:IQQI",
+    "verdict": "keep",
+    "probability": 0.47,
+    "counter": "The trigger rests on soft items. N28 is conditional ('once AI capex cools'), N41 is an opinion piece on a single stock, and N65 is just an ETF launch. Capex shows no sign of cooling: Broadcom AI chip sales are up 245% (N10) and AI and chip stocks are gaining (N55). IQQI has already returned 10.0 over 3m against 0.6 for VWCE, so much of the rotation is in the price. Listed infrastructure is rate-sensitive. The Fed is hiking and signalling more (N60) and the ECB is expected to hike again (N06), so any back-up in long yields from 3.2302 would hit it.",
+    "evidence": [
+     "N10",
+     "N55",
+     "N60",
+     "N06",
+     "D11"
+    ],
+    "support": {
+     "N28": "partly",
+     "N41": "partly",
+     "N43": "partly",
+     "N62": "partly",
+     "N65": "no",
+     "D11": "yes",
+     "D01": "yes"
+    },
+    "title_en": "Cooling AI spending pushes money into global infrastructure and grid operators",
+    "title_nl": "Afkoelende AI-investeringen sturen geld naar wereldwijde infrastructuur en netbeheerders"
+   },
+   "new:DFEN": {
+    "key": "new:DFEN",
+    "verdict": "keep",
+    "probability": 0.47,
+    "counter": "Threat headlines like N16 and N56 have been a constant backdrop, yet DFEN returned only 5.0 over 12m against 15.3 for VWCE. That suggests the budget story is priced and multiples are not re-rating on more rhetoric. N67 is a debate, not a decision. N31 is about Israeli suppliers, and N77 is about start-ups not held by the fund. D09 and D13 say nothing about defence. The fund is heavily weighted to US primes, so Brussels urgency transmits weakly. A Ukraine peace framework is a binary downside over a 6m horizon. DFEN sits only 1.3 above its 200-day average, close to breaking its trend.",
+    "evidence": [
+     "D01",
+     "N67",
+     "N31"
+    ],
+    "support": {
+     "N16": "yes",
+     "N56": "yes",
+     "N67": "partly",
+     "N31": "partly",
+     "N77": "no",
+     "D09": "no",
+     "D13": "no"
+    },
+    "title_en": "European rearmament urgency keeps defence shares ahead of the world index",
+    "title_nl": "Europese herbewapening houdt defensieaandelen voor op de wereldindex"
+   },
+   "new:IS3S": {
+    "key": "new:IS3S",
+    "verdict": "keep",
+    "probability": 0.48,
+    "counter": "Momentum has turned against value. IS3S returned -2.8 over 3m against 0.6 for VWCE, despite the same hiking backdrop already being visible. Its key sector, banks, is falling (EXV1 3m -10.9), and oil is slipping (N40). The 2022 precedent relied on an energy shock that is absent now. A Fed hiking into weak US housing (N45) risks a growth scare, and cyclical value is hurt most by that. AI earnings remain strong (N10). The euro's fall (D12) mechanically flatters dollar-heavy VWCE. D10 shows the effective fed funds rate at 3.89, the same as a year ago, so the tightening is less dramatic than the thesis implies.",
+    "evidence": [
+     "N40",
+     "N45",
+     "N10",
+     "D12",
+     "D10"
+    ],
+    "support": {
+     "N60": "yes",
+     "N06": "yes",
+     "N58": "partly",
+     "N48": "partly",
+     "N43": "partly",
+     "N62": "partly",
+     "N38": "partly",
+     "D13": "yes",
+     "D09": "yes",
+     "D10": "partly"
+    },
+    "title_en": "Value shares beat the AI heavy world index while central banks keep hiking",
+    "title_nl": "Waardeaandelen verslaan de AI-zware wereldindex terwijl centrale banken de rente verhogen"
+   }
+  },
+  {
+   "new:EUNK": {
+    "key": "new:EUNK",
+    "verdict": "keep",
+    "probability": 0.5,
+    "counter": "Since the funds are in euros, the falling euro is the biggest problem for this thesis. EUR/USD fell from 1.1592 to 1.088 in three months and from 1.1193 in one month (D12). That lifts the euro value of VWCE's dollar-heavy holdings and works directly against a Europe-over-world relative bet. The AI engine is also not clearly broken: Broadcom beat with AI chip sales up 245 (N10, N39), and chip stocks gained with Micron jumping (N55). EUNK's edge over VWCE is modest: 12m 16.7 vs 15.3 (D01, D03). EUNK is also a broad Europe index full of global exporters and healthcare, so it is not a clean anti-AI hedge. The 2022 precedent involved a strong dollar that helped US assets in euro terms, which cuts the other way. The weekly gap of -0.04 vs -1.68 is one week of noise.",
+    "evidence": [
+     "D12",
+     "N10",
+     "N39",
+     "N55",
+     "D01",
+     "D03"
+    ],
+    "support": {
+     "N60": "yes",
+     "N04": "yes",
+     "N58": "partly",
+     "N43": "partly",
+     "N62": "yes",
+     "N66": "partly",
+     "N28": "partly"
+    },
+    "title_en": "European shares beat world shares as US rate hikes hurt tech leadership",
+    "title_nl": "Europese aandelen doen het beter dan wereldwijd nu Amerikaanse renteverhogingen techleiders raken"
+   },
+   "new:EXV1": {
+    "key": "new:EXV1",
+    "verdict": "keep",
+    "probability": 0.42,
+    "counter": "The ECB deposit rate already rose from 2.25 to 2.5 over three months (D09), yet EXV1 fell 10.9 in that period and its trend is down. Higher short rates are therefore not what the market is rewarding. Vujcic says the December hike is priced in (N48), so the remaining edge rests on one more expected hike. The 10y yield fell from 3.5227 to 3.2302 (D11), which flattens the curve and hurts margins on new lending. Elderson's speech on emerging bank risks (N01) and Fed hikes into stock-market wobbles (N04) point to risk-off, in which banks lag VWCE. A weak euro also lifts VWCE in euro terms (D12). Rate hikes on top of 3.7 inflation could raise credit-quality worries. N69 and N79 are title-only speeches that say nothing about bank earnings.",
+    "evidence": [
+     "D09",
+     "N48",
+     "D11",
+     "N01",
+     "N04",
+     "D12"
+    ],
+    "support": {
+     "N06": "yes",
+     "N48": "partly",
+     "N69": "no",
+     "N79": "no"
+    },
+    "title_en": "European bank shares recover as the ECB keeps raising interest rates",
+    "title_nl": "Europese bankaandelen herstellen omdat de ECB de rente blijft verhogen"
+   },
+   "new:IQQI": {
+    "key": "new:IQQI",
+    "verdict": "keep",
+    "probability": 0.53,
+    "counter": "The rotation is already visible: IQQI is up 10.0 in three months vs 0.6 for VWCE. Much of the easy catch-up may be done. The premise that AI capex is cooling is contradicted by Broadcom's AI chip sales soaring 245 with strong guidance (N10) and by chip stocks gaining (N55). Infrastructure and utilities are rate-sensitive. The Fed signalled more hikes in 2027 (N60), and economists expect the ECB to hike again next quarter (N06). Long yields falling over three months is no guarantee: they could reverse. N28 is conditional ('once AI capex cools'), not evidence that it is cooling. N65 is about AI momentum ETFs and does not support a rotation into infrastructure.",
+    "evidence": [
+     "N10",
+     "N55",
+     "N60",
+     "N06",
+     "D01"
+    ],
+    "support": {
+     "N28": "partly",
+     "N41": "yes",
+     "N43": "partly",
+     "N62": "partly",
+     "N65": "no"
+    },
+    "title_en": "Global infrastructure beats world shares as money rotates away from AI",
+    "title_nl": "Wereldwijde infrastructuur doet het beter dan wereldaandelen nu geld wegvloeit uit AI"
+   },
+   "new:DFEN": {
+    "key": "new:DFEN",
+    "verdict": "keep",
+    "probability": 0.46,
+    "counter": "Threat warnings and calls not to cut spending (N16, N56) are rhetoric, not new budget money. The very need to argue against cuts signals fiscal pressure, and Luxembourg's statistics office warns of deteriorating public finances (N59). DFEN's 12m return of 5.0 trails VWCE's 15.3. Its 3m return of 7.3 shows the theme is alive, but it sits only 1.3 above its 200-day average, so momentum is weak. The fund is heavy in US primes, whose budgets are set in Washington. MEPs debating 'no matter the cost' (N67) shows political contestation, not consensus. N31 concerns Israeli exporters, not listed holdings. ECB rate and HICP data (D09, D13) do not bear on defence demand. A Ukraine peace framework could compress multiples quickly.",
+    "evidence": [
+     "N16",
+     "N56",
+     "N59",
+     "N67",
+     "D01"
+    ],
+    "support": {
+     "N16": "yes",
+     "N56": "yes",
+     "N67": "partly",
+     "N31": "partly",
+     "N77": "partly",
+     "D09": "no",
+     "D13": "no"
+    },
+    "title_en": "Defence shares beat world shares as Europe urgently rearms against Russia",
+    "title_nl": "Defensieaandelen doen het beter dan wereldaandelen nu Europa dringend herbewapent tegen Rusland"
+   },
+   "new:IS3S": {
+    "key": "new:IS3S",
+    "verdict": "keep",
+    "probability": 0.49,
+    "counter": "Hikes are already under way, yet IS3S fell 2.8 over three months while VWCE rose 0.6. The hiking story is not translating into value outperformance right now. The value fund's financial component is weak, with European banks down 10.9 over three months (EXV1). Oil is slipping (N40), which weighs on energy. The US CPI report is expected to show a headline decline of 0.1 (N19), and a soft print could revive growth leadership. AI earnings remain strong (N10, N55). A weak euro (D12) favours dollar-heavy VWCE in euro terms. The 12m return of 37.4 suggests much of the value rotation may already have happened.",
+    "evidence": [
+     "N40",
+     "N19",
+     "N10",
+     "N55",
+     "D12",
+     "D01"
+    ],
+    "support": {
+     "N60": "yes",
+     "N06": "yes",
+     "N58": "yes",
+     "N48": "yes",
+     "N43": "partly",
+     "N62": "partly",
+     "N38": "partly",
+     "D13": "yes",
+     "D09": "yes",
+     "D10": "yes"
+    },
+    "title_en": "Value shares beat the AI heavy world index while central banks keep hiking",
+    "title_nl": "Waardeaandelen verslaan de AI-zware wereldindex zolang centrale banken de rente verhogen"
+   }
+  },
+  {
+   "new:EUNK": {
+    "key": "new:EUNK",
+    "verdict": "keep",
+    "probability": 0.5,
+    "counter": "The currency step points the wrong way for this comparison. EUR/USD fell from 1.1592 to 1.088 (D12), which lifts the dollar-heavy holdings in VWCE when measured in euros. That works directly against an EUNK overweight measured in euros. The exporter translation gain is slow and partial. European equity has a beta close to the world index, so a hawkish-Fed risk-off would hit EUNK too: it was flat this week, but one week is noise. The lead over twelve months is modest, 16.7 against 15.3 (D03, D01). Broadcom's AI chip sales soaring 245% with strong guidance (N10) and AI and chip stocks gaining (N55) show that US tech leadership is not broken. The 2000 and 2022 precedents involved far larger de-ratings than anything visible here.",
+    "evidence": [
+     "D12",
+     "D01",
+     "D03",
+     "N10",
+     "N55",
+     "N60",
+     "N62"
+    ],
+    "support": {
+     "N60": "yes",
+     "N04": "yes",
+     "N58": "partly",
+     "N43": "partly",
+     "N62": "yes",
+     "N66": "partly",
+     "N28": "partly",
+     "D12": "yes",
+     "D01": "yes",
+     "D02": "yes",
+     "D03": "yes"
+    },
+    "title_en": "European equities beat the world index as US rate hikes and AI wobbles bite",
+    "title_nl": "Europese aandelen verslaan de wereldindex doordat Amerikaanse renteverhogingen en AI-onrust doorwerken"
+   },
+   "new:EXV1": {
+    "key": "new:EXV1",
+    "verdict": "keep",
+    "probability": 0.43,
+    "counter": "The thesis's own data shows the curve flattening. The deposit rate rose from 2.25 to 2.5 (D09) while the AAA 10y fell from 3.5227 to 3.2302 (D11). That squeezes the maturity-transformation margin that drives net interest income. Vujcic says the December hike is already priced (N48), so the trigger in N06 is largely consensus. Hiking into HICP of 3.7 (D13) while growth wobbles raises credit-cost risk, which matters more for banks than extra deposit income. EXV1 is in a downtrend, 1.1 below its 200-day average, with a 3m return of -10.9, so momentum argues against a quick turn. N69 and N79 contain nothing about bank earnings.",
+    "evidence": [
+     "D09",
+     "D11",
+     "N48",
+     "D13",
+     "N06"
+    ],
+    "support": {
+     "N06": "yes",
+     "N48": "partly",
+     "N69": "no",
+     "D09": "yes",
+     "D13": "yes",
+     "D11": "partly",
+     "N79": "no"
+    },
+    "title_en": "European banks recover as the ECB keeps raising rates against sticky inflation",
+    "title_nl": "Europese banken herstellen doordat de ECB de rente blijft verhogen tegen hardnekkige inflatie"
+   },
+   "new:IQQI": {
+    "key": "new:IQQI",
+    "verdict": "keep",
+    "probability": 0.53,
+    "counter": "The Goldman item is conditional ('once AI capex cools', N28), and Broadcom's AI chip sales soaring 245% (N10) suggest capex is not cooling yet. The Iberdrola piece (N41) is a single-stock opinion article, not evidence of fund flows. The Fed hiked and signalled more hikes in 2027 (N60), and the ECB is expected to hike (N06). Both raise discount rates on regulated assets, and euro long yields could reverse their fall. IQQI is already up 10.0 over three months against 0.6 for VWCE, so much of the rotation may already be in the price. Its defensive tilt also lags if equities rebound. N65 is about momentum ETFs and does not support the claim.",
+    "evidence": [
+     "N28",
+     "N10",
+     "N60",
+     "N06",
+     "D01",
+     "D11"
+    ],
+    "support": {
+     "N28": "partly",
+     "N41": "partly",
+     "N43": "yes",
+     "N62": "yes",
+     "N65": "no",
+     "D11": "yes",
+     "D01": "yes"
+    },
+    "title_en": "Global infrastructure gains as money rotates away from cooling AI investment",
+    "title_nl": "Wereldwijde infrastructuur profiteert doordat geld wegstroomt uit afkoelende AI-investeringen"
+   },
+   "new:DFEN": {
+    "key": "new:DFEN",
+    "verdict": "keep",
+    "probability": 0.47,
+    "counter": "Threat warnings from EU officials (N16, N56) recur regularly and did not stop DFEN's weak run. Its twelve-month return is only 5.0 against 15.3 for VWCE, and it sits just 1.3 above its 200-day average, so the market is not rewarding the narrative. The fund leans on US primes funded by Washington, so Brussels rhetoric is weakly linked to its holdings. The MEP debate (N67) shows the spending is contested, not locked in. The start-up story (N77) concerns unlisted firms. D09 and D13 say nothing about defence. A Ukraine ceasefire headline could compress multiples within the six-month horizon.",
+    "evidence": [
+     "N16",
+     "N56",
+     "N67",
+     "D01"
+    ],
+    "support": {
+     "N16": "yes",
+     "N56": "yes",
+     "N67": "partly",
+     "N31": "partly",
+     "N77": "partly",
+     "D09": "no",
+     "D13": "no"
+    },
+    "title_en": "European rearmament urgency keeps defence shares ahead of the world index",
+    "title_nl": "De urgentie van Europese herbewapening houdt defensieaandelen voor op de wereldindex"
+   },
+   "new:IS3S": {
+    "key": "new:IS3S",
+    "verdict": "keep",
+    "probability": 0.48,
+    "counter": "The effective US policy rate is 3.89, the same as a year ago (D10), so this is not a 2022-style shock that de-rates growth. Value leans on banks and energy, which are both under pressure. European banks are down 10.9 over three months, and oil slipped on bigger-than-expected US stock builds (N40). IS3S has already lagged with a 3m return of -2.8 against 0.6 for VWCE despite the hawkish backdrop. The falling euro (D12) flatters VWCE's US megacaps in euro terms. A soft US CPI print (N19 expects a headline decline of 0.1%) could revive growth leadership.",
+    "evidence": [
+     "D10",
+     "N40",
+     "D12",
+     "N19",
+     "D01"
+    ],
+    "support": {
+     "N60": "yes",
+     "N06": "yes",
+     "N58": "partly",
+     "N48": "partly",
+     "N43": "yes",
+     "N62": "yes",
+     "N38": "partly",
+     "D13": "yes",
+     "D09": "yes",
+     "D10": "partly"
+    },
+    "title_en": "Value shares beat the AI-heavy world index while central banks keep hiking",
+    "title_nl": "Waardeaandelen verslaan de AI-zware wereldindex terwijl centrale banken de rente blijven verhogen"
+   }
+  }
+ ],
+ "reviews": {
+  "new:DFEN": {
+   "probability": 0.47,
+   "spread": 0.006,
+   "runs": [
+    0.47,
+    0.46,
+    0.47
+   ],
+   "verdict": "keep",
+   "refuted": false,
+   "unsupported": true,
+   "support": {
+    "N16": "yes",
+    "N56": "yes",
+    "N67": "partly",
+    "N31": "partly",
+    "N77": "partly",
+    "D09": "no",
+    "D13": "no"
+   },
+   "counter": "Threat headlines like N16 and N56 have been a constant backdrop, yet DFEN returned only 5.0 over 12m against 15.3 for VWCE. That suggests the budget story is priced and multiples are not re-rating on more rhetoric. N67 is a debate, not a decision. N31 is about Israeli suppliers, and N77 is about start-ups not held by the fund. D09 and D13 say nothing about defence. The fund is heavily weighted to US primes, so Brussels urgency transmits weakly. A Ukraine peace framework is a binary downside over a 6m horizon. DFEN sits only 1.3 above its 200-day average, close to breaking its trend.",
+   "evidence": [
+    "D01",
+    "N67",
+    "N31"
+   ],
+   "title_en": "European rearmament urgency keeps defence shares ahead of the world index",
+   "title_nl": "Europese herbewapening houdt defensieaandelen voor op de wereldindex"
+  },
+  "new:IQQI": {
+   "probability": 0.53,
+   "spread": 0.035,
+   "runs": [
+    0.47,
+    0.53,
+    0.53
+   ],
+   "verdict": "keep",
+   "refuted": false,
+   "unsupported": true,
+   "support": {
+    "N28": "partly",
+    "N41": "partly",
+    "N43": "partly",
+    "N62": "partly",
+    "N65": "no",
+    "D11": "yes",
+    "D01": "yes"
+   },
+   "counter": "The trigger rests on soft items. N28 is conditional ('once AI capex cools'), N41 is an opinion piece on a single stock, and N65 is just an ETF launch. Capex shows no sign of cooling: Broadcom AI chip sales are up 245% (N10) and AI and chip stocks are gaining (N55). IQQI has already returned 10.0 over 3m against 0.6 for VWCE, so much of the rotation is in the price. Listed infrastructure is rate-sensitive. The Fed is hiking and signalling more (N60) and the ECB is expected to hike again (N06), so any back-up in long yields from 3.2302 would hit it.",
+   "evidence": [
+    "N10",
+    "N55",
+    "N60",
+    "N06",
+    "D11"
+   ],
+   "title_en": "Cooling AI spending pushes money into global infrastructure and grid operators",
+   "title_nl": "Afkoelende AI-investeringen sturen geld naar wereldwijde infrastructuur en netbeheerders"
+  },
+  "new:IS3S": {
+   "probability": 0.48,
+   "spread": 0.006,
+   "runs": [
+    0.48,
+    0.49,
+    0.48
+   ],
+   "verdict": "keep",
+   "refuted": false,
+   "unsupported": false,
+   "support": {
+    "N60": "yes",
+    "N06": "yes",
+    "N58": "partly",
+    "N48": "partly",
+    "N43": "partly",
+    "N62": "partly",
+    "N38": "partly",
+    "D13": "yes",
+    "D09": "yes",
+    "D10": "partly"
+   },
+   "counter": "Momentum has turned against value. IS3S returned -2.8 over 3m against 0.6 for VWCE, despite the same hiking backdrop already being visible. Its key sector, banks, is falling (EXV1 3m -10.9), and oil is slipping (N40). The 2022 precedent relied on an energy shock that is absent now. A Fed hiking into weak US housing (N45) risks a growth scare, and cyclical value is hurt most by that. AI earnings remain strong (N10). The euro's fall (D12) mechanically flatters dollar-heavy VWCE. D10 shows the effective fed funds rate at 3.89, the same as a year ago, so the tightening is less dramatic than the thesis implies.",
+   "evidence": [
+    "N40",
+    "N45",
+    "N10",
+    "D12",
+    "D10"
+   ],
+   "title_en": "Value shares beat the AI heavy world index while central banks keep hiking",
+   "title_nl": "Waardeaandelen verslaan de AI-zware wereldindex terwijl centrale banken de rente verhogen"
+  },
+  "new:EUNK": {
+   "probability": 0.5,
+   "spread": 0.0,
+   "runs": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "verdict": "keep",
+   "refuted": false,
+   "unsupported": false,
+   "support": {
+    "N60": "yes",
+    "N04": "yes",
+    "N58": "partly",
+    "N43": "partly",
+    "N62": "yes",
+    "N66": "partly",
+    "N28": "partly",
+    "D12": "no",
+    "D01": "yes",
+    "D02": "yes",
+    "D03": "yes"
+   },
+   "counter": "The currency leg works against the thesis. For a euro investor, EUR/USD falling from 1.1592 to 1.088 (D12) gives VWCE's dollar-heavy holdings a direct translation gain. That is likely worth more than any second-order export-earnings lift for EUNK. The AI-wobble evidence is thin: one small-cap chip name (N43), an EM Asia move (N62) and a China-flows piece (N66). Against that, Broadcom reports AI chip sales up 245% with strong guidance (N10) and AI and chip stocks are gaining (N55). EUNK's 3m lead of 3.2 vs 0.6 for VWCE is modest. In a hawkish risk-off, a cyclical European index does not reliably beat a defensive mega-cap-heavy world index. Fed hikes also historically strengthen the dollar, which again helps VWCE in euro terms. I see no clear edge.",
+   "evidence": [
+    "D12",
+    "N10",
+    "N55",
+    "D01",
+    "D03",
+    "N60"
+   ],
+   "title_en": "European shares beat world shares as US rate hikes and AI doubts weigh",
+   "title_nl": "Europese aandelen doen het beter dan wereldwijd door Amerikaanse renteverhogingen en AI-twijfels"
+  },
+  "new:EXV1": {
+   "probability": 0.43,
+   "spread": 0.01,
+   "runs": [
+    0.44,
+    0.42,
+    0.43
+   ],
+   "verdict": "keep",
+   "refuted": false,
+   "unsupported": true,
+   "support": {
+    "N06": "yes",
+    "N48": "partly",
+    "N69": "no",
+    "D09": "yes",
+    "D13": "yes",
+    "D11": "partly",
+    "N79": "no"
+   },
+   "counter": "Vujcic says the December hike is already priced in (N48), so the trigger adds little new information. Bank earnings depend on the curve as much as the deposit rate. The euro AAA 10y fell from 3.5227 to 3.2302 over three months (D11) while short rates rose, which flattens the curve and squeezes margins. EXV1 is down 10.9 over 3m with a down trend, and that momentum tends to persist over a 3m horizon. A Fed hiking into cooling US housing (N45, N17) raises risk-off odds, and banks are high-beta to that. Two cited items do not support the claim: N69 is a Lane interview with no stated content, and N79 is about macroprudential policy, not bank profits.",
+   "evidence": [
+    "N48",
+    "D11",
+    "N45",
+    "N17"
+   ],
+   "title_en": "European banks recover because the ECB keeps raising rates against inflation",
+   "title_nl": "Europese banken herstellen omdat de ECB de rente blijft verhogen tegen inflatie"
+  }
+ },
+ "scenarios": [
+  [
+   {
+    "name": "Hawkish reflation: Fed and ECB keep hiking, euro stays weak, leadership rotates away from AI-heavy US megacaps toward Europe, value and real assets",
+    "probability": 0.45,
+    "evidence": [
+     "N04",
+     "N06",
+     "N48",
+     "N60",
+     "N28",
+     "N43",
+     "D12",
+     "D13",
+     "D03",
+     "D01"
+    ]
+   },
+   {
+    "name": "Overtightening risk-off: US housing and consumer crack under higher rates, broad equity drawdown, defensives and duration lead",
+    "probability": 0.3,
+    "evidence": [
+     "N17",
+     "N45",
+     "N07",
+     "N58",
+     "D11",
+     "D06",
+     "D02"
+    ]
+   },
+   {
+    "name": "AI capex reaccelerates on strong chip guidance, US growth leadership resumes despite hikes",
+    "probability": 0.25,
+    "evidence": [
+     "N10",
+     "N39",
+     "N55",
+     "D02"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Hawkish hold-the-line: Fed and ECB keep hiking into sticky inflation while AI leadership cracks, so rotation into value, defence and real assets continues",
+    "probability": 0.45,
+    "evidence": [
+     "N02",
+     "N04",
+     "N06",
+     "N48",
+     "N58",
+     "N60",
+     "N28",
+     "N43",
+     "N62",
+     "D13",
+     "D09",
+     "D10"
+    ]
+   },
+   {
+    "name": "Soft landing: US CPI cools, rate-hike fears fade and AI and semiconductor leadership resumes on strong earnings",
+    "probability": 0.3,
+    "evidence": [
+     "N19",
+     "N10",
+     "N39",
+     "N55",
+     "D11"
+    ]
+   },
+   {
+    "name": "Growth scare: rate hikes bite on housing and consumers, broad equity drawdown in which defensives hold up best",
+    "probability": 0.25,
+    "evidence": [
+     "N07",
+     "N17",
+     "N45",
+     "N35",
+     "D01",
+     "D02",
+     "D05"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Hawkish central banks on both sides of the Atlantic cool AI capex, and leadership rotates to defensive real assets",
+    "probability": 0.45,
+    "evidence": [
+     "N04",
+     "N60",
+     "N06",
+     "N48",
+     "N28",
+     "N41",
+     "N43",
+     "N62",
+     "D10",
+     "D09"
+    ]
+   },
+   {
+    "name": "AI earnings strength revives tech and reflation broadens",
+    "probability": 0.3,
+    "evidence": [
+     "N10",
+     "N39",
+     "N55",
+     "N47",
+     "D13"
+    ]
+   },
+   {
+    "name": "Rate hikes trigger a US growth scare and broad risk-off",
+    "probability": 0.25,
+    "evidence": [
+     "N07",
+     "N17",
+     "N45",
+     "N19",
+     "D01",
+     "D02"
+    ]
+   }
+  ]
+ ],
+ "rejected": []
+}

@@ -378,20 +378,22 @@ def radar_html(f: dict, lang: str) -> str:
 # ── Forward-looking theses (pilot, information only; v2/thesis.py) ───────────
 TH_T = {
     "title": {"en": "Outlook: Claude's theses (pilot)", "nl": "Vooruitblik: theses van Claude (pilot)"},
-    "intro": {"en": "Information only, no decisions. Each week Claude reads public news and the data above, builds theses with a cause-and-effect chain, and estimates the chance that the fund beats VWCE over the horizon; a second Claude round argues against each one. Active = the price confirms (trend up or close to it); rejected = the red team put the chance below {m}%, still scored. Every thesis is logged and scored at its horizon. Regime: {r}.",
-              "nl": "Alleen informatie, geen besluit. Claude leest elke week openbaar nieuws en de data hierboven, bouwt theses met een keten van oorzaak en gevolg, en schat de kans dat het fonds VWCE verslaat binnen de horizon; een tweede Claude-ronde zoekt de tegenargumenten. Actief = de koers bevestigt (trend op of er dichtbij); afgewezen = het rode team schat de kans onder {m}%, wordt toch gescoord. Elke these wordt vastgelegd en op de horizon gescoord. Regime: {r}."},
+    "intro": {"en": "Information only, no decisions. Each week Claude reads public news and data, builds theses with a cause-and-effect chain and estimates the chance that the fund beats VWCE over the horizon; a red team argues against each one three times, without seeing that chance. The chance shown blends Claude with the fund's recent record, shrunk to 50%. Active = the price confirms; rejected = turned down by the red team or below {m}%; no room = passed but the list was full. Every thesis is scored at its horizon. Regime: {r}.",
+              "nl": "Alleen informatie, geen besluit. Claude leest elke week openbaar nieuws en data, bouwt theses met een keten van oorzaak en gevolg en schat de kans dat het fonds VWCE verslaat binnen de horizon; een rood team zoekt drie keer de tegenargumenten, zonder die kans te zien. De getoonde kans mengt Claude met het recente verleden van het fonds, teruggetrokken naar 50%. Actief = de koers bevestigt; afgewezen = door het rode team of onder {m}%; geen plek = goedgekeurd maar de lijst was vol. Elke these wordt op de horizon gescoord. Regime: {r}."},
     "thesis": {"en": "Thesis", "nl": "These"}, "chance": {"en": "Chance", "nl": "Kans"}, "horizon": {"en": "Horizon", "nl": "Horizon"},
     "stage": {"en": "Stage", "nl": "Fase"}, "active": {"en": "Active", "nl": "Actief"}, "idea": {"en": "Idea", "nl": "Idee"},
-    "rejected": {"en": "Rejected", "nl": "Afgewezen"},
+    "rejected": {"en": "Rejected", "nl": "Afgewezen"}, "no_room": {"en": "No room", "nl": "Geen plek"},
+    "blind": {"en": " Blind score (Claude without prices, all {f} funds, {w} weeks): {n} weeks logged{x}.", "nl": " Blinde score (Claude zonder koersen, alle {f} fondsen, {w} weken): {n} weken vastgelegd{x}."},
+    "blind_x": {"en": "; extra beyond momentum and record {c} pts per sd (t {t}, {k} weeks scored)", "nl": "; extra bovenop momentum en verleden {c} pt per sd (t {t}, {k} weken gescoord)"},
     "since": {"en": "since {d}", "nl": "sinds {d}"},
-    "base": {"en": " · beat VWCE before: {b}% of the time", "nl": " · versloeg VWCE eerder: {b}% van de tijd"},
+    "base": {"en": " · recent record, shrunk: {b}%", "nl": " · recent verleden, afgezwakt: {b}%"},
     "cards_note": {"en": " The full reasoning per thesis is in the attachment.", "nl": " De volledige onderbouwing per these staat in de bijlage (Engels)."},
     "naive": {"en": "; trend-only forecast {x}", "nl": "; alleen-trend-voorspelling {x}"},
     "1m": {"en": "1 mo", "nl": "1 mnd"}, "3m": {"en": "3 mo", "nl": "3 mnd"}, "6m": {"en": "6 mo", "nl": "6 mnd"},
     "none": {"en": "No open theses.", "nl": "Geen open theses."},
     "no_ai": {"en": " No new theses this week: Claude was not available.", "nl": " Geen nieuwe theses deze week: Claude was niet beschikbaar."},
-    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (total returns, dividends included). Scored so far: {n} theses, {h} correct{b}. Review after {w} weeks and at least {m} scored theses.",
-              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (totaalrendement, inclusief dividend). Tot nu toe gescoord: {n} theses, {h} goed{b}. Evaluatie na {w} weken en minstens {m} gescoorde theses."},
+    "score": {"en": "Shadow portfolio of the active theses since {d}: {s}%, against {r}% for the momentum radar and {v}% for VWCE (total returns, dividends included). Scored so far: {n} theses, {h} correct{b}. Process check after {w} weeks; first verdict after {vd} weeks.",
+              "nl": "Schaduwportefeuille van de actieve theses sinds {d}: {s}%, tegen {r}% voor de momentumradar en {v}% voor VWCE (totaalrendement, inclusief dividend). Tot nu toe gescoord: {n} theses, {h} goed{b}. Procescontrole na {w} weken; eerste oordeel na {vd} weken."},
     "brier": {"en": ", Brier score {x} (always 50% = 0.25)", "nl": ", Brier-score {x} (altijd 50% = 0,25)"},
 }
 
@@ -409,8 +411,8 @@ def theses_html(f: dict, lang: str) -> str:
         intro += tht("no_ai", lang)
     rows = []
     for x in th["open"]:
-        cls, st = {"active": ("buy", tht("active", lang)), "idea": ("planned", tht("idea", lang))}.get(x["stage"], ("sell", tht("rejected", lang)))
-        rows.append(f'<tr><td>{e(x["title_" + lang])}<div class="sub">{e(x["id"])} · {tht("since", lang, d=long_date(x["created"], lang))}{tht("base", lang, b=x["base_rate_pct"]) if x.get("base_rate_pct") is not None else ""}</div></td>'
+        cls, st = {"active": ("buy", tht("active", lang)), "idea": ("planned", tht("idea", lang)), "no_room": ("planned", tht("no_room", lang))}.get(x["stage"], ("sell", tht("rejected", lang)))
+        rows.append(f'<tr><td>{e(x["title_" + lang])}<div class="sub">{e(x["id"])} · {tht("since", lang, d=long_date(x["created"], lang))}{tht("base", lang, b=x["record_pct"]) if x.get("record_pct") is not None else ""}</div></td>'
                     f'<td class="nw"><b>{e(x["fund"])}</b></td><td class="num">{x["probability_pct"]}%</td><td class="nw">{tht(x["horizon"], lang)}</td>'
                     f'<td><span class="tag {cls}">{st}</span></td></tr>')
     table = (f'<table class="scan"><thead><tr><th>{tht("thesis", lang)}</th><th>{t("fund", lang)}</th><th class="num">{tht("chance", lang)}</th>'
@@ -421,17 +423,36 @@ def theses_html(f: dict, lang: str) -> str:
     if sc.get("brier_naive") is not None:
         b += tht("naive", lang, x=num(sc["brier_naive"], lang, 3))
     score = tht("score", lang, d=long_date(sh["since"], lang), s=num(sh["shadow_pct"], lang, sign=True), r=num(sh["radar_pct"], lang, sign=True),
-                v=num(sh["vwce_pct"], lang, sign=True), n=sc["closed"], h=sc["hits"], b=b, w=sc["review_after_weeks"], m=sc["min_closed"])
-    if th.get("cards"):
+                v=num(sh["vwce_pct"], lang, sign=True), n=sc["closed"], h=sc["hits"], b=b, w=sc["review_after_weeks"], m=sc["min_closed"], vd=sc.get("verdict_after_weeks") or 52)
+    bl = th.get("blind") or {}
+    if bl.get("weeks_logged"):
+        hp = (bl.get("horizons") or {}).get("primary") or {}
+        x = tht("blind_x", lang, c=num(hp["claude_coef_pts"], lang, 2, sign=True), t=num(hp["claude_t"], lang, 1) if hp.get("claude_t") is not None else "–",
+                k=hp["closed_weeks"]) if hp.get("claude_coef_pts") is not None else ""
+        score += tht("blind", lang, f=len(bl.get("this_week") or []), w=hp.get("weeks", 4), n=bl["weeks_logged"], x=x)
+    if th.get("cards") or bl.get("this_week"):
         score += tht("cards_note", lang)
     return f'<h3>{tht("title", lang)}</h3><p class="note">{e(intro)}</p>{table}<p class="note">{e(score)}</p>'
 
 CARD_T = {
     "title": {"en": "Opportunity radar: the reasoning behind each thesis", "nl": "Kansenradar: de onderbouwing per these"},
-    "intro": {"en": "Written by Claude from the numbered public news and data of this week; checked by code (every source exists, every number is in the inputs). Information only, not advice. The chance is Claude's estimate that the fund beats VWCE over the horizon; the outside view is how often it did before.",
-              "nl": "Geschreven door Claude op basis van het genummerde openbare nieuws en de data van deze week; gecontroleerd door code (elke bron bestaat, elk getal staat in de invoer). Alleen informatie, geen advies. De kans is Claude's schatting dat het fonds VWCE verslaat binnen de horizon; de basiskans is hoe vaak dat eerder gebeurde."},
-    "meta": {"en": "{st} · {f} · horizon {h} · chance {p}% (proposed {pp}%) · outside view {b} · lens: {l}",
-             "nl": "{st} · {f} · horizon {h} · kans {p}% (voorstel {pp}%) · basiskans {b} · invalshoek: {l}"},
+    "intro": {"en": "Written by Claude from the numbered public news and data of this week; checked by code (every source exists, every number is in the inputs). Information only, not advice. The chance that the fund beats VWCE over the horizon is a fixed blend: half Claude (the analyst's estimate and the red team's median of three runs, made without seeing the analyst's number), half the fund's recent record against VWCE, shrunk to 50% because it rests on few independent periods.",
+              "nl": "Geschreven door Claude op basis van het genummerde openbare nieuws en de data van deze week; gecontroleerd door code (elke bron bestaat, elk getal staat in de invoer). Alleen informatie, geen advies. De kans dat het fonds VWCE verslaat binnen de horizon is een vaste mix: half Claude (de analist en de mediaan van drie runs van het rode team, dat de kans van de analist niet ziet), half het recente verleden van het fonds tegen VWCE, teruggetrokken naar 50% omdat het op weinig onafhankelijke perioden rust."},
+    "meta": {"en": "{st} · {f} · horizon {h} · chance {p}% = blend of analyst {pp}%, red team {rt} and recent record {b} · lens: {l}",
+             "nl": "{st} · {f} · horizon {h} · kans {p}% = mix van analist {pp}%, rood team {rt} en recent verleden {b} · invalshoek: {l}"},
+    "rt": {"en": "{m}% (runs {r})", "nl": "{m}% (runs {r})"},
+    "rec": {"en": "{raw}% raw, {s}% shrunk", "nl": "{raw}% ruw, {s}% afgezwakt"},
+    "why": {"en": "Why not shown as a thesis", "nl": "Waarom geen these"},
+    "support": {"en": "Do the sources support it? (red team)", "nl": "Dragen de bronnen het? (rood team)"},
+    "blind_title": {"en": "Blind score: Claude without prices", "nl": "Blinde score: Claude zonder koersen"},
+    "blind_intro": {"en": "Each week Claude gives every fund a chance to beat VWCE over {w} weeks from news and macro data only: no prices, ranks or trends, three runs (median; spread = disagreement between runs). Measured each week against momentum (12-month return) and the recent record: only what Claude adds beyond those counts. First verdict after {v} weeks.",
+                    "nl": "Elke week geeft Claude elk fonds een kans om VWCE te verslaan over {w} weken, alleen op basis van nieuws en macrodata: geen koersen, rang of trend, drie runs (mediaan; spreiding = onenigheid tussen runs). Elke week gemeten tegen momentum (12-maandsrendement) en het recente verleden: alleen wat Claude daarbovenop toevoegt telt. Eerste oordeel na {v} weken."},
+    "blind_top": {"en": "Highest this week", "nl": "Hoogste deze week"}, "blind_bottom": {"en": "Lowest this week", "nl": "Laagste deze week"},
+    "blind_eval": {"en": "Measured so far", "nl": "Tot nu toe gemeten"},
+    "eval_row": {"en": "{h} weeks: {k} weeks scored · extra beyond momentum and record {c} pts per sd (t {t}) · rank correlation Claude {ic1}, momentum {ic2}, record {ic3}",
+                 "nl": "{h} weken: {k} weken gescoord · extra bovenop momentum en verleden {c} pt per sd (t {t}) · rangcorrelatie Claude {ic1}, momentum {ic2}, verleden {ic3}"},
+    "brier_parts": {"en": "Closed theses, Brier score per forecaster (lower is better; always 50% = 0.25): analyst {a}, red team {r}, record {rc}, final {f}, trend-only {n}. Mean excess return over VWCE {x} pts.",
+                    "nl": "Gesloten theses, Brier-score per voorspeller (lager is beter; altijd 50% = 0,25): analist {a}, rood team {r}, verleden {rc}, eindkans {f}, alleen trend {n}. Gemiddeld meerrendement t.o.v. VWCE {x} pt."},
     "trigger": {"en": "Trigger", "nl": "Aanleiding"}, "chain": {"en": "Cause and effect", "nl": "Keten van oorzaak en gevolg"},
     "priced": {"en": "What is already priced in", "nl": "Wat al is ingeprijsd"}, "falsified": {"en": "Refuted if", "nl": "Weerlegd als"},
     "counter": {"en": "Red team", "nl": "Rode team"}, "sources": {"en": "Sources", "nl": "Bronnen"},
@@ -439,39 +460,78 @@ CARD_T = {
 }
 
 
+def scores_html(th: dict, lang: str, ct) -> str:
+    bp, sc = th.get("brier_parts") or {}, th.get("score") or {}
+    if not sc.get("closed"):
+        return ""
+    f = lambda k: num(bp[k], lang, 3) if bp.get(k) is not None else "–"
+    x = num(th["mean_excess_pts"], lang, 2, sign=True) if th.get("mean_excess_pts") is not None else "–"
+    return f'<p class="note">{e(ct("brier_parts", a=f("brier_analyst"), r=f("brier_redteam"), rc=f("brier_record"), f=f("brier"), n=f("brier_naive"), x=x))}</p>'
+
+
+def blind_html(th: dict, lang: str, ct) -> str:
+    bl = th.get("blind") or {}
+    rows = bl.get("this_week") or []
+    if not rows:
+        return ""
+    hz = bl.get("horizons") or {}
+    w = (hz.get("primary") or {}).get("weeks", 4)
+    v = (th.get("score") or {}).get("verdict_after_weeks", 52)
+    tr = lambda xs: "".join(f'<tr><td class="nw"><b>{e(x["fund"])}</b></td><td class="num">{round(x["probability"] * 100)}%</td><td class="num">±{round(x["spread"] * 100)}</td></tr>' for xs_ in [xs] for x in xs_)
+    tab = lambda title, xs: (f'<div style="flex:1"><h3>{ct(title)}</h3><table class="scan"><tbody>{tr(xs)}</tbody></table></div>')
+    evals = []
+    for key in ("primary", "secondary"):
+        h = hz.get(key) or {}
+        if not h.get("closed_weeks"):
+            continue
+        g = lambda k: num(h["ic"][k], lang, 2, sign=True) if h["ic"].get(k) is not None else "–"
+        evals.append(f'<li>{e(ct("eval_row", h=h["weeks"], k=h["closed_weeks"], c=num(h["claude_coef_pts"], lang, 2, sign=True) if h.get("claude_coef_pts") is not None else "–", t=num(h["claude_t"], lang, 1) if h.get("claude_t") is not None else "–", ic1=g("claude"), ic2=g("momentum"), ic3=g("record")))}</li>')
+    ev = f'<h3>{ct("blind_eval")}</h3><ul class="watch small">{"".join(evals)}</ul>' if evals else ""
+    return (f'<div class="card"><h2>{ct("blind_title")}</h2><p class="note">{e(ct("blind_intro", w=w, v=v))}</p>'
+            f'<div style="display:flex;gap:16pt">{tab("blind_top", rows[:8])}{tab("blind_bottom", rows[-8:][::-1])}</div>{ev}</div>')
+
+
 def render_cards(f: dict, out_dir: Path) -> dict:
     """Separate PDF with the full thesis cards (the attachment), in English. Returns {"en": path}; empty when there are no cards."""
     from weasyprint import HTML
     th = f.get("theses") or {}
     cards = th.get("cards") or []
-    if not cards:
+    bl = th.get("blind") or {}
+    if not cards and not bl.get("this_week"):
         return {}
     res = {}
     for lang in ("en",):  # owner 2026-12-14: the reasoning attachment is in English (Claude's own words); the report stays NL + EN
-        ct = lambda k, **kw: CARD_T[k][lang].format(**kw)
+        ct = lambda key_, **kw: CARD_T[key_][lang].format(**kw)
         blocks = []
         for c in cards:
             trig, priced, fals, counter = c["trigger"], c["priced_in"], c["falsified_if"], c["counter"]
             chain = [f'{x.get("step", "")}: {x.get("mechanism", "")}' + (f' ({x["precedent"]})' if x.get("precedent") else "") for x in c["chain"]]
-            stage = {"active": TH_T["active"], "idea": TH_T["idea"]}.get(c["status"], TH_T["rejected"])[lang]
+            stage = {"active": TH_T["active"], "idea": TH_T["idea"], "no_room": TH_T["no_room"]}.get(c["status"], TH_T["rejected"])[lang]
             br = f'{round(c["base_rate"] * 100)}%' if c.get("base_rate") is not None else "–"
             src = "".join(f'<li><b>{e(x.get("nid") or x.get("did"))}</b> {e(x.get("title") or x.get("what", ""))}'
                           + (f' <span class="sub">({e(x.get("source", ""))}, {e(x.get("date", ""))})</span>' if x.get("nid") else "") + "</li>" for x in c.get("sources") or [])
             hist = " → ".join(f'{num(p_ * 100, lang, 0)}%' for _, p_ in (c.get("history") or []))
+            rt = (ct("rt", m=round(c["probability_redteam"] * 100), r=" / ".join(f"{round(x * 100)}" for x in c.get("redteam_runs") or []))
+                  if c.get("probability_redteam") is not None else "–")
+            if c.get("record_shrunk") is not None:
+                br = ct("rec", raw=round(c["record_raw"] * 100), s=round(c["record_shrunk"] * 100))
+            sup = c.get("support") or {}
+            sup_html = (f'<h3>{ct("support")}</h3><p class="small">' + " · ".join(f"{e(k)}: {e(v)}" for k, v in sorted(sup.items())) + "</p>") if sup else ""
+            why = f'<h3>{ct("why")}</h3><p>{e(c["why_not"])}</p>' if c.get("why_not") else ""
             blocks.append(f'''<div class="card"><div class="sub">{e(c["id"])} · {ct("meta", st=stage, f=e(c["fund"]), h=tht(c["horizon"], lang), p=round(c["probability"] * 100),
-pp=round((c.get("probability_proposed") or c["probability"]) * 100), b=br, l=e(c.get("lens_nl" if lang == "nl" else "lens") or c.get("lens") or "–"))}</div>
+pp=round((c.get("probability_proposed") or c["probability"]) * 100), rt=rt, b=br, l=e(c.get("lens_nl" if lang == "nl" else "lens") or c.get("lens") or "–"))}</div>
 <h2>{e(c["title_" + lang])}</h2>
 <h3>{ct("trigger")}</h3><p>{e(trig)}</p>
 <h3>{ct("chain")}</h3><ol class="how">{"".join(f"<li>{e(x)}</li>" for x in chain)}</ol>
 <h3>{ct("priced")}</h3><p>{e(priced)}</p>
 <h3>{ct("falsified")}</h3><ul class="watch">{"".join(f"<li>{e(x)}</li>" for x in fals)}</ul>
-<h3>{ct("counter")}</h3><p>{e(counter)}</p>
+<h3>{ct("counter")}</h3><p>{e(counter)}</p>{sup_html}{why}
 {f'<h3>{ct("path")}</h3><p>{hist}</p>' if hist and len(c.get("history") or []) > 1 else ""}
 <h3>{ct("sources")}</h3><ul class="watch small">{src}</ul></div>''')
         css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"') + ".card {{ border-top: 2px solid #1d1d1b; margin-top: 12pt; padding-top: 4pt; }} .card h2 {{ border: 0; margin-top: 4pt; padding-top: 0; }}".replace("{{", "{").replace("}}", "}")
         doc = (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><style>{css}</style></head><body>'
                f'<div class="mast"><div><div class="brand">{ct("title")}</div><div class="subbrand">{t("title", lang)}</div></div><div class="date">{long_date(f["report_date"], lang)}</div></div>'
-               f'<p class="note">{e(ct("intro"))}</p>{"".join(blocks)}</body></html>')
+               f'<p class="note">{e(ct("intro"))}</p>{scores_html(th, lang, ct)}{"".join(blocks)}{blind_html(th, lang, ct)}</body></html>')
         path = out_dir / f"kansenradar_{lang}_{f['report_date'].replace('-', '')}.pdf"
         HTML(string=doc).write_pdf(path)
         res[lang] = path

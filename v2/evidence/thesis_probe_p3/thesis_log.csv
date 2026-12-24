@@ -1,0 +1,6 @@
+date,event,id,fund,horizon,probability,detail
+2026-12-09,rejected,T001,DFEN,6m,0.548,red team: sources do not support the trigger
+2026-12-09,rejected,T002,EXV1,3m,0.515,red team: sources do not support the trigger
+2026-12-09,rejected,T003,IS3S,3m,0.514,final chance below 52%
+2026-12-09,rejected,T004,EUNK,3m,0.48,final chance below 52%
+2026-12-09,rejected,T005,IQQI,3m,0.471,red team: sources do not support the trigger
