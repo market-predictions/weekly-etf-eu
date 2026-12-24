@@ -7,3 +7,10 @@ date,event,id,fund,horizon,probability,detail
 2026-12-16,rejected,T006,EUNH,3m,0.33,"red team: The outside view is weak: EUNH beat VWCE only 0.2 of the time over three months. HICP at 3.7 is still far above the 2.1 of a year ago, and the G7 hiking sweep (N41) plus a Fed that plans more hikes (N"
 2026-12-16,active,T001,DFEN,6m,0.6,
 2026-12-16,active,T002,EXH9,6m,0.54,
+2026-12-23,refuted,T002,EXH9,6m,0.54,"The condition 'VWCE resumes an uptrend with breadth above 50' is now met: the regime inputs show the world equity trend as up and breadth at 53.1, after a weekly gain of 5.37% for VWCE. The slowdown premise is also contradicted by reports that the eurozone recovery is gathering momentum. The yield l"
+2026-12-23,new,T007,EXV1,6m,0.57,European banks recover as the economy improves and capital rules move towards reform.
+2026-12-23,new,T008,EXH5,6m,0.52,European insurers benefit from higher reinvestment income while easing inflation limits claims costs.
+2026-12-23,rejected,T009,XDUK,3m,0.46,"red team: The mechanism largely cancels itself for a euro investor: weaker sterling lifts reported earnings but lowers the euro value of the fund. A stronger dollar, with EUR/USD at 1.0678 against 1.1403 three "
+2026-12-23,rejected,T010,NUKL,6m,0.46,"red team: The fund ranks 31 with a score of 5 and trades 17.4% below its 200-day average, a persistent downtrend without a visible turn. The bullish case is already widely promoted in outlook pieces, yet the sh"
+2026-12-23,rejected,T011,QDV5,6m,0.37,"red team: The outside view is poor: the fund beat VWCE only 0.21 of the time over this horizon. It has already gained 15.8% in three months and stands 13.6% above its 200-day average, so the rebound is largely "
+2026-12-23,active,T008,EXH5,6m,0.52,

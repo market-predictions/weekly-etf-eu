@@ -1,0 +1,1531 @@
+{
+ "report_date": "2026-12-23",
+ "data_through": "2026-12-23",
+ "track_record_start": "2026-08-14",
+ "benchmark": {
+  "label": "70% VWCE / 30% EUNA",
+  "weights": {
+   "VWCE": 0.7,
+   "EUNA": 0.3
+  }
+ },
+ "portfolio": {
+  "value_eur": 100590.76,
+  "value_before_trades_eur": 100590.76,
+  "cash_eur": 4813.36,
+  "cash_pct": 4.8,
+  "week_return_pct": 3.51,
+  "since_start_return_pct": -0.26,
+  "benchmark_week_return_pct": 3.55,
+  "benchmark_since_start_return_pct": 0.78,
+  "difference_vs_benchmark_pts": -1.04,
+  "n_positions": 7,
+  "start_value_eur": 100851.09
+ },
+ "regime": {
+  "state": "risk_on",
+  "breadth_pct": 53.1,
+  "world_equity_trend": "up",
+  "breadth_threshold_pct": 40,
+  "n_ranked": 32
+ },
+ "attribution": {
+  "since_start": {
+   "from": "2026-08-14",
+   "to": "2026-12-23",
+   "gap_pts": -1.04,
+   "benchmark_return_pct": 0.78,
+   "items": [
+    {
+     "id": "DFEN",
+     "name": "VanEck Defense UCITS ETF",
+     "pts": -2.05,
+     "own_return_pct": -1.23,
+     "start_weight_pct": 12.1
+    },
+    {
+     "id": "IBGS",
+     "name": "iShares Euro Government Bond 1-3yr UCITS ETF",
+     "pts": -0.91,
+     "own_return_pct": -0.49,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "XEON",
+     "name": "Xtrackers II EUR Overnight Rate Swap UCITS ETF",
+     "pts": -0.51,
+     "own_return_pct": 0.89,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "2B70",
+     "name": "iShares Nasdaq US Biotechnology UCITS ETF",
+     "pts": -0.13,
+     "own_return_pct": 19.91,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "CBUF",
+     "name": "iShares MSCI World Health Care Sector Advanced UCITS ETF Dist",
+     "pts": -0.13,
+     "own_return_pct": 17.01,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "SXR8",
+     "name": "iShares Core S&P 500 UCITS ETF Acc",
+     "pts": -0.04,
+     "own_return_pct": 2.56,
+     "start_weight_pct": 7.2
+    },
+    {
+     "id": "VWCE",
+     "name": "Vanguard FTSE All-World UCITS ETF Acc",
+     "pts": 0.01,
+     "own_return_pct": 0.88,
+     "start_weight_pct": 25.3
+    },
+    {
+     "id": "IQQ0",
+     "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+     "pts": 0.01,
+     "own_return_pct": 10.95,
+     "start_weight_pct": 0.0
+    },
+    {
+     "id": "EUNA",
+     "name": "iShares Core Global Aggregate Bond UCITS ETF EUR Hedged Acc",
+     "pts": 0.06,
+     "own_return_pct": -0.03,
+     "start_weight_pct": 7.4
+    },
+    {
+     "id": "IQQQ",
+     "name": "iShares Global Water UCITS ETF Dist",
+     "pts": 0.45,
+     "own_return_pct": 5.48,
+     "start_weight_pct": 9.8
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": 0.51,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 27.9
+    },
+    {
+     "id": "L0CK",
+     "name": "iShares Digital Security UCITS ETF Acc",
+     "pts": 1.76,
+     "own_return_pct": 21.96,
+     "start_weight_pct": 10.4
+    }
+   ],
+   "residual_pts": -0.07
+  },
+  "week": {
+   "from": "2026-12-16",
+   "to": "2026-12-23",
+   "gap_pts": -0.05,
+   "benchmark_return_pct": 3.55,
+   "items": [
+    {
+     "id": "IBGS",
+     "name": "iShares Euro Government Bond 1-3yr UCITS ETF",
+     "pts": -0.66,
+     "own_return_pct": -0.18,
+     "start_weight_pct": 17.5
+    },
+    {
+     "id": "CASH",
+     "name": "Cash",
+     "pts": -0.18,
+     "own_return_pct": 0.0,
+     "start_weight_pct": 5.0
+    },
+    {
+     "id": "IQQQ",
+     "name": "iShares Global Water UCITS ETF Dist",
+     "pts": -0.16,
+     "own_return_pct": 1.54,
+     "start_weight_pct": 8.1
+    },
+    {
+     "id": "2B70",
+     "name": "iShares Nasdaq US Biotechnology UCITS ETF",
+     "pts": -0.14,
+     "own_return_pct": 1.78,
+     "start_weight_pct": 8.0
+    },
+    {
+     "id": "CBUF",
+     "name": "iShares MSCI World Health Care Sector Advanced UCITS ETF Dist",
+     "pts": -0.11,
+     "own_return_pct": 1.93,
+     "start_weight_pct": 6.5
+    },
+    {
+     "id": "IQQ0",
+     "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+     "pts": 0.02,
+     "own_return_pct": 3.85,
+     "start_weight_pct": 6.5
+    },
+    {
+     "id": "L0CK",
+     "name": "iShares Digital Security UCITS ETF Acc",
+     "pts": 0.46,
+     "own_return_pct": 8.61,
+     "start_weight_pct": 9.1
+    },
+    {
+     "id": "VWCE",
+     "name": "Vanguard FTSE All-World UCITS ETF Acc",
+     "pts": 0.72,
+     "own_return_pct": 5.37,
+     "start_weight_pct": 39.4
+    }
+   ],
+   "residual_pts": 0.0
+  }
+ },
+ "trades": [],
+ "deferred": [],
+ "decision_notes": [
+  "inflation 3.7% ≥ 3.0% and rising: core bonds held in IBGS"
+ ],
+ "positions": [
+  {
+   "id": "VWCE",
+   "name": "Vanguard FTSE All-World UCITS ETF Acc",
+   "role": "core",
+   "shares": 237,
+   "price_eur": 170.36,
+   "value_eur": 40375.32,
+   "weight_pct": 40.1,
+   "week_return_pct": 5.37,
+   "return_3m_pct": 0.19,
+   "trend": "up",
+   "rank": null,
+   "score": null
+  },
+  {
+   "id": "IBGS",
+   "name": "iShares Euro Government Bond 1-3yr UCITS ETF",
+   "role": "core",
+   "shares": 121,
+   "price_eur": 140.53,
+   "value_eur": 17004.13,
+   "weight_pct": 16.9,
+   "week_return_pct": -0.18,
+   "return_3m_pct": 1.2,
+   "trend": "up",
+   "rank": null,
+   "score": null
+  },
+  {
+   "id": "L0CK",
+   "name": "iShares Digital Security UCITS ETF Acc",
+   "role": "satellite",
+   "shares": 701,
+   "price_eur": 13.69,
+   "value_eur": 9599.49,
+   "weight_pct": 9.5,
+   "week_return_pct": 8.61,
+   "return_3m_pct": 17.83,
+   "trend": "up",
+   "rank": 1,
+   "score": 100
+  },
+  {
+   "id": "IQQQ",
+   "name": "iShares Global Water UCITS ETF Dist",
+   "role": "satellite",
+   "shares": 114,
+   "price_eur": 70.03,
+   "value_eur": 7983.42,
+   "weight_pct": 7.9,
+   "week_return_pct": 1.54,
+   "return_3m_pct": 7.28,
+   "trend": "up",
+   "rank": 13,
+   "score": 60
+  },
+  {
+   "id": "2B70",
+   "name": "iShares Nasdaq US Biotechnology UCITS ETF",
+   "role": "satellite",
+   "shares": 774,
+   "price_eur": 10.19,
+   "value_eur": 7883.96,
+   "weight_pct": 7.8,
+   "week_return_pct": 1.78,
+   "return_3m_pct": 13.15,
+   "trend": "up",
+   "rank": 2,
+   "score": 94
+  },
+  {
+   "id": "IQQ0",
+   "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+   "role": "satellite",
+   "shares": 87,
+   "price_eur": 74.95,
+   "value_eur": 6520.65,
+   "weight_pct": 6.5,
+   "week_return_pct": 3.85,
+   "return_3m_pct": 11.67,
+   "trend": "up",
+   "rank": 4,
+   "score": 81
+  },
+  {
+   "id": "CBUF",
+   "name": "iShares MSCI World Health Care Sector Advanced UCITS ETF Dist",
+   "role": "satellite",
+   "shares": 783,
+   "price_eur": 8.19,
+   "value_eur": 6410.42,
+   "weight_pct": 6.4,
+   "week_return_pct": 1.93,
+   "return_3m_pct": 15.15,
+   "trend": "up",
+   "rank": 3,
+   "score": 89
+  }
+ ],
+ "scan_top5": [
+  {
+   "rank": 1,
+   "id": "L0CK",
+   "name": "iShares Digital Security UCITS ETF Acc",
+   "score": 100,
+   "return_3m_pct": 17.8,
+   "return_6m_pct": 39.4,
+   "return_12m_pct": 58.2,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 2,
+   "id": "2B70",
+   "name": "iShares Nasdaq US Biotechnology UCITS ETF",
+   "score": 94,
+   "return_3m_pct": 13.2,
+   "return_6m_pct": 22.4,
+   "return_12m_pct": 42.8,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 3,
+   "id": "CBUF",
+   "name": "iShares MSCI World Health Care Sector Advanced UCITS ETF Dist",
+   "score": 89,
+   "return_3m_pct": 15.1,
+   "return_6m_pct": 18.4,
+   "return_12m_pct": 23.4,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 4,
+   "id": "IQQ0",
+   "name": "iShares Edge MSCI World Minimum Volatility UCITS ETF",
+   "score": 81,
+   "return_3m_pct": 11.7,
+   "return_6m_pct": 15.6,
+   "return_12m_pct": 20.0,
+   "trend": "up",
+   "held": true,
+   "new_in_top5": false
+  },
+  {
+   "rank": 5,
+   "id": "IQQI",
+   "name": "iShares Global Infrastructure UCITS ETF",
+   "score": 80,
+   "return_3m_pct": 12.5,
+   "return_6m_pct": 4.7,
+   "return_12m_pct": 20.6,
+   "trend": "up",
+   "held": false,
+   "new_in_top5": false
+  }
+ ],
+ "radar": {
+  "items": [
+   {
+    "id": "DFEN",
+    "name": "VanEck Defense UCITS ETF",
+    "rank": 6,
+    "rank_before": 27,
+    "score": 71,
+    "score_before": 24,
+    "return_12m_pct": 12.6,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "trend_two_weeks",
+     "beats_reference"
+    ]
+   },
+   {
+    "id": "QDV5",
+    "name": "iShares MSCI India UCITS ETF Acc",
+    "rank": 7,
+    "rank_before": 6,
+    "score": 70,
+    "score_before": 74,
+    "return_12m_pct": 3.8,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "beats_reference",
+     "improving"
+    ]
+   },
+   {
+    "id": "IS3Q",
+    "name": "iShares Edge MSCI World Quality Factor UCITS ETF",
+    "rank": 8,
+    "rank_before": 7,
+    "score": 69,
+    "score_before": 71,
+    "return_12m_pct": 19.4,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "improving"
+    ]
+   },
+   {
+    "id": "EUNK",
+    "name": "iShares Core MSCI Europe UCITS ETF Acc",
+    "rank": 9,
+    "rank_before": 12,
+    "score": 66,
+    "score_before": 61,
+    "return_12m_pct": 15.2,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "beats_reference"
+    ]
+   },
+   {
+    "id": "IJPA",
+    "name": "iShares Core MSCI Japan IMI UCITS ETF Acc",
+    "rank": 10,
+    "rank_before": 13,
+    "score": 63,
+    "score_before": 61,
+    "return_12m_pct": 22.9,
+    "trend": "up",
+    "stage": "watch",
+    "missing": [
+     "trend_two_weeks"
+    ]
+   }
+  ],
+  "n_watch": 11,
+  "n_candidates": 0,
+  "reference": "VWCE",
+  "reference_return_12m_pct": 18.2,
+  "keep_limit": 15,
+  "compare_weeks": 4,
+  "entry_threshold_score": 85,
+  "themes": [
+   {
+    "name_en": "Cybersecurity",
+    "name_nl": "Cyberbeveiliging",
+    "thesis_en": "Spending on digital security keeps growing with cloud, AI and geopolitical risk.",
+    "thesis_nl": "Uitgaven aan digitale beveiliging groeien mee met cloud, AI en geopolitiek risico.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "L0CK"
+    ],
+    "best": "L0CK",
+    "rank": 1,
+    "trend": "up",
+    "return_12m_pct": 58.2,
+    "held": true,
+    "status": "confirmed"
+   },
+   {
+    "name_en": "Defence",
+    "name_nl": "Defensie",
+    "thesis_en": "NATO members are raising defence budgets for years to come.",
+    "thesis_nl": "NAVO-landen verhogen hun defensiebudgetten voor jaren.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "DFEN"
+    ],
+    "best": "DFEN",
+    "rank": 6,
+    "trend": "up",
+    "return_12m_pct": 12.6,
+    "held": false,
+    "status": "partly"
+   },
+   {
+    "name_en": "Power grid and electrification",
+    "name_nl": "Stroomnet en elektrificatie",
+    "thesis_en": "Data centres, electrification and reshoring need large grid investment.",
+    "thesis_nl": "Datacenters, elektrificatie en terughalen van productie vragen grote investeringen in het stroomnet.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "IQQI"
+    ],
+    "best": "IQQI",
+    "rank": 5,
+    "trend": "up",
+    "return_12m_pct": 20.6,
+    "held": false,
+    "status": "confirmed"
+   },
+   {
+    "name_en": "Healthcare",
+    "name_nl": "Zorg",
+    "thesis_en": "Ageing populations support steady demand; healthcare can hold up when growth slows.",
+    "thesis_nl": "Vergrijzing houdt de vraag stabiel; zorg kan standhouden als de groei vertraagt.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "CBUF",
+     "2B70"
+    ],
+    "best": "2B70",
+    "rank": 2,
+    "trend": "up",
+    "return_12m_pct": 42.8,
+    "held": true,
+    "status": "confirmed"
+   },
+   {
+    "name_en": "Water",
+    "name_nl": "Water",
+    "thesis_en": "Water scarcity and ageing networks require steady investment.",
+    "thesis_nl": "Waterschaarste en verouderde netten vragen blijvende investeringen.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "IQQQ",
+     "XMLC"
+    ],
+    "best": "IQQQ",
+    "rank": 13,
+    "trend": "up",
+    "return_12m_pct": 9.8,
+    "held": true,
+    "status": "partly"
+   },
+   {
+    "name_en": "Europe and Japan",
+    "name_nl": "Europa en Japan",
+    "thesis_en": "Lower valuations than US equities and less concentration in a few tech stocks.",
+    "thesis_nl": "Lagere waarderingen dan Amerikaanse aandelen en minder afhankelijk van een paar techfondsen.",
+    "approved": true,
+    "as_of": "2026-12-14",
+    "review_due": false,
+    "funds": [
+     "EUNK",
+     "IJPA"
+    ],
+    "best": "EUNK",
+    "rank": 9,
+    "trend": "up",
+    "return_12m_pct": 15.2,
+    "held": false,
+    "status": "partly"
+   }
+  ],
+  "log": [
+   {
+    "kind": "watch",
+    "id": "DFEN",
+    "theme": "",
+    "rank": 6,
+    "score": 71
+   },
+   {
+    "kind": "watch",
+    "id": "QDV5",
+    "theme": "",
+    "rank": 7,
+    "score": 70
+   },
+   {
+    "kind": "watch",
+    "id": "IS3Q",
+    "theme": "",
+    "rank": 8,
+    "score": 69
+   },
+   {
+    "kind": "watch",
+    "id": "EUNK",
+    "theme": "",
+    "rank": 9,
+    "score": 66
+   },
+   {
+    "kind": "watch",
+    "id": "IJPA",
+    "theme": "",
+    "rank": 10,
+    "score": 63
+   },
+   {
+    "kind": "watch",
+    "id": "IUSN",
+    "theme": "",
+    "rank": 11,
+    "score": 61
+   },
+   {
+    "kind": "watch",
+    "id": "XAIX",
+    "theme": "",
+    "rank": 12,
+    "score": 60
+   },
+   {
+    "kind": "watch",
+    "id": "IQQ6",
+    "theme": "",
+    "rank": 14,
+    "score": 59
+   },
+   {
+    "kind": "watch",
+    "id": "IS3S",
+    "theme": "",
+    "rank": 15,
+    "score": 58
+   },
+   {
+    "kind": "watch",
+    "id": "XMLC",
+    "theme": "",
+    "rank": 16,
+    "score": 58
+   },
+   {
+    "kind": "watch",
+    "id": "SXRV",
+    "theme": "",
+    "rank": 17,
+    "score": 53
+   },
+   {
+    "kind": "theme",
+    "id": "L0CK",
+    "theme": "Cybersecurity",
+    "rank": 1,
+    "score": 100.0,
+    "status": "confirmed"
+   },
+   {
+    "kind": "theme",
+    "id": "DFEN",
+    "theme": "Defence",
+    "rank": 6,
+    "score": 70.97,
+    "status": "partly"
+   },
+   {
+    "kind": "theme",
+    "id": "IQQI",
+    "theme": "Power grid and electrification",
+    "rank": 5,
+    "score": 79.57,
+    "status": "confirmed"
+   },
+   {
+    "kind": "theme",
+    "id": "2B70",
+    "theme": "Healthcare",
+    "rank": 2,
+    "score": 93.55,
+    "status": "confirmed"
+   },
+   {
+    "kind": "theme",
+    "id": "IQQQ",
+    "theme": "Water",
+    "rank": 13,
+    "score": 60.22,
+    "status": "partly"
+   },
+   {
+    "kind": "theme",
+    "id": "EUNK",
+    "theme": "Europe and Japan",
+    "rank": 9,
+    "score": 65.59,
+    "status": "partly"
+   }
+  ]
+ },
+ "market": [
+  {
+   "id": "VWCE",
+   "label_en": "World equity",
+   "label_nl": "Wereldwijde aandelen",
+   "week_pct": 5.37,
+   "return_3m_pct": 0.2,
+   "return_12m_pct": 17.7
+  },
+  {
+   "id": "SXR8",
+   "label_en": "US equity (S&P 500)",
+   "label_nl": "Amerikaanse aandelen (S&P 500)",
+   "week_pct": 6.23,
+   "return_3m_pct": 1.6,
+   "return_12m_pct": 18.4
+  },
+  {
+   "id": "EUNK",
+   "label_en": "European equity",
+   "label_nl": "Europese aandelen",
+   "week_pct": 4.5,
+   "return_3m_pct": 3.3,
+   "return_12m_pct": 15.0
+  },
+  {
+   "id": "IJPA",
+   "label_en": "Japanese equity",
+   "label_nl": "Japanse aandelen",
+   "week_pct": 4.87,
+   "return_3m_pct": -1.3,
+   "return_12m_pct": 22.9
+  },
+  {
+   "id": "EMIM",
+   "label_en": "Emerging-market equity",
+   "label_nl": "Aandelen opkomende markten",
+   "week_pct": 2.39,
+   "return_3m_pct": -9.6,
+   "return_12m_pct": 16.7
+  },
+  {
+   "id": "EUNH",
+   "label_en": "Euro government bonds",
+   "label_nl": "Euro-staatsobligaties",
+   "week_pct": -0.93,
+   "return_3m_pct": 1.9,
+   "return_12m_pct": -3.4
+  },
+  {
+   "id": "EUN5",
+   "label_en": "Euro corporate bonds",
+   "label_nl": "Euro-bedrijfsobligaties",
+   "week_pct": -0.25,
+   "return_3m_pct": 1.8,
+   "return_12m_pct": -2.7
+  },
+  {
+   "id": "4GLD",
+   "label_en": "Gold",
+   "label_nl": "Goud",
+   "week_pct": -0.71,
+   "return_3m_pct": -10.6,
+   "return_12m_pct": -11.2
+  }
+ ],
+ "macro": {
+  "ecb_deposit_rate": {
+   "label_en": "ECB deposit rate",
+   "label_nl": "ECB-depositorente",
+   "unit": "%",
+   "source": "ecb",
+   "series": "FM/D.U2.EUR.4F.KR.DFR.LEV",
+   "date": "2026-12-23",
+   "value": 2.75,
+   "value_1m_ago": 2.5,
+   "value_1y_ago": 2.0,
+   "value_3m_ago": 2.5,
+   "stale": false,
+   "available": true
+  },
+  "fed_funds_effective": {
+   "label_en": "US federal funds rate (effective)",
+   "label_nl": "Amerikaanse federal funds-rente (effectief)",
+   "unit": "%",
+   "source": "nyfed",
+   "series": "effr",
+   "date": "2026-12-22",
+   "value": 4.14,
+   "value_1m_ago": 3.88,
+   "value_1y_ago": 3.64,
+   "value_3m_ago": 3.88,
+   "stale": false,
+   "available": true
+  },
+  "euro_10y_yield": {
+   "label_en": "Euro area 10y government yield (AAA)",
+   "label_nl": "Rente 10-jaars staatsobligaties eurozone (AAA)",
+   "unit": "%",
+   "source": "ecb",
+   "series": "YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y",
+   "date": "2026-12-22",
+   "value": 3.2798,
+   "value_1m_ago": 3.3608,
+   "value_1y_ago": 2.9967,
+   "value_3m_ago": 3.6147,
+   "stale": false,
+   "available": true
+  },
+  "eurusd": {
+   "label_en": "EUR/USD",
+   "label_nl": "EUR/USD",
+   "unit": "",
+   "source": "ecb",
+   "series": "EXR/D.USD.EUR.SP00.A",
+   "date": "2026-12-23",
+   "value": 1.0678,
+   "value_1m_ago": 1.0939,
+   "value_1y_ago": 1.1786,
+   "value_3m_ago": 1.1403,
+   "stale": false,
+   "available": true
+  },
+  "euro_inflation": {
+   "label_en": "Euro area inflation (HICP, y/y)",
+   "label_nl": "Inflatie eurozone (HICP, j/j)",
+   "unit": "%",
+   "source": "eurostat",
+   "series": "prc_hicp_minr:geo=EA,coicop18=TOTAL,unit=RCH_A",
+   "date": "2026-11-01",
+   "value": 3.7,
+   "value_1m_ago": 4.0,
+   "value_1y_ago": 2.1,
+   "value_3m_ago": 3.2,
+   "stale": false,
+   "available": true
+  }
+ },
+ "chart": [
+  {
+   "date": "2026-08-14",
+   "portfolio_index": 100.0,
+   "benchmark_index": 100.0
+  },
+  {
+   "date": "2026-08-19",
+   "portfolio_index": 98.66,
+   "benchmark_index": 99.03
+  },
+  {
+   "date": "2026-08-26",
+   "portfolio_index": 97.87,
+   "benchmark_index": 99.09
+  },
+  {
+   "date": "2026-09-02",
+   "portfolio_index": 97.37,
+   "benchmark_index": 99.0
+  },
+  {
+   "date": "2026-09-09",
+   "portfolio_index": 97.05,
+   "benchmark_index": 98.72
+  },
+  {
+   "date": "2026-09-16",
+   "portfolio_index": 97.84,
+   "benchmark_index": 98.64
+  },
+  {
+   "date": "2026-09-23",
+   "portfolio_index": 99.14,
+   "benchmark_index": 100.07
+  },
+  {
+   "date": "2026-09-30",
+   "portfolio_index": 98.64,
+   "benchmark_index": 99.78
+  },
+  {
+   "date": "2026-10-07",
+   "portfolio_index": 99.62,
+   "benchmark_index": 101.08
+  },
+  {
+   "date": "2026-10-14",
+   "portfolio_index": 99.82,
+   "benchmark_index": 101.01
+  },
+  {
+   "date": "2026-10-21",
+   "portfolio_index": 99.75,
+   "benchmark_index": 100.68
+  },
+  {
+   "date": "2026-10-28",
+   "portfolio_index": 100.46,
+   "benchmark_index": 101.05
+  },
+  {
+   "date": "2026-11-04",
+   "portfolio_index": 99.07,
+   "benchmark_index": 100.37
+  },
+  {
+   "date": "2026-11-11",
+   "portfolio_index": 99.56,
+   "benchmark_index": 100.74
+  },
+  {
+   "date": "2026-11-18",
+   "portfolio_index": 97.44,
+   "benchmark_index": 98.33
+  },
+  {
+   "date": "2026-11-25",
+   "portfolio_index": 95.47,
+   "benchmark_index": 95.87
+  },
+  {
+   "date": "2026-12-02",
+   "portfolio_index": 98.47,
+   "benchmark_index": 100.42
+  },
+  {
+   "date": "2026-12-09",
+   "portfolio_index": 98.41,
+   "benchmark_index": 99.47
+  },
+  {
+   "date": "2026-12-16",
+   "portfolio_index": 96.36,
+   "benchmark_index": 97.32
+  },
+  {
+   "date": "2026-12-23",
+   "portfolio_index": 99.74,
+   "benchmark_index": 100.78
+  }
+ ],
+ "rules": {
+  "satellites": {
+   "risk_on": 5,
+   "risk_off": 3
+  },
+  "satellite_weight_pct": 8.0,
+  "max_changes_per_week": 2,
+  "replacement_margin_pts": 25,
+  "cash_target_pct": 3.0,
+  "cost_bps": 10
+ },
+ "price_checks": {
+  "2B70": "verified",
+  "CBUF": "verified",
+  "IBGS": "verified",
+  "IQQ0": "verified",
+  "IQQQ": "verified",
+  "L0CK": "verified",
+  "VWCE": "verified"
+ },
+ "theses": {
+  "available": true,
+  "source": "ai:claude-opus",
+  "min_probability_pct": 52,
+  "problems": [],
+  "regime": {
+   "key": "growth_up_inflation_up",
+   "label_en": "Reflation",
+   "label_nl": "Reflatie"
+  },
+  "open": [
+   {
+    "id": "T001",
+    "fund": "DFEN",
+    "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+    "title_nl": "Druk om Europa te herbewapenen tilt defensieaandelen boven wereldaandelen uit volgend jaar.",
+    "probability_pct": 60,
+    "horizon": "6m",
+    "stage": "active",
+    "created": "2026-12-16",
+    "base_rate_pct": 72,
+    "review": "2027-06-16"
+   },
+   {
+    "id": "T008",
+    "fund": "EXH5",
+    "title_en": "European insurers benefit from higher reinvestment income while easing inflation limits claims costs.",
+    "title_nl": "Europese verzekeraars profiteren van hogere beleggingsinkomsten terwijl lagere inflatie de schadelasten drukt.",
+    "probability_pct": 52,
+    "horizon": "6m",
+    "stage": "active",
+    "created": "2026-12-23",
+    "base_rate_pct": 54,
+    "review": "2027-06-23"
+   },
+   {
+    "id": "T007",
+    "fund": "EXV1",
+    "title_en": "European banks recover as the economy improves and capital rules move towards reform.",
+    "title_nl": "Europese banken herstellen nu de economie aantrekt en hervorming van de kapitaalregels dichterbij komt.",
+    "probability_pct": 57,
+    "horizon": "6m",
+    "stage": "idea",
+    "created": "2026-12-23",
+    "base_rate_pct": 88,
+    "review": "2027-06-23"
+   },
+   {
+    "id": "T009",
+    "fund": "XDUK",
+    "title_en": "The surprise British rate pause favours globally earning companies in the UK index.",
+    "title_nl": "De onverwachte Britse rentepauze is gunstig voor wereldwijd actieve bedrijven in de Britse index.",
+    "probability_pct": 46,
+    "horizon": "3m",
+    "stage": "rejected",
+    "created": "2026-12-23",
+    "base_rate_pct": 48,
+    "review": "2027-03-24"
+   },
+   {
+    "id": "T010",
+    "fund": "NUKL",
+    "title_en": "Physical uranium buying and scarce power could revive depressed nuclear shares.",
+    "title_nl": "Aankopen van fysiek uranium en stroomschaarste kunnen de gedaalde kernenergieaandelen laten opveren.",
+    "probability_pct": 46,
+    "horizon": "6m",
+    "stage": "rejected",
+    "created": "2026-12-23",
+    "base_rate_pct": 56,
+    "review": "2027-06-23"
+   }
+  ],
+  "new_this_week": 2,
+  "rejected_this_week": 3,
+  "rejected_scored": {
+   "closed": 0,
+   "hits": 0
+  },
+  "score": {
+   "closed": 0,
+   "hits": 0,
+   "brier": null,
+   "brier_naive": null,
+   "evaluation_start": "2026-12-16",
+   "review_after_weeks": 26,
+   "min_closed": 30
+  },
+  "shadow": {
+   "since": "2026-12-16",
+   "shadow_pct": 6.7,
+   "radar_pct": 2.53,
+   "vwce_pct": 5.37,
+   "n_active": 2,
+   "weights": "DFEN:0.8333 EXH5:0.1667"
+  },
+  "cards": [
+   {
+    "id": "T001",
+    "status": "active",
+    "fund": "DFEN",
+    "horizon": "6m",
+    "probability": 0.6,
+    "probability_proposed": 0.575,
+    "agreement": 2,
+    "base_rate": 0.72,
+    "lens": "geopolitics, energy, commodities, trade and supply chains",
+    "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+    "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+    "title_nl": "Druk om Europa te herbewapenen tilt defensieaandelen boven wereldaandelen uit volgend jaar.",
+    "trigger": "The UK Chief of Defence Staff warns of Russian pressure on Ukraine and NATO in 2027 (N28). Barclays sees a stronger defence outlook for 2027 while warning of further equity downside (N42). The US is pushing allies to spend more (N26, N29).",
+    "chain": [
+     {
+      "step": "Explicit military warnings about 2027 and US pressure turn budget pledges into procurement urgency",
+      "mechanism": "Governments front-load orders for munitions, air defence and armour when a threat window is named. That gives multi-year visibility on order books.",
+      "precedent": "After February 2022, European defence order backlogs and sector multiples rose while broad equities fell."
+     },
+     {
+      "step": "A falling equity market with growth worries favours earnings that are funded by governments rather than by the economic cycle",
+      "mechanism": "Defence revenue depends on budgets, not on PMIs. Relative performance improves when cyclical earnings are being cut, as Barclays expects.",
+      "precedent": "In 2022 defence outperformed world equities during a stagflationary drawdown."
+     },
+     {
+      "step": "DFEN has lagged after a strong prior run, so news flow lands on positioning that has reset",
+      "mechanism": "Underperformance and a price just below the 200-day average leave room for re-rating when contract news arrives early in the year.",
+      "precedent": "Defence pullbacks in 2023 resolved upward once new framework contracts were announced."
+     }
+    ],
+    "priced_in": "Little is priced in. DFEN ranks 11 with a score of 60 and a down trend, and sits -0.6% below its 200-day average. Its 12m return of 6.6% trails VWCE at 13.5%. Its 3m return of 2.5% beats VWCE at -2.8% (D01), so some relative strength is already visible.",
+    "falsified_if": [
+     "NATO accepts broader UK-style accounting of defence spending and other allies follow, so headline targets are met without new equipment orders",
+     "A credible Russia-Ukraine ceasefire framework emerges in the next three months",
+     "DFEN still trails VWCE after three months despite negative world equity breadth"
+    ],
+    "counter": "The strong base rate of 0.72 reflects the post-2022 rearmament wave, which may be fading: DFEN is in a down trend, 0.6 below its 200-day average, and its 12m return of 6.6 trails VWCE at 13.5. The UK is seeking broader accounting of defence spending (N27, N30), which signals budget creativity rather than new orders. Bruegel questions what past spending bought (N43), and the fund carries US prime concentration exposed to US budget politics.",
+    "sources": [
+     {
+      "title": "NATO Must Become More European To Remain Transatlantic - Atlantik-Brücke e.V.",
+      "source": "Atlantik-Brücke e.V.",
+      "date": "2026-12-15",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkVkU1F3YmFFNXBQWlV5c2J4NkZFV29UeEtPMTdIdFJDUFRJQndYN3owdFZNMXJINXRjcC1RUEVLSzJSQk9pYjJXRkhkaEM3MVhTUkp0XzZtRmZ1d3E4cXBKbXQ2NnMzd1lpcEEtYXZnYmF2Q0xRaGxUQ2gzOTI3WS1GWFcwWTZlX3JmQzhZVjFxUQ?oc=5",
+      "feed": "News - defence",
+      "nid": "N13"
+     },
+     {
+      "title": "U.S. Strategy and the Next Phase of European Rearmament - Institute for National Strategic Studies (INSS)",
+      "source": "Institute for National Strategic Studies (INSS)",
+      "date": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMWpOd0FVT25iMDFHNUJvMk1hSVpJaUtqUjcxOWpUR2JsMFk5bVpXVjlsSnVTcEhfSlFkRW1DLTFmYmE2Z214ZTBOOTNKZzMzUm5US2FzSEJqVWZPbHNYR0tOZG4zREFrbEZJbE5SMnNrNUY3QjFoR2RmclZVeUJrZ2M5QjkydWtHcVFqQ1QtcUU5SmhiaS1ITUV6dTgwZFpLSjgtX2I2X1ZNLTVpWkItT1MybHJtLW5TSGFaU0M0VVh",
+      "feed": "News - defence",
+      "nid": "N26"
+     },
+     {
+      "title": "CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture - Royal United Services Institute (RUSI)",
+      "source": "Royal United Services Institute (RUSI)",
+      "date": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcU01RUZlb1hCWl9YRXJCOHZPcURwRVM1VEFfRkhPa2FVb2o3ejc2OGdveThLY0V5c2lpN1BIWXAwRDExQWFrUjN2UTZMZ3B2RTlxNGdhWFlHVVVxekJobjhLMEI2b2pYNWtfcGJTLW5ET3pZeS1RbElkNnEzUEM5MVJjY1dPd21sbkFRQnNTSWh4bml5NW9MOGhiRFQ1U1VOMTVLOWp0M0ExX29jb2c?oc=5",
+      "feed": "News - defence",
+      "nid": "N28"
+     },
+     {
+      "title": "U.S. Leverages NATO Rearmament to Expand Security Influence, Presses Asia and Latin America for Higher Defense Spending - economy.ac",
+      "source": "economy.ac",
+      "date": "2026-12-14",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dEl1Mnk3VW1qOS1FMGRpR2ZHUU5qSzA5d3E4S0pSLVMzcDZCRm9KOXU0U2pQN3U0WTFTUzBzUHdUM21hRm9xX3lldk1BalJjU1ZNQUhrS1dIZw?oc=5",
+      "feed": "News - defence",
+      "nid": "N29"
+     },
+     {
+      "title": "Barclays Warns of Further Equity Market Downside as Defence Sector Outlook Strengthens for 2027 - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "date": "2026-12-12",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVk5ubXU3QWFhdDJMVXZkNGZIYnNHU0J3N3dQanR1V0kwUUV3bkVHempvOWhqbklPZXVJWlFEN2N5aXVQekhBQ092UjhsRUhUNkV2NDFoZk4zalBFYlNtSlNsczVpY3p0UUZKZ3VDQ1BZb01yZGM3MGFtU1VBTmMxWE9fOUR2SzZUWUhIeEFVU0VyR1JWdHpfWWxQUm56cHlTYjNJ?oc=5",
+      "feed": "News - markets",
+      "nid": "N42"
+     },
+     {
+      "title": "What has Europe’s post-2014 defence spending increase bought? - Bruegel",
+      "source": "Bruegel",
+      "date": "2026-12-11",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzNqVnJmU21PX0ZzdklWRDZuaUxtcnJ5UFFPaVYwRTExLW9fM201X3psYmczYTF2V1dJczVSZGpqMTVSdXh1dE5iYUJMOGJ3b0gxMFVySGtqd052YVJpRWRSYWJIZWtyTDBLemhyQUJhbUN0RWtpVWxETjY5dUdQVVZyTDBrV285SHVRNU5feXpPVE1zbTV3?oc=5",
+      "feed": "News - defence",
+      "nid": "N43"
+     },
+     {
+      "what": "World equity (VWCE)",
+      "week_pct": -3.29,
+      "return_3m_pct": -2.8,
+      "return_12m_pct": 13.5,
+      "did": "D01"
+     }
+    ],
+    "created": "2026-12-16",
+    "history": [
+     [
+      "2026-12-16",
+      0.6
+     ],
+     [
+      "2026-12-23",
+      0.58
+     ]
+    ]
+   },
+   {
+    "id": "T008",
+    "status": "active",
+    "fund": "EXH5",
+    "horizon": "6m",
+    "probability": 0.52,
+    "probability_proposed": 0.55,
+    "agreement": 1,
+    "base_rate": 0.54,
+    "lens": "monetary policy, interest rates, inflation, currencies and credit",
+    "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+    "title_en": "European insurers benefit from higher reinvestment income while easing inflation limits claims costs.",
+    "title_nl": "Europese verzekeraars profiteren van hogere beleggingsinkomsten terwijl lagere inflatie de schadelasten drukt.",
+    "trigger": "The ECB deposit rate rose to 2.75 from 2.5 within a month, while euro area inflation eased to 3.7 from 4.0 and the ECB wage tracker points to 2.7% in 2027.",
+    "chain": [
+     {
+      "step": "Policy rates and bond yields stay above their levels of a year ago",
+      "mechanism": "Insurers reinvest maturing bonds and new premiums at higher yields, so investment income keeps rising after the last hike.",
+      "precedent": "After the 2022 rate shock, European insurers' investment income improved with a lag as portfolios rolled over."
+     },
+     {
+      "step": "Inflation and wage growth cool",
+      "mechanism": "Repair, medical and labour costs drive non-life claims. When they slow after premiums were raised, underwriting margins widen.",
+      "precedent": "Motor and property insurers generally recovered margins once the claims inflation of 2022 and 2023 faded."
+     },
+     {
+      "step": "Earnings visibility supports the sector against world equities",
+      "mechanism": "Steady income, dividends and little direct exposure to the chip cycle attract investors when technology leadership is weak.",
+      "precedent": "Insurers held up better than long-duration growth shares during the 2022 rate rise."
+     }
+    ],
+    "priced_in": "Largely but probably not fully. The fund is up 13.1% in three months against 0.2% for VWCE and stands 12.0% above its 200-day average. It is outside the ranking, so it has no rank or score. The rate effect is well known; the claims-cost relief is the less obvious part.",
+    "falsified_if": [
+     "Euro area inflation moves back above 4.0",
+     "The euro area 10y AAA yield falls well below its year-ago level of 2.9967, eroding reinvestment income",
+     "The fund trails VWCE over the first three months"
+    ],
+    "counter": "The good news is largely in the price: the fund is up 13.1% in three months and stands 12.0% above its 200-day average. Inflation of 3.7 is still above the 3.2 of three months ago, and the Bundesbank sees sharply higher German inflation, so claims relief is unproven. The 10-year yield has already fallen to 3.2798 from 3.6147, which trims reinvestment income. World equities just gained 5.37% in a week, and a risk-on rebound usually leaves defensive insurers behind.",
+    "sources": [
+     {
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "source": "ECB press",
+      "date": "2026-12-18",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "feed": "ECB press",
+      "nid": "N39"
+     },
+     {
+      "title": "Monetary policy decisions",
+      "source": "ECB press",
+      "date": "2026-12-17",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "feed": "ECB press",
+      "nid": "N58"
+     },
+     {
+      "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
+      "source": "WSJ",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5",
+      "feed": "News - central banks",
+      "nid": "N59"
+     },
+     {
+      "what": "ECB deposit rate",
+      "date": "2026-12-23",
+      "value": 2.75,
+      "value_1m_ago": 2.5,
+      "value_3m_ago": 2.5,
+      "value_1y_ago": 2.0,
+      "did": "D09"
+     },
+     {
+      "what": "Euro area 10y government yield (AAA)",
+      "date": "2026-12-22",
+      "value": 3.2798,
+      "value_1m_ago": 3.3608,
+      "value_3m_ago": 3.6147,
+      "value_1y_ago": 2.9967,
+      "did": "D11"
+     },
+     {
+      "what": "Euro area inflation (HICP, y/y)",
+      "date": "2026-11-01",
+      "value": 3.7,
+      "value_1m_ago": 4.0,
+      "value_3m_ago": 3.2,
+      "value_1y_ago": 2.1,
+      "did": "D13"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.52
+     ]
+    ]
+   },
+   {
+    "id": "T007",
+    "status": "idea",
+    "fund": "EXV1",
+    "horizon": "6m",
+    "probability": 0.57,
+    "probability_proposed": 0.545,
+    "agreement": 2,
+    "base_rate": 0.88,
+    "lens": "monetary policy, interest rates, inflation, currencies and credit",
+    "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+    "title_en": "European banks recover as the economy improves and capital rules move towards reform.",
+    "title_nl": "Europese banken herstellen nu de economie aantrekt en hervorming van de kapitaalregels dichterbij komt.",
+    "trigger": "The Eurosystem published concrete proposals for the EU prudential reform just as the euro area recovery is reported to be gathering momentum, after a three-month fall in bank shares.",
+    "chain": [
+     {
+      "step": "The deposit rate is higher while long yields have fallen",
+      "mechanism": "Higher short rates support income on deposits and floating-rate loans, but the flatter curve has probably fed fears of slower growth and credit losses.",
+      "precedent": "In 2022 and 2023, European banks' net interest income rose strongly as the ECB lifted its deposit rate."
+     },
+     {
+      "step": "The recovery limits loan losses",
+      "mechanism": "If activity improves, provisions stay contained and loan demand picks up, which undermines the recession discount in bank shares.",
+      "precedent": "Bank shares have often rebounded when feared credit losses did not materialise, as after the 2023 banking stress."
+     },
+     {
+      "step": "Prudential reform becomes a slower second-order support",
+      "mechanism": "Simpler and more releasable buffers could give banks more clarity on capital planning, lending and distributions. The headlines do not show that requirements will actually fall.",
+      "precedent": "European bank shares gained support when supervisors lifted pandemic-era limits on distributions in 2021."
+     }
+    ],
+    "priced_in": "Little of it. The fund returned -10.6% over three months, ranks 28 with a score of 25 and trades 3.0% below its 200-day average. The 12-month return of 8.4% also lags VWCE. Weak momentum is a real warning, which keeps the probability modest.",
+    "falsified_if": [
+     "Euro high-yield credit (EUNW) keeps falling, signalling rising default risk",
+     "The ECB cuts its deposit rate below 2.5 because of weak growth",
+     "The prudential reform raises effective capital requirements or restricts distributions",
+     "The fund is still below its 200-day average after three months"
+    ],
+    "counter": "The high base rate of 0.88 comes from one exceptional re-rating of European banks and overstates the odds from here. The fund lost 10.6% in three months while European equities gained 3.3%, so the market is singling out banks. A higher deposit rate with lower long yields flattens the curve, and euro high yield is down 1.2% over three months, which hints at credit stress. The ECB headlines concern building up releasable buffers and proposals only, not lower capital requirements within six months.",
+    "sources": [
+     {
+      "title": "Eurozone | The recovery is gathering momentum - BNP Paribas Economic Research",
+      "source": "BNP Paribas Economic Research",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEFvdFpPdGxMcE5ERTI1QWRPYlptTXpNc2h4RVo5QUI3N3JaaF90cW1HbzRGTFBIcjJWTjc0SnZpTHB4YkRTMHhYdHNIY0o4R09xczAxZ1U5U3V4Y2gtTnd1NjhFYW1iakM4SlZaSlpBVmRRYVRqNGo2S2VRV3Y1bDB3YTRBOFRrNmx2WjM5RE96X1g0ZnVxamt5MVc?oc=5",
+      "feed": "News - inflation",
+      "nid": "N10"
+     },
+     {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "source": "ECB press",
+      "date": "2026-12-21",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "feed": "ECB press",
+      "nid": "N17"
+     },
+     {
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "source": "ECB press",
+      "date": "2026-12-21",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "feed": "ECB press",
+      "nid": "N18"
+     },
+     {
+      "title": "Improved economic outlook for 2027 – inflation in line with the euro area - Oesterreichische Nationalbank",
+      "source": "Oesterreichische Nationalbank",
+      "date": "2026-12-21",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVBPbkUyQm9NM2R6XzJIVFRyNkZtdnZ6d0gxZERyWmlaQ3I3bFJSdkxBUzh2QkFmN3RXOF9PMG5OUWJoaVFpekhyUmNmT2gwRUVma1BkT0N3ckpidVdkaEJyRlFDcnpCd3Ezb09McjVmdndtQklIWFpIa1p4RHBENjZLb2o0eERVM1U5Vm0zRS13bW5lbTV2UEwzZjg5TmpBREJTaG5rT3hNVklFaXJPU0VYek44SUV1dmxFa3J0ZC0",
+      "feed": "News - inflation",
+      "nid": "N20"
+     },
+     {
+      "what": "ECB deposit rate",
+      "date": "2026-12-23",
+      "value": 2.75,
+      "value_1m_ago": 2.5,
+      "value_3m_ago": 2.5,
+      "value_1y_ago": 2.0,
+      "did": "D09"
+     },
+     {
+      "what": "Euro area 10y government yield (AAA)",
+      "date": "2026-12-22",
+      "value": 3.2798,
+      "value_1m_ago": 3.3608,
+      "value_3m_ago": 3.6147,
+      "value_1y_ago": 2.9967,
+      "did": "D11"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.57
+     ]
+    ]
+   },
+   {
+    "id": "T009",
+    "status": "rejected",
+    "fund": "XDUK",
+    "horizon": "3m",
+    "probability": 0.46,
+    "probability_proposed": 0.53,
+    "agreement": 1,
+    "base_rate": 0.48,
+    "lens": "monetary policy, interest rates, inflation, currencies and credit",
+    "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+    "title_en": "The surprise British rate pause favours globally earning companies in the UK index.",
+    "title_nl": "De onverwachte Britse rentepauze is gunstig voor wereldwijd actieve bedrijven in de Britse index.",
+    "trigger": "The Bank of England unexpectedly kept rates on hold while the effective US federal funds rate rose to 4.14 from 3.88.",
+    "chain": [
+     {
+      "step": "The UK pauses while US policy rates have risen",
+      "mechanism": "A less attractive rate gap tends to weigh on sterling against the dollar. The inputs contain no sterling data, so this link is an inference.",
+      "precedent": "Sterling has often weakened after unexpectedly dovish Bank of England decisions."
+     },
+     {
+      "step": "Foreign earnings translate into more sterling",
+      "mechanism": "Large UK companies earn much of their revenue abroad, often in dollars, so reported profits and dividends rise when sterling weakens.",
+      "precedent": "The FTSE 100 rose in local currency after the sterling fall that followed the 2016 referendum."
+     },
+     {
+      "step": "The index mix adds protection",
+      "mechanism": "Energy, staples and healthcare weights offer a partial hedge against an oil shock and further weakness in technology shares.",
+      "precedent": "The FTSE 100 held up better than world equities in 2022, when energy and value shares led."
+     }
+    ],
+    "priced_in": "Partly. The fund is up 5.1% in three months against 0.2% for VWCE, and stands 6.1% above its 200-day average. It is outside the ranking, so it has no rank or score. The defensive appeal is visible in the price; the earnings translation effect usually arrives later.",
+    "falsified_if": [
+     "The Bank of England resumes raising rates at its next meetings",
+     "Oil prices fall persistently as oversupply outweighs supply risks",
+     "Technology leads a sustained world equity rally and the fund trails VWCE after six weeks"
+    ],
+    "counter": "The mechanism largely cancels itself for a euro investor: weaker sterling lifts reported earnings but lowers the euro value of the fund. A stronger dollar, with EUR/USD at 1.0678 against 1.1403 three months ago, helps VWCE more directly through its US weight. Oil fell as immediate Iran action was ruled out, which hurts the energy weight. World equities rose 5.37% in a week, a poor backdrop for a defensive index, and the base rate of 0.48 offers no edge.",
+    "sources": [
+     {
+      "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+      "source": "Reuters",
+      "date": "2026-12-21",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+      "feed": "News - geopolitics and oil",
+      "nid": "N21"
+     },
+     {
+      "title": "Oil Faces a Tug-of-War Between Demand Fears, Supply Risks, Stratas Says - Hart Energy",
+      "source": "Hart Energy",
+      "date": "2026-12-21",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2Z0cG83UDc1RkVSdkxTWFVvWHNqcm55d2dwajUzVDZTbzlWa29QRjIzS3hxNnhnb1o1X2ZENi1PZ1VXOGh0ZFJZM2Jyb2lWUkRUcVpTZzRhQzhYT3ppWTBBLUJRdGh4YTRTaWRNOWdqWWRacDRfUmZ6cld6MDI0ZWpMT2hzT1NIVm4ySXRqMHY?oc=5",
+      "feed": "News - geopolitics and oil",
+      "nid": "N23"
+     },
+     {
+      "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
+      "source": "WSJ",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5",
+      "feed": "News - central banks",
+      "nid": "N59"
+     },
+     {
+      "title": "In surprise decision, Bank of England opts to keep interest rates on hold - AP News",
+      "source": "AP News",
+      "date": "2026-12-17",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTF2eUMwcHF4ZFVqSllmQ2FjMzlwNDVGWDd3Sjc5dVkwUjFfOWU5b2xYejQzQnM5N0o5Yy1uN3JXcXdZT2NCR25CekZOS1A4enJKcnNmN3Y5dWY3dUJUNlJIa215bUE3a3JkblFVZkdrNHVDWTVqRDNvR1YyZmlHMkpDM1VKMHRmazRpbGJuYTNpNExEdG1kNU5fa1JqTVc4bGREcGlSbHROZGVn?oc=5",
+      "feed": "News - central banks",
+      "nid": "N60"
+     },
+     {
+      "what": "US federal funds rate (effective)",
+      "date": "2026-12-22",
+      "value": 4.14,
+      "value_1m_ago": 3.88,
+      "value_3m_ago": 3.88,
+      "value_1y_ago": 3.64,
+      "did": "D10"
+     },
+     {
+      "what": "EUR/USD",
+      "date": "2026-12-23",
+      "value": 1.0678,
+      "value_1m_ago": 1.0939,
+      "value_3m_ago": 1.1403,
+      "value_1y_ago": 1.1786,
+      "did": "D12"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.46
+     ]
+    ]
+   },
+   {
+    "id": "T010",
+    "status": "rejected",
+    "fund": "NUKL",
+    "horizon": "6m",
+    "probability": 0.46,
+    "probability_proposed": 0.54,
+    "agreement": 1,
+    "base_rate": 0.56,
+    "lens": "geopolitics, energy, commodities, trade and supply chains",
+    "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+    "title_en": "Physical uranium buying and scarce power could revive depressed nuclear shares.",
+    "title_nl": "Aankopen van fysiek uranium en stroomschaarste kunnen de gedaalde kernenergieaandelen laten opveren.",
+    "trigger": "Sprott and Yellow Cake are eyeing a $10 billion uranium fund, while headlines point to power shortages limiting AI and to uranium equities lagging favourable commodity fundamentals.",
+    "chain": [
+     {
+      "step": "Power availability becomes the constraint on AI expansion",
+      "mechanism": "When grid power is scarce, large users and governments put more value on firm, low-carbon supply, which supports reactor life extensions, restarts and long-term contracts.",
+      "precedent": "Technology companies have previously signed long-term power agreements linked to existing nuclear plants."
+     },
+     {
+      "step": "A larger physical uranium vehicle could tighten the spot market",
+      "mechanism": "Vehicles that hold physical uranium remove material from a thin spot market when they raise new capital, which can push utilities to contract earlier.",
+      "precedent": "Purchases by the Sprott physical trust in 2021 coincided with a sharp rise in the spot price and in miners."
+     },
+     {
+      "step": "Miners and nuclear suppliers re-rate from a low base",
+      "mechanism": "Producer earnings are geared to the uranium price, so firmer contracting can move equities more than the commodity after a long de-rating.",
+      "precedent": "Uranium equities have historically moved in sharp bursts after long drawdowns."
+     }
+    ],
+    "priced_in": "Little appears priced in: rank 31, score 5, a 3-month return of -17.9% and a 12-month return of -20.7%, with the fund 17.4% below its 200-day average. The bullish story itself is widely told, however, and the downtrend is a genuine warning.",
+    "falsified_if": [
+     "The Sprott and Yellow Cake plan is abandoned or leads to no new uranium purchases",
+     "Large data-centre developers cut or delay their power commitments",
+     "NUKL still trails VWCE after three months despite firm uranium prices"
+    ],
+    "counter": "The fund ranks 31 with a score of 5 and trades 17.4% below its 200-day average, a persistent downtrend without a visible turn. The bullish case is already widely promoted in outlook pieces, yet the shares keep falling. The Sprott and Yellow Cake plan is only being eyed and may combine existing holdings rather than add demand. A power shortage that cuts AI spending, plus political resistance to data centres, would hurt this fund as a high-beta AI proxy.",
+    "sources": [
+     {
+      "title": "Uranium: Favorable Commodity Fundamentals But Depressed Equity Valuations (SRUUF) - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "date": "2026-12-23",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEI0Sjh2RkZrUlFjN2dKQUtoVWgzUHprMER6a0RpZC01RE9UWUswZEdtOVBBVUx5blgzZHhyYm5OTEd6NTNJbUJRVnAxUzJzb2ZPSTZIalplTGRtSHZ2NGJNdWhtWWZuR05KdHJhTjg5RTZUeGozTllFc2hVLTZwSURRU0lFQmtGaDZZN0w4MVRBSWZZX0lBODg4TkdoSUlpNl9QZDRHNXZuYk1kT2ZCYjB4NA?oc=5",
+      "feed": "News - commodities",
+      "nid": "N09"
+     },
+     {
+      "title": "A shortage of power will cut the cord on AI mania - Breakingviews",
+      "source": "Breakingviews",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejZDZmpyWU9CTWMzaGFoaWEyR2pLbnFKbG5JOEZhWnNibi1nMlpsdHVHQWt6NjliNkNFVF9Na055UWpXZEIwclpfMDNNdmU5THVad2c3TW1OeU8wakROekdidlA1c1Zvc1g1T3U5WjZUMHl2Z19QaVZyVmpTWG5aRzE2cEM1aEk5VlNLb2dEMVpJc0cxWEVyYmlLR3c?oc=5",
+      "feed": "News - AI and power",
+      "nid": "N13"
+     },
+     {
+      "title": "2027 Sector Market Outlook: Why I Like Nuclear And Utilities Best - Seeking Alpha",
+      "source": "Seeking Alpha",
+      "date": "2026-12-22",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFhFa0lBT3llVkRlYUxleVE3Ynhnd1pTNVlQVWtTVVhLN2pJT2YxeEpRTUY3U3FQMVdLVjlGd3pJbm9CTkp2dE5Qc3ltR21hTGtSZVd4UTc4TTIxT0MxcW9BMUlESEhpN0pWVFNCOUUzV0FORkxMRDFOX3NKLThNRmNQYTd5TE9jNm9TSDlmTGtnckd2UnFCeXAxMWJ4NTQ?oc=5",
+      "feed": "News - markets",
+      "nid": "N15"
+     },
+     {
+      "title": "Market experts tip gold, copper and uranium stocks for 2027 - NT News",
+      "source": "NT News",
+      "date": "2026-12-21",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOb0hrbE8xclJlZ0wzZVctdkZDeV9iQVV4bmFTbXJMSnB0R1dGaVJSSkRqZ1dSSlZoWnlCbS1ZTUtlNzc5RERiSDBWMXlrLW9uMXZvM1QxOU9TNEhhZ3BKYUdibDVCUzBrN2ZtVzJEV1dkSEJ5RkNfZnY5eXA3VTYtUjhwNkhubTlUeXJhTmVTRHhsckJxdzlhZmF0bVZrR1JNazN2X2RmU3JPSWhoYS14eDNvX3BwdGw4TEhfV05Ub2F",
+      "feed": "News - commodities",
+      "nid": "N30"
+     },
+     {
+      "title": "Sprott, Yellow Cake eye $10 billion uranium fund - Mining.com",
+      "source": "Mining.com",
+      "date": "2026-12-18",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XMWN2WWlkeVY3czE1Sk9TNkxvNUtsWGtGRk9LRF9TbDU1emxUMDJJd0N0Q292Yk93TVBQMEkxU0htNGphc3llX19ORFZRaGZvaVZvWDdOS1hULWtUNHdIVDRDbnFBaDVMU3dqSlpTdXNROG1PbzNvR2x3?oc=5",
+      "feed": "News - commodities",
+      "nid": "N56"
+     }
+    ],
+    "created": "2026-12-23",
+    "history": [
+     [
+      "2026-12-23",
+      0.46
+     ]
+    ]
+   }
+  ]
+ }
+}

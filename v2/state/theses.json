@@ -1,5 +1,5 @@
 {
- "next_id": 7,
+ "next_id": 12,
  "theses": [
   {
    "id": "T001",
@@ -56,6 +56,10 @@
     [
      "2026-12-16",
      0.6
+    ],
+    [
+     "2026-12-23",
+     0.58
     ]
    ],
    "entry_close": 53.52,
@@ -121,7 +125,7 @@
   {
    "id": "T002",
    "created": "2026-12-16",
-   "status": "active",
+   "status": "refuted",
    "fund": "EXH9",
    "horizon": "6m",
    "probability": 0.54,
@@ -174,6 +178,10 @@
     [
      "2026-12-16",
      0.54
+    ],
+    [
+     "2026-12-23",
+     0.48
     ]
    ],
    "entry_close": 59.38,
@@ -243,7 +251,9 @@
      "value_1y_ago": 2.9238,
      "did": "D11"
     }
-   ]
+   ],
+   "refuted": "2026-12-23",
+   "refuted_why": "The condition 'VWCE resumes an uptrend with breadth above 50' is now met: the regime inputs show the world equity trend as up and breadth at 53.1, after a weekly gain of 5.37% for VWCE. The slowdown premise is also contradicted by reports that the eurozone recovery is gathering momentum. The yield l"
   },
   {
    "id": "T003",
@@ -759,6 +769,559 @@
      "value_3m_ago": 3.2,
      "value_1y_ago": 2.1,
      "did": "D13"
+    }
+   ]
+  },
+  {
+   "id": "T007",
+   "created": "2026-12-23",
+   "status": "idea",
+   "fund": "EXV1",
+   "horizon": "6m",
+   "probability": 0.57,
+   "probability_proposed": 0.545,
+   "agreement": 2,
+   "title_en": "European banks recover as the economy improves and capital rules move towards reform.",
+   "title_nl": "Europese banken herstellen nu de economie aantrekt en hervorming van de kapitaalregels dichterbij komt.",
+   "trigger": "The Eurosystem published concrete proposals for the EU prudential reform just as the euro area recovery is reported to be gathering momentum, after a three-month fall in bank shares.",
+   "evidence": [
+    "N17",
+    "N18",
+    "N10",
+    "N20",
+    "D09",
+    "D11"
+   ],
+   "chain": [
+    {
+     "step": "The deposit rate is higher while long yields have fallen",
+     "mechanism": "Higher short rates support income on deposits and floating-rate loans, but the flatter curve has probably fed fears of slower growth and credit losses.",
+     "precedent": "In 2022 and 2023, European banks' net interest income rose strongly as the ECB lifted its deposit rate."
+    },
+    {
+     "step": "The recovery limits loan losses",
+     "mechanism": "If activity improves, provisions stay contained and loan demand picks up, which undermines the recession discount in bank shares.",
+     "precedent": "Bank shares have often rebounded when feared credit losses did not materialise, as after the 2023 banking stress."
+    },
+    {
+     "step": "Prudential reform becomes a slower second-order support",
+     "mechanism": "Simpler and more releasable buffers could give banks more clarity on capital planning, lending and distributions. The headlines do not show that requirements will actually fall.",
+     "precedent": "European bank shares gained support when supervisors lifted pandemic-era limits on distributions in 2021."
+    }
+   ],
+   "priced_in": "Little of it. The fund returned -10.6% over three months, ranks 28 with a score of 25 and trades 3.0% below its 200-day average. The 12-month return of 8.4% also lags VWCE. Weak momentum is a real warning, which keeps the probability modest.",
+   "falsified_if": [
+    "Euro high-yield credit (EUNW) keeps falling, signalling rising default risk",
+    "The ECB cuts its deposit rate below 2.5 because of weak growth",
+    "The prudential reform raises effective capital requirements or restricts distributions",
+    "The fund is still below its 200-day average after three months"
+   ],
+   "counter": "The high base rate of 0.88 comes from one exceptional re-rating of European banks and overstates the odds from here. The fund lost 10.6% in three months while European equities gained 3.3%, so the market is singling out banks. A higher deposit rate with lower long yields flattens the curve, and euro high yield is down 1.2% over three months, which hints at credit stress. The ECB headlines concern building up releasable buffers and proposals only, not lower capital requirements within six months.",
+   "verdict": "keep",
+   "model": "opus",
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "base_rate": 0.88,
+   "trend_up_at_entry": false,
+   "history": [
+    [
+     "2026-12-23",
+     0.57
+    ]
+   ],
+   "entry_close": 37.675,
+   "entry_vwce": 170.36,
+   "sources": [
+    {
+     "title": "Eurozone | The recovery is gathering momentum - BNP Paribas Economic Research",
+     "source": "BNP Paribas Economic Research",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeEFvdFpPdGxMcE5ERTI1QWRPYlptTXpNc2h4RVo5QUI3N3JaaF90cW1HbzRGTFBIcjJWTjc0SnZpTHB4YkRTMHhYdHNIY0o4R09xczAxZ1U5U3V4Y2gtTnd1NjhFYW1iakM4SlZaSlpBVmRRYVRqNGo2S2VRV3Y1bDB3YTRBOFRrNmx2WjM5RE96X1g0ZnVxamt5MVc?oc=5",
+     "feed": "News - inflation",
+     "nid": "N10"
+    },
+    {
+     "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+     "source": "ECB press",
+     "date": "2026-12-21",
+     "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+     "feed": "ECB press",
+     "nid": "N17"
+    },
+    {
+     "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+     "source": "ECB press",
+     "date": "2026-12-21",
+     "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+     "feed": "ECB press",
+     "nid": "N18"
+    },
+    {
+     "title": "Improved economic outlook for 2027 – inflation in line with the euro area - Oesterreichische Nationalbank",
+     "source": "Oesterreichische Nationalbank",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVVBPbkUyQm9NM2R6XzJIVFRyNkZtdnZ6d0gxZERyWmlaQ3I3bFJSdkxBUzh2QkFmN3RXOF9PMG5OUWJoaVFpekhyUmNmT2gwRUVma1BkT0N3ckpidVdkaEJyRlFDcnpCd3Ezb09McjVmdndtQklIWFpIa1p4RHBENjZLb2o0eERVM1U5Vm0zRS13bW5lbTV2UEwzZjg5TmpBREJTaG5rT3hNVklFaXJPU0VYek44SUV1dmxFa3J0ZC0",
+     "feed": "News - inflation",
+     "nid": "N20"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-23",
+     "value": 2.75,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.5,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-22",
+     "value": 3.2798,
+     "value_1m_ago": 3.3608,
+     "value_3m_ago": 3.6147,
+     "value_1y_ago": 2.9967,
+     "did": "D11"
+    }
+   ]
+  },
+  {
+   "id": "T008",
+   "created": "2026-12-23",
+   "status": "active",
+   "fund": "EXH5",
+   "horizon": "6m",
+   "probability": 0.52,
+   "probability_proposed": 0.55,
+   "agreement": 1,
+   "title_en": "European insurers benefit from higher reinvestment income while easing inflation limits claims costs.",
+   "title_nl": "Europese verzekeraars profiteren van hogere beleggingsinkomsten terwijl lagere inflatie de schadelasten drukt.",
+   "trigger": "The ECB deposit rate rose to 2.75 from 2.5 within a month, while euro area inflation eased to 3.7 from 4.0 and the ECB wage tracker points to 2.7% in 2027.",
+   "evidence": [
+    "D09",
+    "D11",
+    "D13",
+    "N39",
+    "N58",
+    "N59"
+   ],
+   "chain": [
+    {
+     "step": "Policy rates and bond yields stay above their levels of a year ago",
+     "mechanism": "Insurers reinvest maturing bonds and new premiums at higher yields, so investment income keeps rising after the last hike.",
+     "precedent": "After the 2022 rate shock, European insurers' investment income improved with a lag as portfolios rolled over."
+    },
+    {
+     "step": "Inflation and wage growth cool",
+     "mechanism": "Repair, medical and labour costs drive non-life claims. When they slow after premiums were raised, underwriting margins widen.",
+     "precedent": "Motor and property insurers generally recovered margins once the claims inflation of 2022 and 2023 faded."
+    },
+    {
+     "step": "Earnings visibility supports the sector against world equities",
+     "mechanism": "Steady income, dividends and little direct exposure to the chip cycle attract investors when technology leadership is weak.",
+     "precedent": "Insurers held up better than long-duration growth shares during the 2022 rate rise."
+    }
+   ],
+   "priced_in": "Largely but probably not fully. The fund is up 13.1% in three months against 0.2% for VWCE and stands 12.0% above its 200-day average. It is outside the ranking, so it has no rank or score. The rate effect is well known; the claims-cost relief is the less obvious part.",
+   "falsified_if": [
+    "Euro area inflation moves back above 4.0",
+    "The euro area 10y AAA yield falls well below its year-ago level of 2.9967, eroding reinvestment income",
+    "The fund trails VWCE over the first three months"
+   ],
+   "counter": "The good news is largely in the price: the fund is up 13.1% in three months and stands 12.0% above its 200-day average. Inflation of 3.7 is still above the 3.2 of three months ago, and the Bundesbank sees sharply higher German inflation, so claims relief is unproven. The 10-year yield has already fallen to 3.2798 from 3.6147, which trims reinvestment income. World equities just gained 5.37% in a week, and a risk-on rebound usually leaves defensive insurers behind.",
+   "verdict": "keep",
+   "model": "opus",
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "base_rate": 0.54,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-23",
+     0.52
+    ]
+   ],
+   "entry_close": 59.84,
+   "entry_vwce": 170.36,
+   "sources": [
+    {
+     "title": "ECB wage tracker at 2.7% in 2027",
+     "source": "ECB press",
+     "date": "2026-12-18",
+     "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+     "feed": "ECB press",
+     "nid": "N39"
+    },
+    {
+     "title": "Monetary policy decisions",
+     "source": "ECB press",
+     "date": "2026-12-17",
+     "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "feed": "ECB press",
+     "nid": "N58"
+    },
+    {
+     "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
+     "source": "WSJ",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5",
+     "feed": "News - central banks",
+     "nid": "N59"
+    },
+    {
+     "what": "ECB deposit rate",
+     "date": "2026-12-23",
+     "value": 2.75,
+     "value_1m_ago": 2.5,
+     "value_3m_ago": 2.5,
+     "value_1y_ago": 2.0,
+     "did": "D09"
+    },
+    {
+     "what": "Euro area 10y government yield (AAA)",
+     "date": "2026-12-22",
+     "value": 3.2798,
+     "value_1m_ago": 3.3608,
+     "value_3m_ago": 3.6147,
+     "value_1y_ago": 2.9967,
+     "did": "D11"
+    },
+    {
+     "what": "Euro area inflation (HICP, y/y)",
+     "date": "2026-11-01",
+     "value": 3.7,
+     "value_1m_ago": 4.0,
+     "value_3m_ago": 3.2,
+     "value_1y_ago": 2.1,
+     "did": "D13"
+    }
+   ]
+  },
+  {
+   "id": "T009",
+   "created": "2026-12-23",
+   "status": "rejected",
+   "fund": "XDUK",
+   "horizon": "3m",
+   "probability": 0.46,
+   "probability_proposed": 0.53,
+   "agreement": 1,
+   "title_en": "The surprise British rate pause favours globally earning companies in the UK index.",
+   "title_nl": "De onverwachte Britse rentepauze is gunstig voor wereldwijd actieve bedrijven in de Britse index.",
+   "trigger": "The Bank of England unexpectedly kept rates on hold while the effective US federal funds rate rose to 4.14 from 3.88.",
+   "evidence": [
+    "N60",
+    "N59",
+    "D10",
+    "D12",
+    "N21",
+    "N23"
+   ],
+   "chain": [
+    {
+     "step": "The UK pauses while US policy rates have risen",
+     "mechanism": "A less attractive rate gap tends to weigh on sterling against the dollar. The inputs contain no sterling data, so this link is an inference.",
+     "precedent": "Sterling has often weakened after unexpectedly dovish Bank of England decisions."
+    },
+    {
+     "step": "Foreign earnings translate into more sterling",
+     "mechanism": "Large UK companies earn much of their revenue abroad, often in dollars, so reported profits and dividends rise when sterling weakens.",
+     "precedent": "The FTSE 100 rose in local currency after the sterling fall that followed the 2016 referendum."
+    },
+    {
+     "step": "The index mix adds protection",
+     "mechanism": "Energy, staples and healthcare weights offer a partial hedge against an oil shock and further weakness in technology shares.",
+     "precedent": "The FTSE 100 held up better than world equities in 2022, when energy and value shares led."
+    }
+   ],
+   "priced_in": "Partly. The fund is up 5.1% in three months against 0.2% for VWCE, and stands 6.1% above its 200-day average. It is outside the ranking, so it has no rank or score. The defensive appeal is visible in the price; the earnings translation effect usually arrives later.",
+   "falsified_if": [
+    "The Bank of England resumes raising rates at its next meetings",
+    "Oil prices fall persistently as oversupply outweighs supply risks",
+    "Technology leads a sustained world equity rally and the fund trails VWCE after six weeks"
+   ],
+   "counter": "The mechanism largely cancels itself for a euro investor: weaker sterling lifts reported earnings but lowers the euro value of the fund. A stronger dollar, with EUR/USD at 1.0678 against 1.1403 three months ago, helps VWCE more directly through its US weight. Oil fell as immediate Iran action was ruled out, which hurts the energy weight. World equities rose 5.37% in a week, a poor backdrop for a defensive index, and the base rate of 0.48 offers no edge.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "monetary policy, interest rates, inflation, currencies and credit",
+   "lens_nl": "monetair beleid, rente, inflatie, valuta en krediet",
+   "base_rate": 0.48,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-23",
+     0.46
+    ]
+   ],
+   "entry_close": 21.17,
+   "entry_vwce": 170.36,
+   "sources": [
+    {
+     "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
+     "source": "Reuters",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N21"
+    },
+    {
+     "title": "Oil Faces a Tug-of-War Between Demand Fears, Supply Risks, Stratas Says - Hart Energy",
+     "source": "Hart Energy",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa2Z0cG83UDc1RkVSdkxTWFVvWHNqcm55d2dwajUzVDZTbzlWa29QRjIzS3hxNnhnb1o1X2ZENi1PZ1VXOGh0ZFJZM2Jyb2lWUkRUcVpTZzRhQzhYT3ppWTBBLUJRdGh4YTRTaWRNOWdqWWRacDRfUmZ6cld6MDI0ZWpMT2hzT1NIVm4ySXRqMHY?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N23"
+    },
+    {
+     "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
+     "source": "WSJ",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5",
+     "feed": "News - central banks",
+     "nid": "N59"
+    },
+    {
+     "title": "In surprise decision, Bank of England opts to keep interest rates on hold - AP News",
+     "source": "AP News",
+     "date": "2026-12-17",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUTF2eUMwcHF4ZFVqSllmQ2FjMzlwNDVGWDd3Sjc5dVkwUjFfOWU5b2xYejQzQnM5N0o5Yy1uN3JXcXdZT2NCR25CekZOS1A4enJKcnNmN3Y5dWY3dUJUNlJIa215bUE3a3JkblFVZkdrNHVDWTVqRDNvR1YyZmlHMkpDM1VKMHRmazRpbGJuYTNpNExEdG1kNU5fa1JqTVc4bGREcGlSbHROZGVn?oc=5",
+     "feed": "News - central banks",
+     "nid": "N60"
+    },
+    {
+     "what": "US federal funds rate (effective)",
+     "date": "2026-12-22",
+     "value": 4.14,
+     "value_1m_ago": 3.88,
+     "value_3m_ago": 3.88,
+     "value_1y_ago": 3.64,
+     "did": "D10"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-23",
+     "value": 1.0678,
+     "value_1m_ago": 1.0939,
+     "value_3m_ago": 1.1403,
+     "value_1y_ago": 1.1786,
+     "did": "D12"
+    }
+   ]
+  },
+  {
+   "id": "T010",
+   "created": "2026-12-23",
+   "status": "rejected",
+   "fund": "NUKL",
+   "horizon": "6m",
+   "probability": 0.46,
+   "probability_proposed": 0.54,
+   "agreement": 1,
+   "title_en": "Physical uranium buying and scarce power could revive depressed nuclear shares.",
+   "title_nl": "Aankopen van fysiek uranium en stroomschaarste kunnen de gedaalde kernenergieaandelen laten opveren.",
+   "trigger": "Sprott and Yellow Cake are eyeing a $10 billion uranium fund, while headlines point to power shortages limiting AI and to uranium equities lagging favourable commodity fundamentals.",
+   "evidence": [
+    "N56",
+    "N09",
+    "N13",
+    "N15",
+    "N30"
+   ],
+   "chain": [
+    {
+     "step": "Power availability becomes the constraint on AI expansion",
+     "mechanism": "When grid power is scarce, large users and governments put more value on firm, low-carbon supply, which supports reactor life extensions, restarts and long-term contracts.",
+     "precedent": "Technology companies have previously signed long-term power agreements linked to existing nuclear plants."
+    },
+    {
+     "step": "A larger physical uranium vehicle could tighten the spot market",
+     "mechanism": "Vehicles that hold physical uranium remove material from a thin spot market when they raise new capital, which can push utilities to contract earlier.",
+     "precedent": "Purchases by the Sprott physical trust in 2021 coincided with a sharp rise in the spot price and in miners."
+    },
+    {
+     "step": "Miners and nuclear suppliers re-rate from a low base",
+     "mechanism": "Producer earnings are geared to the uranium price, so firmer contracting can move equities more than the commodity after a long de-rating.",
+     "precedent": "Uranium equities have historically moved in sharp bursts after long drawdowns."
+    }
+   ],
+   "priced_in": "Little appears priced in: rank 31, score 5, a 3-month return of -17.9% and a 12-month return of -20.7%, with the fund 17.4% below its 200-day average. The bullish story itself is widely told, however, and the downtrend is a genuine warning.",
+   "falsified_if": [
+    "The Sprott and Yellow Cake plan is abandoned or leads to no new uranium purchases",
+    "Large data-centre developers cut or delay their power commitments",
+    "NUKL still trails VWCE after three months despite firm uranium prices"
+   ],
+   "counter": "The fund ranks 31 with a score of 5 and trades 17.4% below its 200-day average, a persistent downtrend without a visible turn. The bullish case is already widely promoted in outlook pieces, yet the shares keep falling. The Sprott and Yellow Cake plan is only being eyed and may combine existing holdings rather than add demand. A power shortage that cuts AI spending, plus political resistance to data centres, would hurt this fund as a high-beta AI proxy.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "geopolitics, energy, commodities, trade and supply chains",
+   "lens_nl": "geopolitiek, energie, grondstoffen, handel en toeleveringsketens",
+   "base_rate": 0.56,
+   "trend_up_at_entry": false,
+   "history": [
+    [
+     "2026-12-23",
+     0.46
+    ]
+   ],
+   "entry_close": 37.425,
+   "entry_vwce": 170.36,
+   "sources": [
+    {
+     "title": "Uranium: Favorable Commodity Fundamentals But Depressed Equity Valuations (SRUUF) - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEI0Sjh2RkZrUlFjN2dKQUtoVWgzUHprMER6a0RpZC01RE9UWUswZEdtOVBBVUx5blgzZHhyYm5OTEd6NTNJbUJRVnAxUzJzb2ZPSTZIalplTGRtSHZ2NGJNdWhtWWZuR05KdHJhTjg5RTZUeGozTllFc2hVLTZwSURRU0lFQmtGaDZZN0w4MVRBSWZZX0lBODg4TkdoSUlpNl9QZDRHNXZuYk1kT2ZCYjB4NA?oc=5",
+     "feed": "News - commodities",
+     "nid": "N09"
+    },
+    {
+     "title": "A shortage of power will cut the cord on AI mania - Breakingviews",
+     "source": "Breakingviews",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOejZDZmpyWU9CTWMzaGFoaWEyR2pLbnFKbG5JOEZhWnNibi1nMlpsdHVHQWt6NjliNkNFVF9Na055UWpXZEIwclpfMDNNdmU5THVad2c3TW1OeU8wakROekdidlA1c1Zvc1g1T3U5WjZUMHl2Z19QaVZyVmpTWG5aRzE2cEM1aEk5VlNLb2dEMVpJc0cxWEVyYmlLR3c?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N13"
+    },
+    {
+     "title": "2027 Sector Market Outlook: Why I Like Nuclear And Utilities Best - Seeking Alpha",
+     "source": "Seeking Alpha",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeFhFa0lBT3llVkRlYUxleVE3Ynhnd1pTNVlQVWtTVVhLN2pJT2YxeEpRTUY3U3FQMVdLVjlGd3pJbm9CTkp2dE5Qc3ltR21hTGtSZVd4UTc4TTIxT0MxcW9BMUlESEhpN0pWVFNCOUUzV0FORkxMRDFOX3NKLThNRmNQYTd5TE9jNm9TSDlmTGtnckd2UnFCeXAxMWJ4NTQ?oc=5",
+     "feed": "News - markets",
+     "nid": "N15"
+    },
+    {
+     "title": "Market experts tip gold, copper and uranium stocks for 2027 - NT News",
+     "source": "NT News",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOb0hrbE8xclJlZ0wzZVctdkZDeV9iQVV4bmFTbXJMSnB0R1dGaVJSSkRqZ1dSSlZoWnlCbS1ZTUtlNzc5RERiSDBWMXlrLW9uMXZvM1QxOU9TNEhhZ3BKYUdibDVCUzBrN2ZtVzJEV1dkSEJ5RkNfZnY5eXA3VTYtUjhwNkhubTlUeXJhTmVTRHhsckJxdzlhZmF0bVZrR1JNazN2X2RmU3JPSWhoYS14eDNvX3BwdGw4TEhfV05Ub2F",
+     "feed": "News - commodities",
+     "nid": "N30"
+    },
+    {
+     "title": "Sprott, Yellow Cake eye $10 billion uranium fund - Mining.com",
+     "source": "Mining.com",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XMWN2WWlkeVY3czE1Sk9TNkxvNUtsWGtGRk9LRF9TbDU1emxUMDJJd0N0Q292Yk93TVBQMEkxU0htNGphc3llX19ORFZRaGZvaVZvWDdOS1hULWtUNHdIVDRDbnFBaDVMU3dqSlpTdXNROG1PbzNvR2x3?oc=5",
+     "feed": "News - commodities",
+     "nid": "N56"
+    }
+   ]
+  },
+  {
+   "id": "T011",
+   "created": "2026-12-23",
+   "status": "rejected",
+   "fund": "QDV5",
+   "horizon": "6m",
+   "probability": 0.37,
+   "probability_proposed": 0.53,
+   "agreement": 1,
+   "title_en": "India gains as companies and governments seek supply chains outside China.",
+   "title_nl": "India profiteert doordat bedrijven en overheden toeleveringsketens buiten China zoeken.",
+   "trigger": "A headline reports a large US-India deal aimed at China's rare earth dominance (N22), while oil prices fell as immediate action against Iran was ruled out (N02).",
+   "evidence": [
+    "N02",
+    "N03",
+    "N12",
+    "N22",
+    "N52",
+    "D05",
+    "D12"
+   ],
+   "chain": [
+    {
+     "step": "The US deepens its economic ties with India as a strategic alternative to China.",
+     "mechanism": "A trade truce that still needs repeated extension gives companies a reason to keep diversifying production, and India offers scale and labour.",
+     "precedent": "After the US-China tariffs of 2018, electronics assembly partly moved to India and Vietnam."
+    },
+    {
+     "step": "A lower geopolitical premium in oil improves India's external balance.",
+     "mechanism": "India imports most of its oil, so cheaper crude eases inflation, the trade deficit and pressure on the rupee.",
+     "precedent": "The oil price fall of 2014 to 2015 helped lower Indian inflation and allowed rate cuts."
+    },
+    {
+     "step": "Emerging-market investors look for growth with less exposure to chips.",
+     "mechanism": "India has little semiconductor weight, so it can attract money leaving Taiwan and Korea when the AI hardware trade weakens.",
+     "precedent": "In 2022 Indian equities held up better than chip-heavy Asian markets."
+    }
+   ],
+   "priced_in": "The recent rebound is priced, the longer trend less so. The fund ranks 7 with a score of 70 and gained 15.8% over three months, but only 3.8% over twelve months against 17.7% for VWCE.",
+   "falsified_if": [
+    "Oil rises sharply on renewed Middle East supply disruption",
+    "The US-India deal stalls or new US tariffs hit Indian exports",
+    "QDV5 falls back below its 200-day average"
+   ],
+   "counter": "The outside view is poor: the fund beat VWCE only 0.21 of the time over this horizon. It has already gained 15.8% in three months and stands 13.6% above its 200-day average, so the rebound is largely priced. The US-India deal is known only from a headline and would take years to reach earnings. The extended US-China truce weakens the urgency to diversify, while a rising federal funds rate and a stronger dollar tend to drain emerging markets.",
+   "verdict": "drop",
+   "model": "opus",
+   "lens": "technology, industry and long structural trends (AI, electrification, demographics, defence)",
+   "lens_nl": "technologie, industrie en lange structurele trends (AI, elektrificatie, vergrijzing, defensie)",
+   "base_rate": 0.21,
+   "trend_up_at_entry": true,
+   "history": [
+    [
+     "2026-12-23",
+     0.37
+    ]
+   ],
+   "entry_close": 8.721,
+   "entry_vwce": 170.36,
+   "sources": [
+    {
+     "title": "Oil Prices Fall as Trump Rules Out Immediate Iran Action - Global Banking & Finance Review",
+     "source": "Global Banking & Finance Review",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWFlxQjlwdS1jUzdheFRzU0VocVpraGc2Rzl3V0JiNVBuTmgtUzUzT0xiVkNTaGRabUd1bmFzSWlhdUZDMmdIVzFXQjY2UFMxWG50QUh2Snlid21saFo4RUR2dUYyU0lTRnhkRXBJOVZqOVRXLUZWWlhDRVpuYUQwTnd5Ml9YNTlJeEhGYkowMnZRdw?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N02"
+    },
+    {
+     "title": "From Geopolitical Premium to Supply-Demand Balance: 2026 Oil Market Review and 2027 Forecast - Sunsirs",
+     "source": "Sunsirs",
+     "date": "2026-12-23",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54STJtenBRRzVBZUVlempWRXFxVEFGNlVJamtGUWlWTWVwNWZFa2ZQc25IUG5Ka1ZsX2dDMHpLaFcyck1RSkp2TXlaMkNBZ2tXYnh3UEtRZTJ1SlpCWHc?oc=5",
+     "feed": "News - geopolitics and oil",
+     "nid": "N03"
+    },
+    {
+     "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery - EE Times",
+     "source": "EE Times",
+     "date": "2026-12-22",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3NrRUp1X3VGREJpb3JqSEw0Vm84U1ZESFltekFXa1dpS3ptTE5TeWxOLTZqaFpqVUpjZW9ndWtpbURGTk13T2o1LVNfMnJ3UWJnTjlLWnlNV3YtMjFJOF9fNEVDeWJrU1VmNGwtUjRqLXRCQS1zQWtjXzlEYnNGTVpvUGtvVDg4Q29iWGxMbk4tMGN1dzdwVmNfWnlKRUhxRGFnS091OEVONnhFaXNF?oc=5",
+     "feed": "News - AI and power",
+     "nid": "N12"
+    },
+    {
+     "title": "The $500 Billion U.S.-India Deal Targeting China's Rare Earth Dominance - Crude Oil Prices Today | OilPrice.com",
+     "source": "Crude Oil Prices Today | OilPrice.com",
+     "date": "2026-12-21",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVDBTa1E3U2F4ZWlYSnFFcHBJYl95eWZER0FSYW94M3R2b3RGclVpcERMRWtTYm1IUGxTYkZ5anlsZ2tGcG5IWDZQTWpHMk5uQUtiSTFxRlFYQ1pySTdGZzlSTVZHLW1wMy1QQU9oTU9FS0tWUDZvQUJNQzNZMl9ER3JWYzZ6S2FZN2JqM2N6Y3paNFF0d3lhWlktOGpGd1J0ZnV3bC1lY2o0aFBUY3JN0gG0AUFVX3lxTE04LWdkem0",
+     "feed": "News - geopolitics and oil",
+     "nid": "N22"
+    },
+    {
+     "title": "China confirms it’s working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline - Fortune",
+     "source": "Fortune",
+     "date": "2026-12-18",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLWc2aXJZQXJuc3lQa1RiRE1mSHFmeUpyWWsyY0N2QTJjMnh5WlJtbWNtSVk2MjAwaGFkQnBUZzNiaG51RVVsSG1YaUw3NEhJVENLYm9ET0U0N1NiODlRM2VZRVhaaVRpaHNaa3Y3MWZkYmZJQzVXT29KWV9GSWIyNUlIVURxdHlNLWx6Tm4taEk3UmthcE1raW9ISnFxU1h3dV9nbUVGWUZuU2FSbmZ4QlBwNXNfMjhiVHhUSm1mR0t",
+     "feed": "News - trade",
+     "nid": "N52"
+    },
+    {
+     "what": "Emerging-market equity (EMIM)",
+     "week_pct": 2.39,
+     "return_3m_pct": -9.6,
+     "return_12m_pct": 16.7,
+     "did": "D05"
+    },
+    {
+     "what": "EUR/USD",
+     "date": "2026-12-23",
+     "value": 1.0678,
+     "value_1m_ago": 1.0939,
+     "value_3m_ago": 1.1403,
+     "value_1y_ago": 1.1786,
+     "did": "D12"
     }
    ]
   }

@@ -13,3 +13,20 @@ date,kind,id,theme,rank,score,status
 2026-12-16,theme,2B70,Healthcare,2,93.55,confirmed
 2026-12-16,theme,IQQQ,Water,7,67.74,partly
 2026-12-16,theme,IJPA,Europe and Japan,14,56.99,partly
+2026-12-23,watch,DFEN,,6,71,
+2026-12-23,watch,QDV5,,7,70,
+2026-12-23,watch,IS3Q,,8,69,
+2026-12-23,watch,EUNK,,9,66,
+2026-12-23,watch,IJPA,,10,63,
+2026-12-23,watch,IUSN,,11,61,
+2026-12-23,watch,XAIX,,12,60,
+2026-12-23,watch,IQQ6,,14,59,
+2026-12-23,watch,IS3S,,15,58,
+2026-12-23,watch,XMLC,,16,58,
+2026-12-23,watch,SXRV,,17,53,
+2026-12-23,theme,L0CK,Cybersecurity,1,100.0,confirmed
+2026-12-23,theme,DFEN,Defence,6,70.97,partly
+2026-12-23,theme,IQQI,Power grid and electrification,5,79.57,confirmed
+2026-12-23,theme,2B70,Healthcare,2,93.55,confirmed
+2026-12-23,theme,IQQQ,Water,13,60.22,partly
+2026-12-23,theme,EUNK,Europe and Japan,9,65.59,partly

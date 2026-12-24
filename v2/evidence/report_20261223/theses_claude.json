@@ -1,0 +1,715 @@
+{
+ "proposals": [
+  {
+   "scenarios": [
+    {
+     "name": "Hiking cycles near their end: inflation cools slowly, euro area recovers, long yields stay contained",
+     "probability": 0.5,
+     "evidence": [
+      "N59",
+      "N60",
+      "N10",
+      "N39",
+      "D11",
+      "D13"
+     ]
+    },
+    {
+     "name": "Sticky inflation: ECB and Fed raise rates further and long yields climb again",
+     "probability": 0.27,
+     "evidence": [
+      "N43",
+      "N44",
+      "N01",
+      "D09",
+      "D10",
+      "D13"
+     ]
+    },
+    {
+     "name": "Growth scare: past tightening and weak technology leadership hit equities and credit",
+     "probability": 0.15,
+     "evidence": [
+      "N01",
+      "N13",
+      "N54",
+      "N55",
+      "D05"
+     ]
+    },
+    {
+     "name": "Oil shock from the Middle East revives stagflation",
+     "probability": 0.08,
+     "evidence": [
+      "N21",
+      "N23",
+      "N01"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "European insurers keep earning higher reinvestment income while cooling inflation eases claims costs.",
+     "fund": "EXH5",
+     "horizon": "6m",
+     "probability": 0.55,
+     "trigger": "The ECB deposit rate rose to 2.75 from 2.5 within a month, while euro area inflation eased to 3.7 from 4.0 and the ECB wage tracker points to 2.7% in 2027.",
+     "evidence": [
+      "D09",
+      "D11",
+      "D13",
+      "N39",
+      "N58",
+      "N59"
+     ],
+     "chain": [
+      {
+       "step": "Policy rates and bond yields stay above their levels of a year ago",
+       "mechanism": "Insurers reinvest maturing bonds and new premiums at higher yields, so investment income keeps rising after the last hike.",
+       "precedent": "After the 2022 rate shock, European insurers' investment income improved with a lag as portfolios rolled over."
+      },
+      {
+       "step": "Inflation and wage growth cool",
+       "mechanism": "Repair, medical and labour costs drive non-life claims. When they slow after premiums were raised, underwriting margins widen.",
+       "precedent": "Motor and property insurers generally recovered margins once the claims inflation of 2022 and 2023 faded."
+      },
+      {
+       "step": "Earnings visibility supports the sector against world equities",
+       "mechanism": "Steady income, dividends and little direct exposure to the chip cycle attract investors when technology leadership is weak.",
+       "precedent": "Insurers held up better than long-duration growth shares during the 2022 rate rise."
+      }
+     ],
+     "priced_in": "Largely but probably not fully. The fund is up 13.1% in three months against 0.2% for VWCE and stands 12.0% above its 200-day average. It is outside the ranking, so it has no rank or score. The rate effect is well known; the claims-cost relief is the less obvious part.",
+     "falsified_if": [
+      "Euro area inflation moves back above 4.0",
+      "The euro area 10y AAA yield falls well below its year-ago level of 2.9967, eroding reinvestment income",
+      "The fund trails VWCE over the first three months"
+     ],
+     "counter": "After a strong run the fund may simply revert. A sharp rebound in US technology or a further rise in the dollar would lift VWCE more, and a large catastrophe loss or credit losses would hurt insurers directly."
+    },
+    {
+     "title": "European banks recover as growth improves and capital rules move towards reform.",
+     "fund": "EXV1",
+     "horizon": "6m",
+     "probability": 0.54,
+     "trigger": "The Eurosystem published concrete proposals for the EU prudential reform just as the euro area recovery is reported to be gathering momentum, after a three-month fall in bank shares.",
+     "evidence": [
+      "N17",
+      "N18",
+      "N10",
+      "N20",
+      "D09",
+      "D11"
+     ],
+     "chain": [
+      {
+       "step": "The deposit rate is higher while long yields have fallen",
+       "mechanism": "Higher short rates support income on deposits and floating-rate loans, but the flatter curve has probably fed fears of slower growth and credit losses.",
+       "precedent": "In 2022 and 2023, European banks' net interest income rose strongly as the ECB lifted its deposit rate."
+      },
+      {
+       "step": "The recovery limits loan losses",
+       "mechanism": "If activity improves, provisions stay contained and loan demand picks up, which undermines the recession discount in bank shares.",
+       "precedent": "Bank shares have often rebounded when feared credit losses did not materialise, as after the 2023 banking stress."
+      },
+      {
+       "step": "Prudential reform becomes a slower second-order support",
+       "mechanism": "Simpler and more releasable buffers could give banks more clarity on capital planning, lending and distributions. The headlines do not show that requirements will actually fall.",
+       "precedent": "European bank shares gained support when supervisors lifted pandemic-era limits on distributions in 2021."
+      }
+     ],
+     "priced_in": "Little of it. The fund returned -10.6% over three months, ranks 28 with a score of 25 and trades 3.0% below its 200-day average. The 12-month return of 8.4% also lags VWCE. Weak momentum is a real warning, which keeps the probability modest.",
+     "falsified_if": [
+      "Euro high-yield credit (EUNW) keeps falling, signalling rising default risk",
+      "The ECB cuts its deposit rate below 2.5 because of weak growth",
+      "The prudential reform raises effective capital requirements or restricts distributions",
+      "The fund is still below its 200-day average after three months"
+     ],
+     "counter": "The downtrend may be right: hikes can hit borrowers late, a flat curve squeezes margins and governments may turn to bank taxes. Reform is a legislative process that may take longer than six months."
+    },
+    {
+     "title": "The surprise British rate pause favours the globally earning companies in the UK index.",
+     "fund": "XDUK",
+     "horizon": "3m",
+     "probability": 0.53,
+     "trigger": "The Bank of England unexpectedly kept rates on hold while the effective US federal funds rate rose to 4.14 from 3.88.",
+     "evidence": [
+      "N60",
+      "N59",
+      "D10",
+      "D12",
+      "N21",
+      "N23"
+     ],
+     "chain": [
+      {
+       "step": "The UK pauses while US policy rates have risen",
+       "mechanism": "A less attractive rate gap tends to weigh on sterling against the dollar. The inputs contain no sterling data, so this link is an inference.",
+       "precedent": "Sterling has often weakened after unexpectedly dovish Bank of England decisions."
+      },
+      {
+       "step": "Foreign earnings translate into more sterling",
+       "mechanism": "Large UK companies earn much of their revenue abroad, often in dollars, so reported profits and dividends rise when sterling weakens.",
+       "precedent": "The FTSE 100 rose in local currency after the sterling fall that followed the 2016 referendum."
+      },
+      {
+       "step": "The index mix adds protection",
+       "mechanism": "Energy, staples and healthcare weights offer a partial hedge against an oil shock and further weakness in technology shares.",
+       "precedent": "The FTSE 100 held up better than world equities in 2022, when energy and value shares led."
+      }
+     ],
+     "priced_in": "Partly. The fund is up 5.1% in three months against 0.2% for VWCE, and stands 6.1% above its 200-day average. It is outside the ranking, so it has no rank or score. The defensive appeal is visible in the price; the earnings translation effect usually arrives later.",
+     "falsified_if": [
+      "The Bank of England resumes raising rates at its next meetings",
+      "Oil prices fall persistently as oversupply outweighs supply risks",
+      "Technology leads a sustained world equity rally and the fund trails VWCE after six weeks"
+     ],
+     "counter": "For a euro investor, weaker sterling directly reduces the translated value of the fund and can cancel the earnings benefit. VWCE also has large dollar exposure, so it gains from a strong dollar more directly. The edge is therefore small."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Uneasy calm: trade truce holds, oil risk premium fades, inflation eases slowly and growth recovers",
+     "probability": 0.5,
+     "evidence": [
+      "N02",
+      "N03",
+      "N06",
+      "N07",
+      "N10",
+      "D13"
+     ]
+    },
+    {
+     "name": "Sticky reflation: firm growth keeps inflation high and central banks tightening",
+     "probability": 0.27,
+     "evidence": [
+      "N43",
+      "N44",
+      "N40",
+      "D09",
+      "D10",
+      "D13"
+     ]
+    },
+    {
+     "name": "Stagflation shock: Middle East supply disruption or truce breakdown hits growth and lifts prices",
+     "probability": 0.23,
+     "evidence": [
+      "N01",
+      "N21",
+      "N23",
+      "N14"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "Physical uranium buying and power scarcity could revive depressed nuclear equities",
+     "fund": "NUKL",
+     "horizon": "6m",
+     "probability": 0.54,
+     "trigger": "Sprott and Yellow Cake are eyeing a $10 billion uranium fund, while headlines point to power shortages limiting AI and to uranium equities lagging favourable commodity fundamentals.",
+     "evidence": [
+      "N56",
+      "N09",
+      "N13",
+      "N15",
+      "N30"
+     ],
+     "chain": [
+      {
+       "step": "Power availability becomes the constraint on AI expansion",
+       "mechanism": "When grid power is scarce, large users and governments put more value on firm, low-carbon supply, which supports reactor life extensions, restarts and long-term contracts.",
+       "precedent": "Technology companies have previously signed long-term power agreements linked to existing nuclear plants."
+      },
+      {
+       "step": "A larger physical uranium vehicle could tighten the spot market",
+       "mechanism": "Vehicles that hold physical uranium remove material from a thin spot market when they raise new capital, which can push utilities to contract earlier.",
+       "precedent": "Purchases by the Sprott physical trust in 2021 coincided with a sharp rise in the spot price and in miners."
+      },
+      {
+       "step": "Miners and nuclear suppliers re-rate from a low base",
+       "mechanism": "Producer earnings are geared to the uranium price, so firmer contracting can move equities more than the commodity after a long de-rating.",
+       "precedent": "Uranium equities have historically moved in sharp bursts after long drawdowns."
+      }
+     ],
+     "priced_in": "Little appears priced in: rank 31, score 5, a 3-month return of -17.9% and a 12-month return of -20.7%, with the fund 17.4% below its 200-day average. The bullish story itself is widely told, however, and the downtrend is a genuine warning.",
+     "falsified_if": [
+      "The Sprott and Yellow Cake plan is abandoned or leads to no new uranium purchases",
+      "Large data-centre developers cut or delay their power commitments",
+      "NUKL still trails VWCE after three months despite firm uranium prices"
+     ],
+     "counter": "Momentum is very poor, and the fund may trade as a high-beta AI proxy. A combined uranium vehicle may only merge existing holdings without adding demand, while political resistance to data centres (N25, N50) could weaken the power-demand story."
+    },
+    {
+     "title": "European banks can recover as growth improves and policy rates stay higher",
+     "fund": "EXV1",
+     "horizon": "6m",
+     "probability": 0.55,
+     "trigger": "The ECB deposit rate has risen to 2.75 while BNP Paribas describes a eurozone recovery that is gathering momentum, yet bank shares have fallen over three months.",
+     "evidence": [
+      "D09",
+      "N10",
+      "N20",
+      "N43",
+      "N18",
+      "D13"
+     ],
+     "chain": [
+      {
+       "step": "Higher policy rates feed into bank income",
+       "mechanism": "Floating-rate loans and central bank balances reprice faster than many deposits, which supports net interest income even without further hikes.",
+       "precedent": "European bank earnings rose strongly during the 2022 and 2023 tightening cycle."
+      },
+      {
+       "step": "Fading oil stress limits credit losses",
+       "mechanism": "Lower energy costs ease pressure on companies and households, so the recovery can support loan demand and keep provisions contained.",
+       "precedent": "The easing of the European energy shock after 2022 was accompanied by resilient bank asset quality."
+      },
+      {
+       "step": "Prudential reform becomes a possible second support",
+       "mechanism": "The Eurosystem has made concrete proposals for reform of the EU framework. Simpler or more predictable capital rules could reduce the valuation discount, although the headline does not establish that requirements will fall.",
+       "precedent": "Bank valuations have often responded to greater clarity on capital rules and distributions."
+      }
+     ],
+     "priced_in": "The recent setback has removed part of the optimism: rank 28, score 25, a 3-month return of -10.6% and a position 3.0% below the 200-day average. The 12-month return of 8.4% also trails the 17.7% of VWCE, but higher rates are already well known.",
+     "falsified_if": [
+      "The ECB signals rate cuts because growth is weakening",
+      "Euro area credit losses or provisions rise clearly",
+      "The prudential reform results in higher overall capital requirements",
+      "EXV1 fails to regain its 200-day average within three months"
+     ],
+     "counter": "The euro area 10-year yield has fallen to 3.2798 from 3.6147 three months ago while the policy rate rose, so the curve has flattened. The market may be correctly pricing peak margins and weaker credit, and buffer build-up (N17) could restrain distributions."
+    },
+    {
+     "title": "Power bottlenecks shift value from AI users toward owners of scarce infrastructure",
+     "fund": "IQQI",
+     "horizon": "6m",
+     "probability": 0.53,
+     "trigger": "Breakingviews warns that a power shortage will restrain the AI boom, while voters and politicians are pushing back against data centres.",
+     "evidence": [
+      "N13",
+      "N25",
+      "N50",
+      "N12",
+      "D11",
+      "D13"
+     ],
+     "chain": [
+      {
+       "step": "Grid access becomes the scarce input for AI",
+       "mechanism": "Limited capacity delays data-centre projects and raises the strategic value of existing networks, generation and pipelines.",
+       "precedent": "Infrastructure bottlenecks in earlier investment booms often favoured owners of existing capacity."
+      },
+      {
+       "step": "Regulated investment expands",
+       "mechanism": "Utilities can add grid spending to their regulated asset base, which supports earnings that depend less on which AI company succeeds.",
+       "precedent": "Past grid investment cycles raised the regulated asset base of network utilities."
+      },
+      {
+       "step": "Inflation linkage and easing long yields support valuation",
+       "mechanism": "Many infrastructure revenues adjust at least partly to inflation, while lower long yields reduce discount-rate pressure.",
+       "precedent": "Listed infrastructure was relatively resilient early in the 2022 inflation shock but suffered when long yields rose sharply."
+      }
+     ],
+     "priced_in": "A substantial part is priced in: rank 5, score 80, a 3-month return of 12.5% and a 12-month return of 20.6%. The fund is 6.9% above its 200-day average, so only a small remaining edge is assumed.",
+     "falsified_if": [
+      "Euro area 10-year AAA yields move back above 3.6147",
+      "Regulators block cost recovery or cap returns on grid investment",
+      "Semiconductor and technology shares resume clear leadership over world equities"
+     ],
+     "counter": "World equities gained 5.37% in the latest week, and a broad risk rally would leave defensive infrastructure behind. The US policy rate has also risen to 4.14, and voter anger over power bills could lead to tighter regulation instead of higher returns."
+    }
+   ]
+  },
+  {
+   "scenarios": [
+    {
+     "name": "Broadening reflation: growth holds, central banks slow their hikes, and equity leadership spreads beyond AI hardware",
+     "probability": 0.48,
+     "evidence": [
+      "N10",
+      "N54",
+      "N59",
+      "N07",
+      "D01",
+      "D11"
+     ]
+    },
+    {
+     "name": "AI rebound: chips and mega-cap technology retake leadership as the trade truce holds and funding fears fade",
+     "probability": 0.27,
+     "evidence": [
+      "N07",
+      "N26",
+      "N28",
+      "D02"
+     ]
+    },
+    {
+     "name": "Stagflation scare: sticky inflation or an oil shock forces more tightening and hurts most equities",
+     "probability": 0.25,
+     "evidence": [
+      "N01",
+      "N21",
+      "N44",
+      "D09",
+      "D10",
+      "D13"
+     ]
+    }
+   ],
+   "theses": [
+    {
+     "title": "Power scarcity shifts AI profits from chip makers towards owners of existing infrastructure.",
+     "fund": "IQQI",
+     "horizon": "6m",
+     "probability": 0.54,
+     "trigger": "Commentary now names a shortage of power as the limit on the AI boom (N13), while US voters and politicians push back against data centres (N25, N50).",
+     "evidence": [
+      "N05",
+      "N13",
+      "N15",
+      "N25",
+      "N50",
+      "D11"
+     ],
+     "chain": [
+      {
+       "step": "Electricity supply, not chip supply, becomes the bottleneck for data centres.",
+       "mechanism": "Chips can be ordered faster than grids and power plants can be permitted and built, so existing connected assets gain scarcity value.",
+       "precedent": "In earlier network build-outs, such as pipelines during the US shale boom, owners of scarce connections gained pricing power when capacity lagged demand."
+      },
+      {
+       "step": "Local opposition slows new projects and raises the value of networks already in place.",
+       "mechanism": "Harder permitting limits new competition, while regulators still need grid investment that expands the regulated asset base on which utilities earn a return.",
+       "precedent": "Permitting limits on new pipelines have historically supported the value of existing ones."
+      },
+      {
+       "step": "Lower long euro yields ease the valuation pressure on infrastructure owners.",
+       "mechanism": "These companies carry much debt and have long-dated cash flows, so a lower discount rate helps. The euro area long yield is 3.2798, against 3.6147 three months ago.",
+       "precedent": "Infrastructure shares lagged when yields jumped in 2022 and recovered when yields stabilised."
+      }
+     ],
+     "priced_in": "A good part. The fund ranks 5 with a score of 80 and returned 12.5% over three months against 0.2% for VWCE. It stands 6.9% above its 200-day average, which is less stretched than cybersecurity or healthcare.",
+     "falsified_if": [
+      "The euro area AAA long yield rises back above 3.6147",
+      "Regulators or lawmakers impose price caps or special levies on utilities and grid owners",
+      "VVSM moves back above its 200-day average while IQQI trails VWCE over three months"
+     ],
+     "counter": "The fund also holds transport and pipeline companies, so AI power demand drives only part of it. The US policy rate has risen to 4.14, and in a strong equity rally like the past week defensive infrastructure usually lags. It also overlaps with the open European utilities thesis."
+    },
+    {
+     "title": "US equity leadership broadens as AI bottlenecks weigh on the largest technology companies.",
+     "fund": "XDEW",
+     "horizon": "3m",
+     "probability": 0.55,
+     "trigger": "Micron weighed on the chip rally (N55) while power limits on AI are in focus (N13) and the US growth outlook brightens (N54).",
+     "evidence": [
+      "N13",
+      "N54",
+      "N55",
+      "D01",
+      "D02",
+      "D10",
+      "D12"
+     ],
+     "chain": [
+      {
+       "step": "Investors question how quickly AI spending can turn into profit.",
+       "mechanism": "Power shortages delay data centres, which pushes revenue further out for the chip and technology companies that dominate cap-weighted indices.",
+       "precedent": "After the technology peak in 2000, equal-weighted US indices held up better than cap-weighted ones for several years."
+      },
+      {
+       "step": "Solid US growth supports earnings outside technology.",
+       "mechanism": "Industrials, financials, healthcare and consumer companies have a much larger weight in an equal-weight index and depend more on the wider economy.",
+       "precedent": "Equal weight beat cap weight during the 2021 to 2022 reflation phase."
+      },
+      {
+       "step": "Higher US rates support the dollar for euro investors.",
+       "mechanism": "The fund is fully in US shares while VWCE is only partly so. EUR/USD fell from 1.1403 to 1.0678 in three months, and any further fall would help this fund more.",
+       "precedent": "In 2022 a rising dollar cushioned US equity returns for euro investors."
+      }
+     ],
+     "priced_in": "Partly. The fund returned 8.5% over three months against 1.6% for SXR8 and 0.2% for VWCE, and it is 9.6% above its 200-day average. The rotation is visible, but the shift in leadership could last longer than one quarter.",
+     "falsified_if": [
+      "XDWT beats XDEW clearly over the next month",
+      "EUR/USD climbs back above 1.1403",
+      "US growth data weaken enough to bring recession fears back"
+     ],
+     "counter": "Technology has already corrected, with VVSM down 19.9% over three months, so a rebound could quickly restore mega-cap leadership. US equities rose 6.23% in the past week, and higher policy rates hurt smaller, more indebted companies more."
+    },
+    {
+     "title": "India gains as companies and governments seek supply chains outside China.",
+     "fund": "QDV5",
+     "horizon": "6m",
+     "probability": 0.53,
+     "trigger": "A headline reports a large US-India deal aimed at China's rare earth dominance (N22), while oil prices fell as immediate action against Iran was ruled out (N02).",
+     "evidence": [
+      "N02",
+      "N03",
+      "N12",
+      "N22",
+      "N52",
+      "D05",
+      "D12"
+     ],
+     "chain": [
+      {
+       "step": "The US deepens its economic ties with India as a strategic alternative to China.",
+       "mechanism": "A trade truce that still needs repeated extension gives companies a reason to keep diversifying production, and India offers scale and labour.",
+       "precedent": "After the US-China tariffs of 2018, electronics assembly partly moved to India and Vietnam."
+      },
+      {
+       "step": "A lower geopolitical premium in oil improves India's external balance.",
+       "mechanism": "India imports most of its oil, so cheaper crude eases inflation, the trade deficit and pressure on the rupee.",
+       "precedent": "The oil price fall of 2014 to 2015 helped lower Indian inflation and allowed rate cuts."
+      },
+      {
+       "step": "Emerging-market investors look for growth with less exposure to chips.",
+       "mechanism": "India has little semiconductor weight, so it can attract money leaving Taiwan and Korea when the AI hardware trade weakens.",
+       "precedent": "In 2022 Indian equities held up better than chip-heavy Asian markets."
+      }
+     ],
+     "priced_in": "The recent rebound is priced, the longer trend less so. The fund ranks 7 with a score of 70 and gained 15.8% over three months, but only 3.8% over twelve months against 17.7% for VWCE.",
+     "falsified_if": [
+      "Oil rises sharply on renewed Middle East supply disruption",
+      "The US-India deal stalls or new US tariffs hit Indian exports",
+      "QDV5 falls back below its 200-day average"
+     ],
+     "counter": "The deal is known here only from a headline, and its benefits would take years to reach earnings. The fund is already 13.6% above its 200-day average, and a stronger dollar with higher US rates often drains money from emerging markets."
+    }
+   ]
+  }
+ ],
+ "reviews": {
+  "new:EXH5": {
+   "key": "new:EXH5",
+   "verdict": "keep",
+   "probability": 0.52,
+   "counter": "The good news is largely in the price: the fund is up 13.1% in three months and stands 12.0% above its 200-day average. Inflation of 3.7 is still above the 3.2 of three months ago, and the Bundesbank sees sharply higher German inflation, so claims relief is unproven. The 10-year yield has already fallen to 3.2798 from 3.6147, which trims reinvestment income. World equities just gained 5.37% in a week, and a risk-on rebound usually leaves defensive insurers behind.",
+   "evidence": [
+    "D01",
+    "D11",
+    "D13",
+    "N44"
+   ],
+   "title_en": "European insurers benefit from higher reinvestment income while easing inflation limits claims costs.",
+   "title_nl": "Europese verzekeraars profiteren van hogere beleggingsinkomsten terwijl lagere inflatie de schadelasten drukt."
+  },
+  "new:EXV1": {
+   "key": "new:EXV1",
+   "verdict": "keep",
+   "probability": 0.57,
+   "counter": "The high base rate of 0.88 comes from one exceptional re-rating of European banks and overstates the odds from here. The fund lost 10.6% in three months while European equities gained 3.3%, so the market is singling out banks. A higher deposit rate with lower long yields flattens the curve, and euro high yield is down 1.2% over three months, which hints at credit stress. The ECB headlines concern building up releasable buffers and proposals only, not lower capital requirements within six months.",
+   "evidence": [
+    "D03",
+    "D09",
+    "D11",
+    "N17",
+    "N18"
+   ],
+   "title_en": "European banks recover as the economy improves and capital rules move towards reform.",
+   "title_nl": "Europese banken herstellen nu de economie aantrekt en hervorming van de kapitaalregels dichterbij komt."
+  },
+  "new:XDUK": {
+   "key": "new:XDUK",
+   "verdict": "drop",
+   "probability": 0.46,
+   "counter": "The mechanism largely cancels itself for a euro investor: weaker sterling lifts reported earnings but lowers the euro value of the fund. A stronger dollar, with EUR/USD at 1.0678 against 1.1403 three months ago, helps VWCE more directly through its US weight. Oil fell as immediate Iran action was ruled out, which hurts the energy weight. World equities rose 5.37% in a week, a poor backdrop for a defensive index, and the base rate of 0.48 offers no edge.",
+   "evidence": [
+    "D01",
+    "D02",
+    "D12",
+    "N02",
+    "N60"
+   ],
+   "title_en": "The surprise British rate pause favours globally earning companies in the UK index.",
+   "title_nl": "De onverwachte Britse rentepauze is gunstig voor wereldwijd actieve bedrijven in de Britse index."
+  },
+  "new:NUKL": {
+   "key": "new:NUKL",
+   "verdict": "drop",
+   "probability": 0.46,
+   "counter": "The fund ranks 31 with a score of 5 and trades 17.4% below its 200-day average, a persistent downtrend without a visible turn. The bullish case is already widely promoted in outlook pieces, yet the shares keep falling. The Sprott and Yellow Cake plan is only being eyed and may combine existing holdings rather than add demand. A power shortage that cuts AI spending, plus political resistance to data centres, would hurt this fund as a high-beta AI proxy.",
+   "evidence": [
+    "N09",
+    "N13",
+    "N15",
+    "N25",
+    "N30",
+    "N50",
+    "N56"
+   ],
+   "title_en": "Physical uranium buying and scarce power could revive depressed nuclear shares.",
+   "title_nl": "Aankopen van fysiek uranium en stroomschaarste kunnen de gedaalde kernenergieaandelen laten opveren."
+  },
+  "new:QDV5": {
+   "key": "new:QDV5",
+   "verdict": "drop",
+   "probability": 0.37,
+   "counter": "The outside view is poor: the fund beat VWCE only 0.21 of the time over this horizon. It has already gained 15.8% in three months and stands 13.6% above its 200-day average, so the rebound is largely priced. The US-India deal is known only from a headline and would take years to reach earnings. The extended US-China truce weakens the urgency to diversify, while a rising federal funds rate and a stronger dollar tend to drain emerging markets.",
+   "evidence": [
+    "D05",
+    "D10",
+    "D12",
+    "N06",
+    "N07",
+    "N22"
+   ],
+   "title_en": "India gains as companies and governments seek supply chains outside China.",
+   "title_nl": "India profiteert doordat bedrijven en overheden toeleveringsketens buiten China zoeken."
+  },
+  "T001": {
+   "key": "T001",
+   "verdict": "keep",
+   "probability": 0.58,
+   "counter": "Part of the original case has weakened: it relied on a falling equity market, but the world equity trend is now up with breadth at 53.1. The fund has already gained 9.7% in three months and stands 7.9% above its 200-day average, so the claimed reset in positioning is gone. European defence firms also face a costly choice between the US and China, which could squeeze supply and margins. Still, none of the falsifying conditions is visible, and headlines on Russian threats support continued demand.",
+   "evidence": [
+    "D01",
+    "N04",
+    "N24",
+    "N47"
+   ],
+   "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+   "title_nl": "De druk om Europa te herbewapenen helpt defensieaandelen de wereldindex volgend jaar te verslaan."
+  },
+  "T002": {
+   "key": "T002",
+   "verdict": "refuted",
+   "probability": 0.48,
+   "counter": "The condition 'VWCE resumes an uptrend with breadth above 50' is now met: the regime inputs show the world equity trend as up and breadth at 53.1, after a weekly gain of 5.37% for VWCE. The slowdown premise is also contradicted by reports that the eurozone recovery is gathering momentum. The yield leg still holds, with the 10-year yield at 3.2798 and below 3.4116, but the fund's 10.6% gain in three months suggests much of that relief is priced.",
+   "evidence": [
+    "D01",
+    "D11",
+    "N10"
+   ],
+   "title_en": "European utilities beat world equities as long euro yields fall during the slowdown.",
+   "title_nl": "Europese nutsbedrijven verslaan de wereldindex doordat de lange eurorente daalt tijdens de groeivertraging."
+  }
+ },
+ "scenarios": [
+  [
+   {
+    "name": "Hiking cycles near their end: inflation cools slowly, euro area recovers, long yields stay contained",
+    "probability": 0.5,
+    "evidence": [
+     "N59",
+     "N60",
+     "N10",
+     "N39",
+     "D11",
+     "D13"
+    ]
+   },
+   {
+    "name": "Sticky inflation: ECB and Fed raise rates further and long yields climb again",
+    "probability": 0.27,
+    "evidence": [
+     "N43",
+     "N44",
+     "N01",
+     "D09",
+     "D10",
+     "D13"
+    ]
+   },
+   {
+    "name": "Growth scare: past tightening and weak technology leadership hit equities and credit",
+    "probability": 0.15,
+    "evidence": [
+     "N01",
+     "N13",
+     "N54",
+     "N55",
+     "D05"
+    ]
+   },
+   {
+    "name": "Oil shock from the Middle East revives stagflation",
+    "probability": 0.08,
+    "evidence": [
+     "N21",
+     "N23",
+     "N01"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Uneasy calm: trade truce holds, oil risk premium fades, inflation eases slowly and growth recovers",
+    "probability": 0.5,
+    "evidence": [
+     "N02",
+     "N03",
+     "N06",
+     "N07",
+     "N10",
+     "D13"
+    ]
+   },
+   {
+    "name": "Sticky reflation: firm growth keeps inflation high and central banks tightening",
+    "probability": 0.27,
+    "evidence": [
+     "N43",
+     "N44",
+     "N40",
+     "D09",
+     "D10",
+     "D13"
+    ]
+   },
+   {
+    "name": "Stagflation shock: Middle East supply disruption or truce breakdown hits growth and lifts prices",
+    "probability": 0.23,
+    "evidence": [
+     "N01",
+     "N21",
+     "N23",
+     "N14"
+    ]
+   }
+  ],
+  [
+   {
+    "name": "Broadening reflation: growth holds, central banks slow their hikes, and equity leadership spreads beyond AI hardware",
+    "probability": 0.48,
+    "evidence": [
+     "N10",
+     "N54",
+     "N59",
+     "N07",
+     "D01",
+     "D11"
+    ]
+   },
+   {
+    "name": "AI rebound: chips and mega-cap technology retake leadership as the trade truce holds and funding fears fade",
+    "probability": 0.27,
+    "evidence": [
+     "N07",
+     "N26",
+     "N28",
+     "D02"
+    ]
+   },
+   {
+    "name": "Stagflation scare: sticky inflation or an oil shock forces more tightening and hurts most equities",
+    "probability": 0.25,
+    "evidence": [
+     "N01",
+     "N21",
+     "N44",
+     "D09",
+     "D10",
+     "D13"
+    ]
+   }
+  ]
+ ],
+ "rejected": []
+}
