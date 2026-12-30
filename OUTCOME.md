@@ -16,6 +16,7 @@ beleggingsregels of benchmark wijzigen (`v2/policy.yml`) · fondsen toevoegen aa
 **Status:** zie de laatste run van *Weekly ETF Review (v2)* en de uitkomstmonitor in `market-predictions/control-plane`.
 
 ## Besluiten
+- 2026-12-30 — Verhalen van de week (alleen informatie; eigenaar: "goede lengte en toon, laten we beginnen met 3, voor alle vier, maar kijk goed naar de differentiatie"). Max. 3 korte verhalen bij de Kansenradar; hoek voor dit rapport: thema's en sectoren voor een Europese UCITS-belegger, gekoppeld aan de satellieten. Status door code (nieuw/sterker/zwakker/afgesloten), dossier in `v2/state/stories.json`, geschreven door Sonnet nadat de kansen vastliggen (geen extra Opus-aanroep, geen terugkoppeling naar de radar). Proef op echte data: `v2/evidence/story_probe_20261223/`.
 - 2026-11-15 — Inflatieregel live (HICP ≥ 3% en stijgend → obligatiekern in IBGS). Positionering: meedoen met de markt, grote verliezen beperken; geen alfa-belofte.
 - 2026-11-15 — Vaste kern (VWCE + EUNA) blijft; benchmark 70% VWCE / 30% EUNA; IWDA en SXR8 alleen referentie.
 - 2026-11-15 — Werkwijze: uitkomst-eerst (dit bestand + `AGENTS.md`); oude opzet gearchiveerd in branch `archive/v1-pre-outcome-model-2026-11-15`.
