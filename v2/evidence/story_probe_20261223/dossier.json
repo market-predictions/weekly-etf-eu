@@ -1,0 +1,109 @@
+{
+ "stories": {
+  "T001": {
+   "opened": "2026-12-16",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "stronger",
+   "last_text_en": "The earlier story centred on British warnings and US pressure, while defence shares (DFEN) were still in a downward trend. The trend is now up. The fund climbed from rank 11 to 6, with a score of 71. Its twelve-month return is 12.6%. Barclays also sees a stronger outlook for the sector in 2027 [N42]. The red team's re-check did come out slightly lower.",
+   "last_text_nl": "Eerder draaide het om Britse waarschuwingen en Amerikaanse druk, terwijl defensieaandelen (DFEN) nog in een dalende trend zaten. Nu is de trend stijgend. Het fonds klom van plaats 11 naar 6, met een score van 71. Over twaalf maanden staat het op 12,6%. Barclays ziet bovendien sterkere vooruitzichten voor de sector in 2027 [N42]. De hercontrole door het rode team viel wel iets lager uit.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "status": "new"
+    },
+    {
+     "date": "2026-12-23",
+     "status": "stronger"
+    }
+   ],
+   "card": {
+    "id": "T001",
+    "instrument": "DFEN",
+    "name": null,
+    "direction": "up",
+    "horizon": "6m",
+    "probability": 0.6,
+    "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+    "title_nl": "Druk om Europa te herbewapenen tilt defensieaandelen boven wereldaandelen uit volgend jaar.",
+    "created": "2026-12-16"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": 6,
+    "trend_up": true,
+    "recheck": 0.58
+   }
+  },
+  "T002": {
+   "opened": "2026-12-16",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "closed",
+   "last_text_en": "The story expected European utilities (EXH9) to beat world equities as long euro yields fell during the slowdown. It is now closed: world equities (VWCE) are back in an uptrend, with market breadth at 53.1 after a weekly gain of 5.37%. Reports that the eurozone recovery is gathering momentum also contradict the slowdown. The story will still be scored at its horizon.",
+   "last_text_nl": "Het verhaal verwachtte dat Europese nutsbedrijven (EXH9) wereldaandelen zouden verslaan, doordat lange eurorentes tijdens de groeivertraging daalden. Het is gesloten: wereldaandelen (VWCE) staan weer in een stijgende trend, met een marktbreedte van 53,1 na een weekwinst van 5,37%. Berichten dat het herstel in de eurozone vaart krijgt, spreken bovendien de vertraging tegen. Het verhaal wordt nog wel afgerekend op zijn horizon.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "status": "new"
+    },
+    {
+     "date": "2026-12-23",
+     "status": "closed"
+    }
+   ],
+   "card": {
+    "id": "T002",
+    "instrument": "EXH9",
+    "name": null,
+    "direction": "up",
+    "horizon": "6m",
+    "probability": 0.54,
+    "title_en": "European utilities beat world equities as long euro yields fall during the slowdown.",
+    "title_nl": "Europese nutsbedrijven verslaan wereldaandelen doordat de lange eurorente daalt tijdens de vertraging.",
+    "created": "2026-12-16"
+   },
+   "last": {
+    "date": "2026-12-16",
+    "stage": "active",
+    "rank": null,
+    "trend_up": null,
+    "recheck": 0.54
+   },
+   "closed": "2026-12-23"
+  },
+  "T008": {
+   "opened": "2026-12-23",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "new",
+   "last_text_en": "The ECB deposit rate rose from 2.5% to 2.75% within a month [N58]. Insurers (EXH5) can then invest maturing money and new premiums at higher yields. Meanwhile, inflation cooled from 4.0% to 3.7%. The ECB wage tracker points to 2.7% in 2027 [N39]. That could slow the rise in claims costs. The fund already gained 13.1% in three months, against 0.2% for VWCE, but sits outside the ranking.",
+   "last_text_nl": "De ECB-depositorente steeg binnen een maand van 2,5% naar 2,75% [N58]. Verzekeraars (EXH5) kunnen vrijkomend geld en nieuwe premies dan tegen hogere rentes beleggen. Tegelijk koelde de inflatie af van 4,0% naar 3,7%. De ECB-loonmeter wijst op 2,7% in 2027 [N39]. Dat zou de stijging van schadekosten kunnen remmen. Het fonds won in drie maanden al 13,1%, tegen 0,2% voor VWCE, maar staat buiten de ranglijst.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "new"
+    }
+   ],
+   "card": {
+    "id": "T008",
+    "instrument": "EXH5",
+    "name": null,
+    "direction": "up",
+    "horizon": "6m",
+    "probability": 0.52,
+    "title_en": "European insurers benefit from higher reinvestment income while easing inflation limits claims costs.",
+    "title_nl": "Europese verzekeraars profiteren van hogere beleggingsinkomsten terwijl lagere inflatie de schadelasten drukt.",
+    "created": "2026-12-23"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": null,
+    "trend_up": null,
+    "recheck": 0.52
+   }
+  }
+ }
+}

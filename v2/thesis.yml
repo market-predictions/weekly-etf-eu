@@ -76,3 +76,18 @@ feeds:
   - {name: News - trade, query: "tariffs trade China exports"}
   - {name: News - markets, query: "stock market outlook sectors"}
   - {name: News - commodities, query: "copper gold uranium prices"}
+
+# Stories of the week (v2/stories.py, the same file in all four reports). Information only; written by Sonnet after the
+# probabilities above are fixed, never read back by the radar. Owner 2026-12-30: three stories, differentiated per report.
+stories:
+  report: Weekly ETF Review (European UCITS model portfolio)
+  max_stories: 3
+  reader: >-
+    The reader is a euro investor in European UCITS funds: a core of world equities and bonds, with themed satellites.
+  angle: >-
+    ETF EU stories are about themes and sectors that could beat world equities (VWCE) for a European investor: European
+    policy (defence, energy, bank rules, budgets), the ECB and euro rates, sector earnings, and global themes held through
+    European funds. Link every story to the satellites ("portfolio" field): is the fund held, on the radar, or far from what
+    the rules need (rank, score, trend)? A story about a fund the rules sold earlier should say so.
+  terms: >-
+    Name sectors and themes in words (defence, utilities, European banks) next to the fund code.
