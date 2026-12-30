@@ -1,0 +1,109 @@
+{
+ "stories": {
+  "T001": {
+   "opened": "2026-12-16",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "stronger",
+   "last_text_en": "We earlier wrote that Russian pressure [N28] and US demands [N26][N29] could help European defence shares. Defence fund DFEN has now moved from rank 11 to rank 6, with a score of 70.97. Its trend is up and its twelve-month return is 12.6%. The fund is not held. The re-check gives a probability of 0.58, against 0.6 before, over six months.",
+   "last_text_nl": "Eerder schreven we dat Russische dreiging [N28] en Amerikaanse druk [N26][N29] Europese defensieaandelen konden helpen. Defensiefonds DFEN is nu gestegen van rang 11 naar rang 6, met score 70,97. De trend is omhoog en over twaalf maanden staat het rendement op 12,6%. Het fonds is niet in bezit. De hertoets geeft een kans van 0,58, tegen 0,6 eerder, over zes maanden.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "status": "new"
+    },
+    {
+     "date": "2026-12-23",
+     "status": "stronger"
+    }
+   ],
+   "card": {
+    "id": "T001",
+    "instrument": "DFEN",
+    "name": null,
+    "direction": "up",
+    "horizon": "6m",
+    "probability": 0.6,
+    "title_en": "European rearmament pressure lifts defence shares against world equities next year.",
+    "title_nl": "Druk om Europa te herbewapenen tilt defensieaandelen boven wereldaandelen uit volgend jaar.",
+    "created": "2026-12-16"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": 6,
+    "trend_up": true,
+    "recheck": 0.58
+   }
+  },
+  "T002": {
+   "opened": "2026-12-16",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "closed",
+   "last_text_en": "We expected European utilities to beat world equities while long euro yields fell during a slowdown. The closing condition is now met: VWCE is back in an uptrend, market breadth is 53.1 and the weekly gain was 5.37%. Reports of a strengthening eurozone recovery also contradict the slowdown. Utilities fund EXH9 is not held. The story will still be scored at its six-month horizon.",
+   "last_text_nl": "We verwachtten dat Europese nutsbedrijven de wereldaandelen zouden verslaan zolang de lange eurorentes daalden in een groeidip. De sluitingsvoorwaarde is nu vervuld: VWCE heeft weer een stijgende trend, de marktbreedte is 53,1 en de weekwinst was 5,37%. Berichten over een aantrekkend herstel in de eurozone spreken de groeidip ook tegen. Nutsfonds EXH9 is niet in bezit. Het verhaal wordt nog wel op zijn horizon van zes maanden beoordeeld.",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "status": "new"
+    },
+    {
+     "date": "2026-12-23",
+     "status": "closed"
+    }
+   ],
+   "card": {
+    "id": "T002",
+    "instrument": "EXH9",
+    "name": null,
+    "direction": "up",
+    "horizon": "6m",
+    "probability": 0.54,
+    "title_en": "European utilities beat world equities as long euro yields fall during the slowdown.",
+    "title_nl": "Europese nutsbedrijven verslaan wereldaandelen doordat de lange eurorente daalt tijdens de vertraging.",
+    "created": "2026-12-16"
+   },
+   "last": {
+    "date": "2026-12-16",
+    "stage": "active",
+    "rank": null,
+    "trend_up": null,
+    "recheck": 0.54
+   },
+   "closed": "2026-12-23"
+  },
+  "T008": {
+   "opened": "2026-12-23",
+   "kind": "thesis",
+   "last_told": "2026-12-23",
+   "last_status": "new",
+   "last_text_en": "The ECB deposit rate rose from 2.5% to 2.75% [N58]. Insurers could invest new premiums and maturing bonds at attractive yields. Inflation eased from 4.0% to 3.7%, and the ECB wage tracker points to 2.7% in 2027 [N39]. That could slow the growth of claims costs. Insurance fund EXH5 is not held and has no rank or score. Probability: 0.52 over six months.",
+   "last_text_nl": "De ECB-depositorente ging van 2,5% naar 2,75% [N58]. Verzekeraars zouden nieuwe premies en aflopende obligaties tegen aantrekkelijke rentes kunnen beleggen. De inflatie daalde van 4,0% naar 3,7% en de ECB-loonmeter wijst op 2,7% in 2027 [N39]. Dat kan de groei van claimkosten temperen. Verzekeraarsfonds EXH5 is niet in bezit en heeft geen rang of score. Kans: 0,52 over zes maanden.",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "status": "new"
+    }
+   ],
+   "card": {
+    "id": "T008",
+    "instrument": "EXH5",
+    "name": null,
+    "direction": "up",
+    "horizon": "6m",
+    "probability": 0.52,
+    "title_en": "European insurers benefit from higher reinvestment income while easing inflation limits claims costs.",
+    "title_nl": "Europese verzekeraars profiteren van hogere beleggingsinkomsten terwijl lagere inflatie de schadelasten drukt.",
+    "created": "2026-12-23"
+   },
+   "last": {
+    "date": "2026-12-23",
+    "stage": "active",
+    "rank": null,
+    "trend_up": null,
+    "recheck": 0.52
+   }
+  }
+ }
+}
