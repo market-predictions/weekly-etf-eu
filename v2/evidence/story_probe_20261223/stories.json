@@ -13,16 +13,16 @@
     "horizon": "6m",
     "direction": "up",
     "nl": {
-     "title": "Herbewapening kan Europese defensie weer wind geven",
-     "text": "De Britse defensiechef waarschuwt voor Russische druk op de NAVO in 2027 [N28]. De VS willen dat bondgenoten meer uitgeven [N26][N29]. Als regeringen daardoor sneller bestellen, kunnen orderboeken groeien. Defensiefonds DFEN zit niet in de portefeuille: rang 11, score 60,22, dalende trend. Over twaalf maanden deed het 6,6%, tegen 13,5% voor VWCE. Kans: 0,6 op zes maanden.",
-     "counter": "De trend daalt, en Bruegel vraagt wat eerdere defensie-uitgaven eigenlijk hebben opgeleverd [N43].",
-     "wrong_if": "DFEN blijft na drie maanden achter bij VWCE, ondanks negatieve breedte van de wereldwijde aandelenmarkt."
+     "title": "Kan herbewapening defensie-aandelen weer vooruit helpen?",
+     "text": "De Britse defensiechef waarschuwt voor Russische druk op Oekraïne en de NAVO in 2027 [N28]. De VS dringt bij bondgenoten aan op hogere uitgaven [N26][N29]. Als orders daardoor eerder komen, kan dat defensie-aandelen (DFEN) steunen, los van de conjunctuur. Over drie maanden deed DFEN al beter dan VWCE: 2,5% tegen -2,8%. Toch staat het fonds pas op rang 11, score 60, in een neergaande trend.",
+     "counter": "Over twaalf maanden bleef DFEN duidelijk achter bij VWCE: 6,6% tegen 13,5%.",
+     "wrong_if": "Binnen drie maanden ontstaat een geloofwaardig kader voor een bestand tussen Rusland en Oekraïne."
     },
     "en": {
-     "title": "Rearmament could revive European defence shares",
-     "text": "Britain's defence chief warns of Russian pressure on NATO in 2027 [N28]. The US wants allies to spend more [N26][N29]. If governments order faster as a result, order books could grow. Defence fund DFEN is not held: rank 11, score 60.22, downward trend. Over twelve months it returned 6.6%, against 13.5% for VWCE. Probability: 0.6 over six months.",
-     "counter": "The trend is down, and Bruegel questions what earlier defence spending actually bought [N43].",
-     "wrong_if": "DFEN still trails VWCE after three months despite negative breadth in world equities."
+     "title": "Can rearmament lift defence shares again?",
+     "text": "The UK defence chief warns of Russian pressure on Ukraine and NATO in 2027 [N28]. The US is pushing allies to spend more [N26][N29]. If orders come earlier as a result, that could support defence shares (DFEN), whatever the economy does. Over three months DFEN already beat VWCE: 2.5% against -2.8%. Yet the fund ranks only 11th, with a score of 60 and a downward trend.",
+     "counter": "Over twelve months DFEN clearly lagged VWCE: 6.6% against 13.5%.",
+     "wrong_if": "A credible framework for a Russia-Ukraine ceasefire emerges within three months."
     }
    },
    {
@@ -35,16 +35,16 @@
     "horizon": "6m",
     "direction": "up",
     "nl": {
-     "title": "Lagere lange rente kan nutsbedrijven helpen",
-     "text": "De lange eurorente daalde over drie maanden en de eurozone zit in een zwakkere fase [N03][N53]. Dat zou Europese nutsbedrijven, met hun obligatieachtige inkomsten, kunnen helpen. Stroomvraag van datacenters [N14] kan extra groei geven. Nutsfonds EXH9 staat alleen op de radar, niet in de portefeuille. Het steeg 7,2% in drie maanden en staat 3,5% boven het 200-daags gemiddelde. Kans: 0,54 op zes maanden.",
-     "counter": "De ECB verhoogt naar verwachting de rente [N41], wat ook de lange rente kan opdrijven.",
-     "wrong_if": "De tienjaarsrente op AAA-staatsleningen in de eurozone stijgt weer boven 3,4116%."
+     "title": "Dalende lange rente als steun voor nutsbedrijven",
+     "text": "De groei in de eurozone zakte in december naar het laagste punt in zes maanden, al verbeterden orders en vertrouwen [N03]. De lange eurorente daalde over drie maanden. Dat kan nutsbedrijven (EXH9) helpen, en stroomvraag van datacenters [N14] zou extra groei kunnen geven. EXH9, alleen op de radar, steeg in drie maanden al 7,2% en staat 3,5% boven zijn 200-daagse gemiddelde.",
+     "counter": "Verwachte renteverhogingen, ook door de ECB [N41], kunnen de lange rente weer opstuwen.",
+     "wrong_if": "De tienjaarsrente voor AAA-landen in de eurozone klimt weer boven 3,4116%."
     },
     "en": {
-     "title": "Lower long yields could help utilities",
-     "text": "Long euro yields fell over three months and the eurozone is in a soft patch [N03][N53]. That could help European utilities, with their bond-like income. Power demand from data centres [N14] may add growth. Utilities fund EXH9 is only on the radar, not held. It rose 7.2% in three months and stands 3.5% above its 200-day average. Probability: 0.54 over six months.",
-     "counter": "The ECB is expected to raise rates [N41], which could push long yields up too.",
-     "wrong_if": "The euro area ten-year AAA government yield climbs back above 3.4116%."
+     "title": "Falling long yields could help utilities",
+     "text": "Eurozone growth slowed to a six-month low in December, though new orders and confidence improved [N03]. Long euro yields fell over three months. That could help utilities (EXH9), and power demand from data centres [N14] might add growth. EXH9, only on the radar, has already gained 7.2% in three months and sits 3.5% above its 200-day average.",
+     "counter": "Expected rate hikes, including by the ECB [N41], could push long yields back up.",
+     "wrong_if": "The euro area ten-year AAA yield climbs back above 3.4116%."
     }
    }
   ],
@@ -65,14 +65,14 @@
     "horizon": "6m",
     "direction": "up",
     "nl": {
-     "title": "Nutsbedrijven: het verhaal is gesloten",
-     "text": "We verwachtten dat Europese nutsbedrijven de wereldaandelen zouden verslaan zolang de lange eurorentes daalden in een groeidip. De sluitingsvoorwaarde is nu vervuld: VWCE heeft weer een stijgende trend, de marktbreedte is 53,1 en de weekwinst was 5,37%. Berichten over een aantrekkend herstel in de eurozone spreken de groeidip ook tegen. Nutsfonds EXH9 is niet in bezit. Het verhaal wordt nog wel op zijn horizon van zes maanden beoordeeld.",
+     "title": "Europese nutsbedrijven: verhaal gesloten",
+     "text": "Het verhaal verwachtte dat Europese nutsbedrijven (EXH9) wereldaandelen zouden verslaan, doordat lange eurorentes tijdens de groeivertraging daalden. Het is gesloten: wereldaandelen (VWCE) staan weer in een stijgende trend, met een marktbreedte van 53,1 na een weekwinst van 5,37%. Berichten dat het herstel in de eurozone vaart krijgt, spreken bovendien de vertraging tegen. Het verhaal wordt nog wel afgerekend op zijn horizon.",
      "counter": "",
      "wrong_if": ""
     },
     "en": {
-     "title": "Utilities: the story is closed",
-     "text": "We expected European utilities to beat world equities while long euro yields fell during a slowdown. The closing condition is now met: VWCE is back in an uptrend, market breadth is 53.1 and the weekly gain was 5.37%. Reports of a strengthening eurozone recovery also contradict the slowdown. Utilities fund EXH9 is not held. The story will still be scored at its six-month horizon.",
+     "title": "European utilities: story closed",
+     "text": "The story expected European utilities (EXH9) to beat world equities as long euro yields fell during the slowdown. It is now closed: world equities (VWCE) are back in an uptrend, with market breadth at 53.1 after a weekly gain of 5.37%. Reports that the eurozone recovery is gathering momentum also contradict the slowdown. The story will still be scored at its horizon.",
      "counter": "",
      "wrong_if": ""
     }
@@ -87,15 +87,15 @@
     "horizon": "6m",
     "direction": "up",
     "nl": {
-     "title": "Defensiefonds klimt en draait omhoog",
-     "text": "Eerder schreven we dat Russische dreiging [N28] en Amerikaanse druk [N26][N29] Europese defensieaandelen konden helpen. Defensiefonds DFEN is nu gestegen van rang 11 naar rang 6, met score 70,97. De trend is omhoog en over twaalf maanden staat het rendement op 12,6%. Het fonds is niet in bezit. De hertoets geeft een kans van 0,58, tegen 0,6 eerder, over zes maanden.",
-     "counter": "Denktank Bruegel stelt vragen bij wat de eerdere stijging van Europese defensie-uitgaven heeft opgeleverd [N43].",
-     "wrong_if": "Een geloofwaardig kader voor een wapenstilstand tussen Rusland en Oekraïne ontstaat binnen drie maanden."
+     "title": "Defensie klimt en draait omhoog",
+     "text": "Eerder draaide het om Britse waarschuwingen en Amerikaanse druk, terwijl defensieaandelen (DFEN) nog in een dalende trend zaten. Nu is de trend stijgend. Het fonds klom van plaats 11 naar 6, met een score van 71. Over twaalf maanden staat het op 12,6%. Barclays ziet bovendien sterkere vooruitzichten voor de sector in 2027 [N42]. De hercontrole door het rode team viel wel iets lager uit.",
+     "counter": "Denktank Bruegel vraagt zich af wat eerdere Europese defensie-uitgaven eigenlijk hebben opgeleverd [N43].",
+     "wrong_if": "Een geloofwaardig kader voor een bestand tussen Rusland en Oekraïne komt binnen drie maanden in zicht."
     },
     "en": {
-     "title": "Defence fund climbs and turns upward",
-     "text": "We earlier wrote that Russian pressure [N28] and US demands [N26][N29] could help European defence shares. Defence fund DFEN has now moved from rank 11 to rank 6, with a score of 70.97. Its trend is up and its twelve-month return is 12.6%. The fund is not held. The re-check gives a probability of 0.58, against 0.6 before, over six months.",
-     "counter": "Think tank Bruegel questions what Europe's earlier rise in defence spending actually bought [N43].",
+     "title": "Defence climbs and turns upward",
+     "text": "The earlier story centred on British warnings and US pressure, while defence shares (DFEN) were still in a downward trend. The trend is now up. The fund climbed from rank 11 to 6, with a score of 71. Its twelve-month return is 12.6%. Barclays also sees a stronger outlook for the sector in 2027 [N42]. The red team's re-check did come out slightly lower.",
+     "counter": "Think tank Bruegel questions what Europe's earlier increase in defence spending actually bought [N43].",
      "wrong_if": "A credible framework for a Russia-Ukraine ceasefire emerges within the next three months."
     }
    },
@@ -109,16 +109,16 @@
     "horizon": "6m",
     "direction": "up",
     "nl": {
-     "title": "Verzekeraars: meer rente, mogelijk lagere claimdruk",
-     "text": "De ECB-depositorente ging van 2,5% naar 2,75% [N58]. Verzekeraars zouden nieuwe premies en aflopende obligaties tegen aantrekkelijke rentes kunnen beleggen. De inflatie daalde van 4,0% naar 3,7% en de ECB-loonmeter wijst op 2,7% in 2027 [N39]. Dat kan de groei van claimkosten temperen. Verzekeraarsfonds EXH5 is niet in bezit en heeft geen rang of score. Kans: 0,52 over zes maanden.",
-     "counter": "Veel lijkt al ingeprijsd: het fonds won 13,1% in drie maanden, tegen 0,2% voor VWCE.",
-     "wrong_if": "De inflatie in de eurozone loopt weer op tot boven 4,0%."
+     "title": "Verzekeraars kunnen profiteren van hogere rente",
+     "text": "De ECB-depositorente steeg binnen een maand van 2,5% naar 2,75% [N58]. Verzekeraars (EXH5) kunnen vrijkomend geld en nieuwe premies dan tegen hogere rentes beleggen. Tegelijk koelde de inflatie af van 4,0% naar 3,7%. De ECB-loonmeter wijst op 2,7% in 2027 [N39]. Dat zou de stijging van schadekosten kunnen remmen. Het fonds won in drie maanden al 13,1%, tegen 0,2% voor VWCE, maar staat buiten de ranglijst.",
+     "counter": "Veel goed nieuws lijkt al ingeprijsd: het fonds staat 12,0% boven zijn 200-daagse gemiddelde.",
+     "wrong_if": "De inflatie stijgt weer boven 4,0%, of het fonds blijft drie maanden achter bij VWCE."
     },
     "en": {
-     "title": "Insurers: higher rates, possibly calmer claims",
-     "text": "The ECB deposit rate rose from 2.5% to 2.75% [N58]. Insurers could invest new premiums and maturing bonds at attractive yields. Inflation eased from 4.0% to 3.7%, and the ECB wage tracker points to 2.7% in 2027 [N39]. That could slow the growth of claims costs. Insurance fund EXH5 is not held and has no rank or score. Probability: 0.52 over six months.",
-     "counter": "Much seems priced in: the fund gained 13.1% in three months, against 0.2% for VWCE.",
-     "wrong_if": "Euro area inflation climbs back above 4.0%."
+     "title": "Insurers could benefit from higher rates",
+     "text": "The ECB deposit rate rose from 2.5% to 2.75% within a month [N58]. Insurers (EXH5) can then invest maturing money and new premiums at higher yields. Meanwhile, inflation cooled from 4.0% to 3.7%. The ECB wage tracker points to 2.7% in 2027 [N39]. That could slow the rise in claims costs. The fund already gained 13.1% in three months, against 0.2% for VWCE, but sits outside the ranking.",
+     "counter": "Much good news looks priced in: the fund stands 12.0% above its 200-day average.",
+     "wrong_if": "Inflation climbs back above 4.0%, or the fund trails VWCE over three months."
     }
    }
   ],
