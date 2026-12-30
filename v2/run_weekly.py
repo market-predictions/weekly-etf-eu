@@ -203,6 +203,17 @@ def main() -> None:
     except Exception as exc:
         facts["theses"] = {"available": False, "error": f"{type(exc).__name__}: {str(exc)[:200]}"}
     print("THESES " + json.dumps({k: facts["theses"].get(k) for k in ("source", "new_this_week", "problems", "error")}, ensure_ascii=False))
+    try:  # Stories of the week (information only), written after the probabilities are fixed; never blocks the report
+        from v2 import stories as SR
+        mk = {r["id"]: {"name": uni_by[r["id"]].get("name"), "held": r["id"] in hold_after, "rank": r.get("rank"),
+                        "score": None if r.get("score") is None else round(r["score"]), "trend_up": r.get("trend_up"),
+                        "vs_200d_pct": round((r["close"] / r["sma200"] - 1) * 100, 1) if r.get("sma200") and r.get("close") else None,
+                        "return_12m_pct": None if r.get("r252") is None else round(r["r252"] * 100, 1),
+                        "group": "satellite" if r.get("sleeve") == "satellite" else "radar only"} for r in sc["rows"] if r["id"] in uni_by}
+        facts["stories"] = SR.run(d, facts, mk, STATE)
+    except Exception as exc:
+        facts["stories"] = {"available": False, "problems": [f"{type(exc).__name__}: {str(exc)[:200]}"]}
+    print("STORIES " + json.dumps({k: facts["stories"].get(k) for k in ("available", "source", "problems")}, ensure_ascii=False))
     (out / "facts.json").write_text(json.dumps(facts, indent=1, ensure_ascii=False))
     commentary = N.narrate(facts)
     (out / "commentary.json").write_text(json.dumps(commentary, indent=1, ensure_ascii=False))

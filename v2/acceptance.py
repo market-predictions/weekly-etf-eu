@@ -130,6 +130,8 @@ def full_theses(f: dict) -> None:
                              "stage": "active" if k % 2 else "idea", "created": f["report_date"], "review": f["report_date"]} for k in range(p["max_open"])],
                    "new_this_week": 2, "score": {"closed": 123, "hits": 67, "brier": 0.231, "evaluation_start": "2026-12-16", "review_after_weeks": 26, "min_closed": 30},
                    "shadow": {"since": "2026-12-16", "shadow_pct": -12.34, "radar_pct": 12.34, "vwce_pct": -12.34, "n_active": 5}}
+    from v2 import stories as S  # stories of the week at their longest, three of them
+    f["stories"] = S.fullest(S.config())
 
 
 def thesis_rules() -> None:
@@ -226,8 +228,15 @@ def size_budget() -> None:
     check(len(flows) <= 5, f"≤ 5 workflows ({len(flows)})")
 
 
+
+def stories_rules() -> None:
+    """Stories of the week (v2/stories.py): status by code, no invented numbers or sources, no anchoring of the radar."""
+    from v2 import stories as S
+    for ok, what in S.acceptance_checks():
+        check(ok, "stories: " + what)
+
 def main() -> None:
-    for step in (themes_fit, thesis_rules, thesis_cards_render, radar_pool_apart, history_reconciles, fresh_state, rules_hold, report_renders, size_budget):
+    for step in (themes_fit, thesis_rules, thesis_cards_render, radar_pool_apart, history_reconciles, fresh_state, rules_hold, report_renders, size_budget, stories_rules):
         try:
             step()
         except Exception as exc:  # a crashing check is a failing check
