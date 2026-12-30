@@ -45,6 +45,7 @@ T = {
     "chart_title": {"en": "Value of €100 invested on", "nl": "Waarde van €100 belegd op"},
     "portfolio": {"en": "Portfolio", "nl": "Portefeuille"},
     "positions": {"en": "Positions after this week's trades", "nl": "Posities na de transacties van deze week"},
+    "positions_now": {"en": "Positions this week", "nl": "Posities deze week"},  # weeks without trades (review 2026-12-30)
     "role": {"en": "Role", "nl": "Rol"}, "weight": {"en": "Weight", "nl": "Gewicht"},
     "w1": {"en": "1 wk", "nl": "1 wk"}, "m3": {"en": "3 mo", "nl": "3 mnd"}, "m6": {"en": "6 mo", "nl": "6 mnd"}, "m12": {"en": "12 mo", "nl": "12 mnd"},
     "trend": {"en": "Trend", "nl": "Trend"}, "rank": {"en": "Rank", "nl": "Rang"}, "score": {"en": "Score", "nl": "Score"},
@@ -238,7 +239,7 @@ def page_performance(f, c, lang):
     return f'''<section class="page flow">
 <h2 class="top">{t("decisions", lang)}</h2>
 {decisions_table(f, c, lang)}
-<h2>{t("positions", lang)}</h2>
+<h2>{t("positions" if f["trades"] else "positions_now", lang)}</h2>
 <table><thead><tr><th>{t("fund", lang)}</th><th>{t("role", lang)}</th><th class="num">{"Value" if lang == "en" else "Waarde"}</th><th class="num">{t("weight", lang)}</th>
 <th class="num">{t("w1", lang)}</th><th class="num">{t("m3", lang)}</th><th>{t("trend", lang)}</th><th class="num">{t("rank", lang)}</th></tr></thead><tbody>{"".join(rows)}</tbody></table>
 </section>'''
@@ -337,6 +338,9 @@ RADAR_T = {
                     "nl": "Alleen informatie, geen besluit. Volgen: niet in bezit, rang {a}–{b}, trend op. Kandidaat: daarnaast 2 weken in de top {k} met trend op, over 12 maanden beter dan {ref} ({rr}%), score hoger dan {w} weken geleden, geen overlap met bezit."},
     "radar_threshold": {"en": " With all satellite slots filled, a newcomer needs a score of at least {s} under the current rules.",
                         "nl": " Met alle satellietplaatsen bezet heeft een nieuw fonds volgens de huidige regels een score van minstens {s} nodig."},
+    # A threshold above 100 cannot be reached on the 0-100 scale: say what that means (review 2026-12-30).
+    "radar_threshold_none": {"en": " With all satellite slots filled, a newcomer can only come in under the current rules when a holding leaves (outside the top 15 or trend down).",
+                             "nl": " Met alle satellietplaatsen bezet komt een nieuw fonds er volgens de huidige regels alleen in als een positie eruit gaat (buiten de top 15 of trend neer)."},
     "radar_none": {"en": "No fund meets the watch conditions this week.", "nl": "Geen fonds voldoet deze week aan de voorwaarden om te volgen."},
     "stage": {"en": "Stage", "nl": "Fase"}, "candidate": {"en": "Candidate", "nl": "Kandidaat"}, "watch_stage": {"en": "Watching", "nl": "Volgen"},
     "rank_then": {"en": "Rank (then)", "nl": "Rang (toen)"}, "score_then": {"en": "Score (then)", "nl": "Score (toen)"},
@@ -360,7 +364,7 @@ def radar_html(f: dict, lang: str) -> str:
     k, ref = rd["keep_limit"], rd["reference"]
     intro = rt("radar_intro", lang, a=6, b=20, k=k, ref=ref, rr=num(rd["reference_return_12m_pct"], lang, 1, True), w=rd["compare_weeks"])
     if rd.get("entry_threshold_score") is not None:
-        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"])
+        intro += rt("radar_threshold", lang, s=rd["entry_threshold_score"]) if rd["entry_threshold_score"] <= 100 else rt("radar_threshold_none", lang)
     rows = []
     for x in rd["items"]:
         need = ", ".join(rt("m_" + m, lang, k=k, ref=ref) for m in x["missing"]) or "–"
@@ -435,8 +439,30 @@ CARD_T = {
     "trigger": {"en": "Trigger", "nl": "Aanleiding"}, "chain": {"en": "Cause and effect", "nl": "Keten van oorzaak en gevolg"},
     "priced": {"en": "What is already priced in", "nl": "Wat al is ingeprijsd"}, "falsified": {"en": "Refuted if", "nl": "Weerlegd als"},
     "counter": {"en": "Red team", "nl": "Rode team"}, "sources": {"en": "Sources", "nl": "Bronnen"},
-    "path": {"en": "Chance over time", "nl": "Kans door de tijd"},
+    "path": {"en": "Red team re-check by week (the scored chance stays {p}%)", "nl": "Herbeoordeling door het rode team per week (de gescoorde kans blijft {p}%)"},
+    "written": {"en": "written {d}", "nl": "geschreven {d}"},
+    "now": {"en": "Now ({d}): {x}.", "nl": "Nu ({d}): {x}."},
 }
+
+
+def card_now(n: dict | None, lang: str) -> str:
+    """This week's rank, score, trend and returns of the thesis fund, from the scan (deterministic, not Claude's text)."""
+    if not n:
+        return ""
+    bits = []
+    if n.get("rank") is not None:
+        bits.append((f"rank {n['rank']}" if lang == "en" else f"rang {n['rank']}") + (f", score {n['score']}" if n.get("score") is not None else ""))
+    elif lang == "en":
+        bits.append("outside the ranking")
+    else:
+        bits.append("buiten de rangschikking")
+    if n.get("trend_up") is not None:
+        bits.append(("trend up" if n["trend_up"] else "trend down") if lang == "en" else ("trend op" if n["trend_up"] else "trend neer"))
+    if n.get("vs_sma200_pct") is not None:
+        bits.append(f"{num(n['vs_sma200_pct'], lang, 1, sign=True)}% " + ("vs 200-day average" if lang == "en" else "t.o.v. 200-daags gemiddelde"))
+    if n.get("r252_pct") is not None:
+        bits.append(f"12m {num(n['r252_pct'], lang, 1, sign=True)}%")
+    return CARD_T["now"][lang].format(d=long_date(n["date"], lang), x=", ".join(bits))
 
 
 def render_cards(f: dict, out_dir: Path) -> dict:
@@ -463,10 +489,10 @@ pp=round((c.get("probability_proposed") or c["probability"]) * 100), b=br, l=e(c
 <h2>{e(c["title_" + lang])}</h2>
 <h3>{ct("trigger")}</h3><p>{e(trig)}</p>
 <h3>{ct("chain")}</h3><ol class="how">{"".join(f"<li>{e(x)}</li>" for x in chain)}</ol>
-<h3>{ct("priced")}</h3><p>{e(priced)}</p>
+<h3>{ct("priced")} <span class="sub">({ct("written", d=long_date(c["created"], lang))})</span></h3><p>{e(priced)}</p>{f'<p><b>{e(card_now(c.get("now"), lang))}</b></p>' if c.get("now") else ""}
 <h3>{ct("falsified")}</h3><ul class="watch">{"".join(f"<li>{e(x)}</li>" for x in fals)}</ul>
 <h3>{ct("counter")}</h3><p>{e(counter)}</p>
-{f'<h3>{ct("path")}</h3><p>{hist}</p>' if hist and len(c.get("history") or []) > 1 else ""}
+{f'<h3>{ct("path", p=round(c["probability"] * 100))}</h3><p>{hist}</p>' if hist and len(c.get("history") or []) > 1 else ""}
 <h3>{ct("sources")}</h3><ul class="watch small">{src}</ul></div>''')
         css = CSS.replace("var(--footer)", f'"{T["footer"][lang]}"') + ".card {{ border-top: 2px solid #1d1d1b; margin-top: 12pt; padding-top: 4pt; }} .card h2 {{ border: 0; margin-top: 4pt; padding-top: 0; }}".replace("{{", "{").replace("}}", "}")
         doc = (f'<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8"><style>{css}</style></head><body>'

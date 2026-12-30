@@ -422,6 +422,14 @@ def run(d: str, facts: dict, prices, sc: dict, uni_by: dict, state: Path, out_di
     for t in st["theses"]:
         if t["status"] in ("idea", "active"):
             now = "active" if confirmed(rows.get(t["fund"]), cfg) else "idea"
+            # This week's numbers for the card: "priced_in" is Claude's text from the week the thesis was made,
+            # so the reader must see today's rank and score next to it (review 2026-12-30: DFEN card said rank 11
+            # while the report showed rank 6).
+            row = rows.get(t["fund"]) or {}
+            t["now"] = {"date": d, "rank": row.get("rank"), "score": None if row.get("score") is None else round(row["score"]),
+                        "trend_up": row.get("trend_up"),
+                        "r252_pct": None if row.get("r252") is None else round(row["r252"] * 100, 1),
+                        "vs_sma200_pct": round((row["close"] / row["sma200"] - 1) * 100, 1) if row.get("sma200") and row.get("close") else None}
             if now != t["status"]:
                 log.append({"date": d, "event": now, "id": t["id"], "fund": t["fund"], "horizon": t["horizon"], "probability": t["probability"], "detail": ""})
                 t["status"] = now
@@ -488,6 +496,6 @@ def section(d: str, st: dict, shadow: dict, source: str, problems: list[str], cf
         "shadow": shadow,
         # Full cards for the attachment: what the reader needs to judge the reasoning.
         "cards": [{k: t.get(k) for k in ("id", "status", "fund", "horizon", "probability", "probability_proposed", "agreement", "base_rate", "lens", "lens_nl",
-                                          "title_en", "title_nl", "trigger", "chain", "priced_in", "falsified_if", "counter", "sources", "created", "history")}
+                                          "title_en", "title_nl", "trigger", "chain", "priced_in", "falsified_if", "counter", "sources", "created", "history", "now")}
                   for t in shown],
     }
